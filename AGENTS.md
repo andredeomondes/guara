@@ -40,3 +40,17 @@ cargo fmt --check
 cargo clippy --all-targets -- -D warnings
 cargo test
 ```
+
+## Agent skills
+
+### Issue tracker
+
+Issues no GitHub (`andredeomondes/guara`), via CLI `gh`. Ver `docs/agents/issue-tracker.md`.
+
+### Triage labels
+
+Etiquetas padrão: `needs-triage`, `needs-info`, `ready-for-agent`, `ready-for-human`, `wontfix`. Ver `docs/agents/triage-labels.md`.
+
+### Domain docs
+
+Single-context: um `GLOSSARY.md` + `docs/adr/`. Ver `docs/agents/domain.md`.
