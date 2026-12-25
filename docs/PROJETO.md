@@ -377,7 +377,7 @@ Detalhes em `ARQUITETURA.md`.
 
 **Por que não GPUI (Rust puro):** ainda muda antes da versão 1.0, e canvas com blocos, terminal e vidro sairiam quase do zero. O núcleo fica separado, então trocar a interface depois é possível.
 
-**Partes do código:** `guara-core` (grafo), `guara-agents`, `guara-harness`, `guara-git`, `guara-store`, `guara-cli` e `guara-app`.
+**Partes do código:** `guara-core` (grafo), `guara-agents`, `guara-harness`, `guara-git`, `guara-memory`, `guara-store`, `guara-cli` e `guara-app`.
 
 ### Aparência
 
@@ -427,7 +427,7 @@ Mesmos códigos do arquivo `requisitos.excalidraw`. Fases propostas pelo conselh
 |---|---|---|
 | RF-07 | ✅ Harness versionado, sem segredos e com migração | Primeira versão |
 | RF-08 | ✅ Recomendar agentes e skills pela stack e pelo objetivo, com o motivo | Primeira versão |
-| RF-49 | ✅ Memória da equipe no Git, comum a todas as IAs | Primeira versão |
+| RF-49 | ✅ Memória própria do Guará, comum às IAs e à equipe pelo Git | Primeira versão |
 | RF-09 | ✅ Conselheiro técnico: RAG, workflow ou agente? | Segunda fase |
 | RF-10 | ✅ Harness para outros tipos de projeto | Segunda fase |
 | RF-56 | ✅ Índice local do código, para a IA ler menos | Segunda fase |
@@ -602,7 +602,10 @@ Depois disso: conselho, agentes de segurança e otimização, testes de carga, �
 - **Base RAG:** do zero, com Next.js, Postgres e pgvector.
 - **Primeiro deploy:** Vercel com Neon. Railway em seguida.
 - **Fechar a janela:** o Guará vai para perto do relógio e os agentes continuam.
-- **Memória:** curta no computador, longa no Git, compartilhada com a equipe.
+- **Memória:** própria e embutida. Curta no computador, longa no Git, compartilhada com a equipe.
+- **Conflito entre agentes:** um agente resolve, os testes rodam e a pessoa aprova.
+- **Mudança de plano:** detalhe é do agente, dúvida é do planejador, o que é grande é da pessoa.
+- **Licença:** Apache 2.0.
 - **Economia de tokens:** faz parte do produto e é medida pelo custo por tarefa aprovada.
 - **Git, testes e CI:** na primeira versão. Deploy guiado na segunda fase.
 - **GitHub:** repositório privado em `andredeomondes/guara`. A organização `guara-ide` fica guardada para quando houver equipe.
@@ -614,7 +617,7 @@ Depois disso: conselho, agentes de segurança e otimização, testes de carga, �
 ## 23. Decisões em aberto ❓
 
 1. Símbolo: lobo-guará ou a ave guará? Sugestão: lobo, com laranja como cor da marca
-2. Licença? Sugestão: Apache 2.0
-3. Embeddings da base RAG? Sugestão: OpenAI por padrão, trocável
-4. Idiomas do app? Sugestão: português e inglês desde o início
-5. Telemetria? Sugestão: nenhuma por padrão
+2. Embeddings da base RAG? Sugestão: OpenAI por padrão, trocável
+3. Idiomas do app? Sugestão: português e inglês desde o início
+4. Telemetria? Sugestão: nenhuma por padrão
+5. Limite da assinatura acabou: avisar, esperar e só trocar de IA se a pessoa escolher?

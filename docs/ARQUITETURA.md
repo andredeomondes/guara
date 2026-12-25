@@ -30,6 +30,7 @@ Proposta para discussão, 24/12/2026. **Legenda:** ✅ decidido · 💡 sugestã
  guara-agents  guara-git  guara-harness guara-store
  Claude Code   worktrees  .guara/       SQLite
  Codex         diff/merge skills        eventos
+                                       guara-memory
 ```
 
 ## 3. Partes do código
@@ -40,6 +41,7 @@ Proposta para discussão, 24/12/2026. **Legenda:** ✅ decidido · 💡 sugestã
 | `guara-agents` | Conversa com Claude Code e Codex | Não decide o próximo passo |
 | `guara-git` | Worktrees, diff, merge, conflitos | Não apaga trabalho sem aprovação |
 | `guara-harness` | Lê e valida a pasta `.guara/` e as skills | Não executa nada |
+| `guara-memory` | Memória própria: filtra segredos, grava, busca e entrega o resumo | Não chama IA no modo padrão |
 | `guara-store` | Grava eventos e calcula custo | Não guarda segredos |
 | `guara-cli` | Usa o motor pelo terminal | Não tem regra própria |
 | `guara-app` | Janela, avisos, atualização | Não tem regra própria |
@@ -121,6 +123,49 @@ O app usa o login que a pessoa já fez em cada ferramenta. Não lê nem guarda s
 **Regra principal: memória pequena e sob demanda.** Um estudo com quatro agentes viu que arquivos de contexto aumentam o custo e quase não mudam o acerto. Por isso o agente recebe só o objetivo e uma lista curta do que existe, e abre o resto quando precisa.
 
 **Entrega entre agentes:** resumo curto com o que foi feito, o que foi decidido, arquivos alterados e o que falta. A conversa inteira não é repassada.
+
+### Memória própria do Guará ✅
+
+Vem embutida no app. A pessoa não instala nada a mais. Inspirada no ai-memory (Fabio Akita, MIT) e no histórico do Orca, com código nosso. Se algum trecho deles for aproveitado, o crédito e a licença vão junto.
+
+**Caminho de uma memória**
+
+```
+Tarefa termina -> filtra segredos -> resumo da entrega -> memória curta
+                                                             |
+                              proposta de decisão ou lição <-+
+                                          |
+                                    você aprova
+                                          v
+                               .guara/ -> Git -> equipe
+```
+
+1. O arquivo em Markdown é a fonte. O SQLite é só um índice e pode ser recriado.
+2. Segredos são filtrados antes de gravar, não depois.
+3. O modo padrão não gasta IA: o resumo usa o que o agente já entregou no fim da tarefa.
+4. Nada entra na memória da equipe sem aprovação.
+5. Cada item registra quando foi criado, por quem e de qual tarefa veio.
+6. Decisão antiga não é apagada: a nova aponta para a que substituiu.
+7. O agente recebe uma lista curta e busca o resto com `guara memory search`.
+8. Texto da memória é dado, não ordem. Uma lição não pode liberar permissão.
+
+**Quanto guardar** ✅
+
+| O quê | Onde | Por quanto tempo |
+|---|---|---|
+| Conversa completa | Onde o agente já grava. O Guará só aponta para ela | O prazo do agente. No Claude Code, 30 dias por padrão |
+| Eventos, custos e resumos | SQLite, só no computador | Ajustável pela pessoa |
+| Decisões e lições aprovadas | `.guara/`, no Git | Enquanto o projeto existir |
+
+**Em fases**
+
+| Fase | O que entra |
+|---|---|
+| Primeira | Resumo de entrega, decisões, lições, filtro de segredos e busca por texto |
+| Segunda | Perder relevância com o tempo, juntar itens repetidos, resumo com IA opcional |
+| Depois | Busca por significado, importar do ai-memory e do Mem0 |
+
+**Como saber se ajuda:** a mesma tarefa com e sem memória, comparando acerto e custo. Se não melhorar, a memória fica menor.
 
 ## 6.1 Economia de tokens
 
@@ -232,8 +277,26 @@ Proposta para o Guará:
 
 Nunca troca de IA escondido, nunca gasta crédito extra sem aprovação e não alterna entre várias contas da mesma pessoa para contornar limite.
 
-## 14. Para decidir ❓
+## 14. Conflito entre agentes ✅
 
-1. Como resolver conflito entre dois agentes?
-2. Quem pode mudar o plano durante a execução?
-3. Quanto da conversa de cada agente guardar, e por quanto tempo?
+1. O plano mostra quais arquivos cada tarefa deve tocar. Se duas baterem, rodam em sequência.
+2. Se houver conflito, um agente resolve, sabendo o objetivo das duas tarefas.
+3. Os testes rodam de novo, sempre. Eles também pegam o conflito que o Git não vê.
+4. Passou: a pessoa vê o que foi resolvido e aprova. Falhou: ela decide, com as duas versões lado a lado.
+5. A qualquer momento, dá para resolver na mão ou cancelar.
+
+## 15. Mudança de plano durante a execução ✅
+
+O agente não adivinha. Ele para, pergunta e continua quando recebe a resposta.
+
+| O que mudou | Quem decide |
+|---|---|
+| Detalhe da própria tarefa | O agente, com registro |
+| Dúvida sobre outra tarefa, sem mudar o plano | O planejador |
+| Objetivo, contrato, custo, tarefa nova ou cancelada | A pessoa |
+
+Um modo mais autônomo pode dar mais espaço ao planejador, mas nunca acima do teto de gasto.
+
+## 16. Para confirmar ❓
+
+1. O comportamento no limite da assinatura, da seção 13.
