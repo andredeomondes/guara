@@ -49,7 +49,7 @@ Levantamento de 24/12/2026, a partir dos sites, da documentação e das demonstr
 
 ## 3. Telas do Guará
 
-77 no total: 23 na primeira entrega (15 telas e 8 painéis dentro delas), 25 em seguida, 21 na segunda fase e 8 depois.
+78 no total: 24 na primeira entrega (16 telas e 8 painéis dentro delas), 25 em seguida, 21 na segunda fase e 8 depois.
 
 Todas estão desenhadas no canvas, com cliques e arrastos de exemplo. A primeira entrega foi decidida em 29/12/2026, depois do conselho com o Codex. Os códigos antigos (T01 a T32) não mudaram.
 
@@ -182,21 +182,22 @@ Todas estão desenhadas no canvas, com cliques e arrastos de exemplo. A primeira
 | T61 | Painel | Avisos e menu ao lado do relógio | Em seguida | Desenhada |
 | T74 | Painel | Guarazinho: ajuda em cima de qualquer tela | Primeira entrega | Desenhada |
 | T77 | Diálogo | O limite do plano acabou | Primeira entrega | Desenhada |
+| T78 | Tela | Agora: lista de tarefas, terminal, mudanças e aprovação juntos | Primeira entrega | Desenhada |
 | T73 | Painel | Relatar problema e exportar seus dados | Segunda fase | Desenhada |
 | T32 | Diálogo | Atualização e novidades | Em seguida | Desenhada |
 
 ## 4. Navegação
 
-Fechada em 29/12/2026, em conselho com o Codex. São 7 destinos, com no máximo 5 abas cada. O resto fica em um botão "Mais", sempre visível.
+Fechada em 29/12/2026, em conselho com o Codex. Ajustada no mesmo dia, a pedido do André, para o dia a dia ficar simples como no Orca. São 7 destinos, com no máximo 5 abas cada. O menu mostra só Início, Trabalho, Projeto e Ajustes. Entrega, Qualidade e Biblioteca abrem no "Mais" do menu, que fica como a pessoa deixar. O resto fica em um botão "Mais", sempre visível.
 
 | Bloco | Destino | Abas | Mais |
 |---|---|---|---|
 | Projeto atual | Início | sem abas | nada |
-| Projeto atual | Trabalho | Fluxo, Tarefas, Terminais, Cópias, Conselho | Planejamento: Planejar, Montar o time, Corrida, Que tipo de IA?; Fluxos: Quadro livre, Fluxos salvos, Grafo LangGraph; Execução e Git: Conversa do agente, Execução passo a passo, Conflitos, Regras do Git |
+| Projeto atual | Trabalho | Agora, Fluxo, Tarefas, Terminais | Planejamento: Planejar, Montar o time, Conselho, Corrida, Que tipo de IA?; Fluxos: Quadro livre, Fluxos salvos, Grafo LangGraph; Execução e Git: Cópias, Conversa do agente, Execução passo a passo, Conflitos, Regras do Git |
 | Projeto atual | Projeto | Arquivos, Prévia, Design, Memória, Histórico | Editor, O que a IA lê, Estilo do projeto, Ajustes do projeto, Equipe |
 | Projeto atual | Entrega | Revisar, PRs, issues e CI, Publicar | Checagens, CI/CD, Segredos, Infra |
 | Projeto atual | Qualidade | Testes, Segurança, Evals, Custo, Economia | Laboratório RAG, Carga, Uso do app |
-| Aplicativo | Biblioteca | Skills, Agentes, MCPs, Bots, Modelos | Criar skill, Criar bot |
+| Projeto atual | Biblioteca | Skills, Agentes, MCPs, Bots, Modelos | Criar skill, Criar bot |
 | Aplicativo | Ajustes | Geral, Perfis e contas, Privacidade, Aparelhos | Ferramentas de design, Relatar problema |
 
 - **Lateral:** ícone com nome sempre visível. Passar o mouse abre tarefas recentes, Nova tarefa, busca e perfil, por cima da tela. Ctrl+B fixa aberta.
@@ -206,7 +207,7 @@ Fechada em 29/12/2026, em conselho com o Codex. São 7 destinos, com no máximo 
 - **Rodapé:** uso das IAs abre Economia, gasto do dia abre Custo, e "esperam você" abre a lista do que precisa de resposta.
 - **Ctrl+K:** encontra todas as telas. Nenhuma existe só ali.
 - **Regra:** nunca mais de dois níveis. Tela nova entra em um "Mais" antes de virar aba.
-- **A testar com gente de verdade:** achar Terminais, Design e Cópias em até 5 segundos, sem ajuda.
+- **A testar com gente de verdade:** aprovar uma tarefa pronta, e achar Design e Cópias, em até 5 segundos cada, sem ajuda.
 
 ## 5. Estados que toda tela precisa ter
 
@@ -364,6 +365,21 @@ Feita em 29/12/2026, em duas rodadas com o Codex. O menu tinha 13 ícones sem no
 | Caminho no topo | Projeto, área e tela | Sem caminho longo | Só projeto e abas |
 
 A tabela completa está na seção 4.
+
+### Rodada 8: tudo da tarefa em uma tela ✅
+
+Feita em 29/12/2026. O André achou o Guará menos direto que o Orca. A tela Agora (T78) virou a primeira aba de Trabalho.
+
+| Decisão | Motivo |
+|---|---|
+| Lista fixa de tarefas, com "Precisa de você" no alto | Trocar de tarefa com um clique ou com as setas |
+| Terminal, mudanças, testes e aprovação juntos | Ninguém passa por três telas para aprovar |
+| Depois de aprovar, abre a próxima que espera por você | O trabalho segue sozinho |
+| Só libera aprovar com testes e revisão prontos | Rapidez sem perder a conferência |
+| Tarefas do menu, do Início e do quadro abrem nela | Um lugar só |
+| Cópias e Conselho foram para o "Mais" de Trabalho | Cada tarefa já tem a própria cópia. O conselho é para dúvida difícil |
+
+Isso muda parte do que foi combinado com o Codex na rodada 7. Ele ainda não revisou esta rodada.
 
 ### Notas por funcionalidade
 
