@@ -49,138 +49,141 @@ Levantamento de 24/12/2026, a partir dos sites, da documentação e das demonstr
 
 ## 3. Telas do Guará
 
-74 no total: 27 na primeira entrega (20 telas e 7 painéis dentro delas), 18 em seguida, 21 na segunda fase e 8 depois.
+77 no total: 23 na primeira entrega (15 telas e 8 painéis dentro delas), 25 em seguida, 21 na segunda fase e 8 depois.
 
-A divisão entre "primeira entrega" e "em seguida" é proposta e espera a aprovação do André. Na primeira entrega, 26 estão desenhadas, 1 em parte e 0 falta. Os códigos antigos (T01 a T32) não mudaram.
+Todas estão desenhadas no canvas, com cliques e arrastos de exemplo. A primeira entrega foi decidida em 29/12/2026, depois do conselho com o Codex. Os códigos antigos (T01 a T32) não mudaram.
 
 ### Entrar
 
 | Código | Tipo | Tela | Fase | Desenho |
 |---|---|---|---|---|
-| T01 | Tela | Primeiro uso: só aparece se faltar algo | Primeira entrega 💡 | Desenhada |
-| T02 | Tela | Início: projetos e o que precisa de você | Primeira entrega 💡 | Desenhada |
-| T03 | Tela | Novo projeto: da ideia à proposta | Primeira entrega 💡 | Desenhada |
-| T04 | Diálogo | Confiar nesta pasta? | Primeira entrega 💡 | Desenhada |
-| T33 | Tela | Pasta aberta: o que o Guará encontrou | Primeira entrega 💡 | Desenhada |
-| T34 | Tela | Ajustes do projeto: comandos, regras e limites | Em seguida | Falta |
+| T01 | Tela | Primeiro uso: só aparece se faltar algo | Primeira entrega | Desenhada |
+| T02 | Tela | Início: projetos e o que precisa de você | Primeira entrega | Desenhada |
+| T03 | Tela | Novo projeto: da ideia à proposta | Em seguida | Desenhada |
+| T04 | Diálogo | Confiar nesta pasta? | Primeira entrega | Desenhada |
+| T33 | Tela | Pasta aberta: o que o Guará encontrou | Primeira entrega | Desenhada |
+| T34 | Tela | Ajustes do projeto: comandos, regras e limites | Em seguida | Desenhada |
 
 ### Planejar
 
 | Código | Tipo | Tela | Fase | Desenho |
 |---|---|---|---|---|
-| T05 | Tela | Entrevista e plano | Primeira entrega 💡 | Desenhada |
-| T06 | Tela | Time recomendado e custo | Primeira entrega 💡 | Desenhada |
-| T70 | Tela | Passo a passo para iniciantes | Segunda fase | Falta |
-| T71 | Tela | Conselheiro: RAG, fluxo ou agente? | Segunda fase | Falta |
+| T05 | Tela | Entrevista e plano | Primeira entrega | Desenhada |
+| T06 | Tela | Time recomendado e custo | Em seguida | Desenhada |
+| T70 | Tela | Passo a passo para iniciantes | Segunda fase | Desenhada |
+| T71 | Tela | Conselheiro: RAG, fluxo ou agente? | Segunda fase | Desenhada |
 | T09 | Tela | Quadro de tarefas | Em seguida | Desenhada |
-| T10 | Painel | Detalhe da tarefa e critérios de aceite | Em seguida | Falta |
-| T35 | Diálogo | O plano mudou: o que fazer? | Em seguida | Falta |
+| T10 | Painel | Detalhe da tarefa e critérios de aceite | Em seguida | Desenhada |
+| T35 | Diálogo | O plano mudou: o que fazer? | Em seguida | Desenhada |
 
 ### Trabalhar
 
 | Código | Tipo | Tela | Fase | Desenho |
 |---|---|---|---|---|
-| T07 | Tela | Canvas do fluxo, ao vivo | Primeira entrega 💡 | Desenhada |
+| T07 | Tela | Canvas do fluxo, ao vivo | Primeira entrega | Desenhada |
 | T66 | Tela | Quadro livre: terminais, notas e loops ligados | Em seguida | Desenhada |
-| T62 | Tela | Montar o time com ajuda da IA | Primeira entrega 💡 | Desenhada |
-| T08 | Painel | Bloco selecionado: IA, modelo, skills e limites | Primeira entrega 💡 | Desenhada |
-| T11 | Tela | Conversa e terminal do agente | Primeira entrega 💡 | Desenhada |
-| T12 | Painel | Precisa de você: perguntas e aprovações | Primeira entrega 💡 | Em parte |
-| T36 | Tela | Worktrees: arrastar agentes e juntar na main | Primeira entrega 💡 | Desenhada |
-| T37 | Tela | Terminais: arrastar, dividir e guardar o arranjo | Primeira entrega 💡 | Desenhada |
-| T38 | Diálogo | Retomar depois de uma queda | Em seguida | Falta |
-| T14 | Diálogo | Busca e comandos (Ctrl+K) | Em seguida | Falta |
+| T62 | Tela | Montar o time com ajuda da IA | Em seguida | Desenhada |
+| T08 | Painel | Bloco selecionado: IA, modelo, skills e limites | Primeira entrega | Desenhada |
+| T11 | Tela | Conversa e terminal do agente | Em seguida | Desenhada |
+| T12 | Painel | Precisa de você: perguntas e aprovações | Primeira entrega | Desenhada |
+| T36 | Tela | Worktrees: arrastar agentes e juntar na main | Primeira entrega | Desenhada |
+| T37 | Tela | Terminais: arrastar, dividir e guardar o arranjo | Primeira entrega | Desenhada |
+| T38 | Diálogo | Retomar depois de uma queda | Primeira entrega | Desenhada |
+| T14 | Diálogo | Busca e comandos (Ctrl+K) | Em seguida | Desenhada |
+| T75 | Tela | Projeto: arquivos, explicação e mapa | Primeira entrega | Desenhada |
 | T39 | Tela | Editor de código com o agente ao lado | Segunda fase | Desenhada |
-| T40 | Tela | Prévia do app, apontando o que mudar | Segunda fase | Falta |
-| T13 | Tela | Conselho: debate entre as IAs | Segunda fase | Falta |
-| T65 | Tela | Grafo de um projeto feito com LangGraph | Segunda fase | Falta |
-| T41 | Tela | Corrida: a mesma tarefa em duas IAs | Depois | Falta |
+| T40 | Tela | Prévia do app, apontando o que mudar | Segunda fase | Desenhada |
+| T13 | Tela | Conselho: debate entre as IAs | Segunda fase | Desenhada |
+| T65 | Tela | Grafo de um projeto feito com LangGraph | Segunda fase | Desenhada |
+| T41 | Tela | Corrida: a mesma tarefa em duas IAs | Depois | Desenhada |
 
 ### Design
 
 | Código | Tipo | Tela | Fase | Desenho |
 |---|---|---|---|---|
-| T42 | Tela | Aprovar o design antes do código | Segunda fase | Falta |
-| T43 | Tela | Conectar Claude Design, Figma ou Paper | Segunda fase | Falta |
-| T44 | Tela | Estilo do projeto: cores, letras e peças | Segunda fase | Falta |
+| T42 | Tela | Aprovar o design antes do código | Segunda fase | Desenhada |
+| T43 | Tela | Conectar Claude Design, Figma ou Paper | Segunda fase | Desenhada |
+| T44 | Tela | Estilo do projeto: cores, letras e peças | Segunda fase | Desenhada |
 
 ### Revisar e juntar
 
 | Código | Tipo | Tela | Fase | Desenho |
 |---|---|---|---|---|
-| T15 | Tela | Mudanças com comentários para o agente | Primeira entrega 💡 | Desenhada |
-| T16 | Painel | Checagens antes de aprovar | Primeira entrega 💡 | Desenhada |
-| T45 | Tela | Resolver conflito entre dois agentes | Primeira entrega 💡 | Desenhada |
-| T46 | Diálogo | Juntar e apagar o worktree | Primeira entrega 💡 | Desenhada |
-| T17 | Tela | Repositório: PRs, issues e CI | Segunda fase | Falta |
+| T15 | Tela | Mudanças com comentários para o agente | Primeira entrega | Desenhada |
+| T16 | Painel | Checagens antes de aprovar | Primeira entrega | Desenhada |
+| T45 | Tela | Resolver conflito entre dois agentes | Primeira entrega | Desenhada |
+| T46 | Diálogo | Juntar e apagar o worktree | Primeira entrega | Desenhada |
+| T17 | Tela | Repositório: PRs, issues e CI | Segunda fase | Desenhada |
 
 ### Entregar
 
 | Código | Tipo | Tela | Fase | Desenho |
 |---|---|---|---|---|
-| T47 | Tela | Montar o CI: escolher as checagens | Em seguida | Falta |
-| T48 | Tela | CI/CD em blocos, do teste ao deploy | Segunda fase | Falta |
-| T49 | Painel | CI falhou: mandar um agente corrigir | Segunda fase | Falta |
-| T18 | Tela | Deploy, ambientes e rollback | Segunda fase | Falta |
-| T50 | Tela | Variáveis e segredos por ambiente | Segunda fase | Falta |
-| T51 | Tela | Infra: serviços, banco, domínio e custo | Depois | Falta |
+| T47 | Tela | Montar o CI: escolher as checagens | Em seguida | Desenhada |
+| T48 | Tela | CI/CD em blocos, do teste ao deploy | Segunda fase | Desenhada |
+| T49 | Painel | CI falhou: mandar um agente corrigir | Segunda fase | Desenhada |
+| T18 | Tela | Deploy, ambientes e rollback | Segunda fase | Desenhada |
+| T50 | Tela | Variáveis e segredos por ambiente | Segunda fase | Desenhada |
+| T51 | Tela | Infra: serviços, banco, domínio e custo | Depois | Desenhada |
 
 ### Histórico e memória
 
 | Código | Tipo | Tela | Fase | Desenho |
 |---|---|---|---|---|
-| T52 | Tela | Histórico compartilhado e troca de IA | Primeira entrega 💡 | Desenhada |
-| T30 | Tela | Memória do projeto, com a sua aprovação | Primeira entrega 💡 | Desenhada |
+| T52 | Tela | Histórico compartilhado e troca de IA | Primeira entrega | Desenhada |
+| T30 | Tela | Memória: decisões, diário e índice | Primeira entrega | Desenhada |
+| T76 | Tela | O que a IA vai ler, com peso e corte | Primeira entrega | Desenhada |
 
 ### Qualidade e custo
 
 | Código | Tipo | Tela | Fase | Desenho |
 |---|---|---|---|---|
-| T19 | Tela | Custo e qualidade | Primeira entrega 💡 | Desenhada |
+| T19 | Tela | Custo e qualidade | Em seguida | Desenhada |
 | T53 | Tela | Economia de tokens | Em seguida | Desenhada |
-| T20 | Tela | Execução passo a passo | Em seguida | Falta |
+| T20 | Tela | Execução passo a passo | Em seguida | Desenhada |
 | T69 | Tela | Plano de testes (QA) | Em seguida | Desenhada |
-| T72 | Tela | Uso do app criado: passos e erros | Segunda fase | Falta |
-| T21 | Tela | Evals: casos e resultados | Em seguida | Falta |
-| T22 | Tela | Laboratório RAG | Segunda fase | Falta |
-| T23 | Tela | Segurança: achados e correções | Segunda fase | Falta |
-| T24 | Tela | Teste de carga | Segunda fase | Falta |
+| T72 | Tela | Uso do app criado: passos e erros | Segunda fase | Desenhada |
+| T21 | Tela | Evals: casos e resultados | Em seguida | Desenhada |
+| T22 | Tela | Laboratório RAG | Segunda fase | Desenhada |
+| T23 | Tela | Segurança: achados e correções | Segunda fase | Desenhada |
+| T24 | Tela | Teste de carga | Segunda fase | Desenhada |
 
 ### Biblioteca
 
 | Código | Tipo | Tela | Fase | Desenho |
 |---|---|---|---|---|
-| T25 | Tela | Skills: sugeridas, oficiais e comunidade | Primeira entrega 💡 | Desenhada |
+| T25 | Tela | Skills: sugeridas, oficiais e comunidade | Em seguida | Desenhada |
 | T54 | Tela | Página da skill: origem, licença e permissões | Em seguida | Desenhada |
-| T26 | Tela | Agentes: os prontos e os seus | Em seguida | Falta |
-| T55 | Tela | Criar agente: papel, modelo, skills e limites | Primeira entrega 💡 | Desenhada |
-| T27 | Tela | MCPs e permissão por ferramenta | Segunda fase | Falta |
-| T67 | Tela | Modelos prontos: harness, QA, Git e CI | Primeira entrega 💡 | Desenhada |
+| T26 | Tela | Agentes: os prontos e os seus | Em seguida | Desenhada |
+| T55 | Tela | Criar agente: papel, modelo, skills e limites | Em seguida | Desenhada |
+| T27 | Tela | MCPs e permissão por ferramenta | Segunda fase | Desenhada |
+| T67 | Tela | Modelos prontos: harness, QA, Git e CI | Em seguida | Desenhada |
 | T68 | Tela | Regras de Git do projeto | Em seguida | Desenhada |
-| T56 | Tela | Meus fluxos e times salvos | Segunda fase | Falta |
-| T28 | Tela | Bases prontas | Depois | Falta |
-| T29 | Tela | Criar skill ou MCP | Depois | Falta |
+| T56 | Tela | Meus fluxos e times salvos | Segunda fase | Desenhada |
+| T28 | Tela | Bases prontas | Depois | Desenhada |
+| T29 | Tela | Criar skill ou MCP | Depois | Desenhada |
 
 ### Bots e equipe
 
 | Código | Tipo | Tela | Fase | Desenho |
 |---|---|---|---|---|
 | T57 | Tela | Bots: pedidos e regras | Depois | Desenhada |
-| T58 | Tela | Criar bot: quando começa e o que pode | Depois | Falta |
+| T58 | Tela | Criar bot: quando começa e o que pode | Depois | Desenhada |
 | T59 | Tela | Equipe: quem muda, aprova e publica | Depois | Desenhada |
 
 ### Aplicativo
 
 | Código | Tipo | Tela | Fase | Desenho |
 |---|---|---|---|---|
-| T31 | Tela | Configurações: contas, limites e aparência | Primeira entrega 💡 | Desenhada |
-| T63 | Tela | Perfis e contas: empresa e pessoal | Primeira entrega 💡 | Desenhada |
-| T64 | Tela | Seus aparelhos: continuar de outro lugar | Depois | Falta |
-| T60 | Tela | Privacidade: o que sai do computador | Em seguida | Falta |
-| T61 | Painel | Avisos e menu ao lado do relógio | Em seguida | Falta |
-| T74 | Painel | Guarazinho: ajuda em cima de qualquer tela | Primeira entrega 💡 | Desenhada |
-| T73 | Painel | Relatar problema e exportar seus dados | Segunda fase | Falta |
-| T32 | Diálogo | Atualização e novidades | Em seguida | Falta |
+| T31 | Tela | Configurações: contas, limites e aparência | Primeira entrega | Desenhada |
+| T63 | Tela | Perfis e contas: empresa e pessoal | Em seguida | Desenhada |
+| T64 | Tela | Seus aparelhos: continuar de outro lugar | Depois | Desenhada |
+| T60 | Tela | Privacidade: o que sai do computador | Primeira entrega | Desenhada |
+| T61 | Painel | Avisos e menu ao lado do relógio | Em seguida | Desenhada |
+| T74 | Painel | Guarazinho: ajuda em cima de qualquer tela | Primeira entrega | Desenhada |
+| T77 | Diálogo | O limite do plano acabou | Primeira entrega | Desenhada |
+| T73 | Painel | Relatar problema e exportar seus dados | Segunda fase | Desenhada |
+| T32 | Diálogo | Atualização e novidades | Em seguida | Desenhada |
 
 ## 4. Navegação
 
@@ -285,7 +288,7 @@ Fechada em 29/12/2026. O André respondeu "pode usar".
 | Cada decisão tem uma chave, e a nova substitui a antiga | Evita lembrar o que já não vale |
 | Gravar só no fim da tarefa, pela própria conversa, e pedir aprovação | Uma gravação por tarefa, com o cache ainda quente |
 | Não trocar de modelo no meio da tarefa | Cada modelo tem o próprio cache |
-| Terminais (T37) entra na primeira entrega e o quadro livre (T66) vai para depois | Terminal é uso diário. O quadro livre é o mais caro de fazer |
+| Terminais (T37), até 10, entra na primeira entrega e o quadro livre (T66) vai para depois | Terminal é uso diário. O quadro livre é o mais caro de fazer |
 
 Fontes: [cache do Claude Code](https://code.claude.com/docs/en/prompt-caching), [teste do mem0](https://upstash.com/kb/mem0-explained).
 
@@ -312,7 +315,48 @@ Pedido do André em 29/12/2026. A referência é a prancha "Movimento e som", no
 - **Arrastar:** o terminal inteiro segue o mouse e os outros abrem espaço antes de soltar. A cópia, em Worktrees, também.
 - **Espiar:** parar o mouse em um agente, em qualquer tela, mostra o terminal dele ao vivo, seguindo o mouse. Só leitura.
 - **Rolagem:** a barra do Windows nunca aparece. Nos blocos, uma linha fina e escura surge com o mouse em cima.
-- **Menu lateral:** recolhe para só ícones, com `Ctrl B`. A escolha fica salva.
+- **Menu lateral:** só ícones. Abre quando o mouse passa e fecha sozinho. `Ctrl B` deixa fixo.
+- **Guarazinho:** mora no canto inferior direito, em cima da barra de uso, sem cobrir a tela.
+
+### Rodada 6: conselho com o Codex ✅
+
+Feito em 29/12/2026, em duas rodadas, com o Codex lendo os documentos sem alterar nada. As telas e os cortes seguem o pedido do André de decidir o que falta.
+
+| Tema | Decisão |
+|---|---|
+| Diário da tarefa | Gravado o tempo todo, no computador, sem IA e sem senhas |
+| Validade da memória | Arquivo ligado mudou: a decisão fica "em dúvida". Só uma pessoa muda o que vale |
+| Guarazinho | Na primeira entrega, só com comandos locais |
+| Índice do código | Mapa mínimo de nomes e linhas já na primeira entrega. Ligações entre funções ficam para depois |
+| Economia de tokens | Nada vem ligado sem medir com e sem, no próprio projeto |
+| Ordem | Primeiro a prova por linha de comando. Terminal e diff no Tauri na mesma entrega |
+| O que a IA vai ler | Tela própria (T76), com origem, peso e corte item por item |
+
+**Prova da ideia:** abrir um repositório, criar a cópia, o Claude escreve, os testes rodam, o Codex revisa com o contexto certo, a pessoa aprova, a decisão é guardada e a tarefa seguinte a aproveita. Medir em 10 tarefas reais contra o uso direto dos programas.
+
+**Onde discordamos:** o Codex queria cortar o Guarazinho e começar só pela linha de comando. Aceitou o ajudante sem IA. A linha de comando ficou primeiro.
+
+#### Notas por funcionalidade
+
+Valor e risco de 0 a 10. São opinião, não medida. Risco alto pede cuidado.
+
+| Funcionalidade | Valor (Codex) | Valor (Claude) | Risco (Codex) | Está bom? |
+|---|---:|---:|---:|---|
+| Worktrees | 10 | 10 | 7 | Sim. É a base de tudo |
+| Terminais | 10 | 9 | 6 | Sim. Limite de 10 |
+| Histórico entre IAs | 10 | 10 | 8 | Sim. É o maior diferencial. Provar primeiro |
+| Memória | 10 | 9 | 7 | Sim, com validade e diário |
+| Canvas de fluxo | 9 | 8 | 8 | Sim, com poucos blocos |
+| Economia de tokens | 9 | 8 | 8 | Só com medida |
+| RAG e evals | 9 | 7 | 8 | Segunda fase |
+| Biblioteca de skills | 8 | 8 | 7 | Sim, com permissões à vista |
+| CI/CD | 8 | 7 | 8 | Começar só pelo arquivo do CI |
+| Conselho | 7 | 6 | 5 | Só em decisão difícil |
+| Guarazinho | 6 | 7 | 7 | Sim, sem IA no começo |
+| Quadro livre | 6 | 6 | 9 | Bonito, mas depois |
+| Equipe | 6 | 5 | 9 | Depois |
+| Bots | 5 | 6 | 9 | Depois |
+| Infra | 5 | 4 | 10 | Por último |
 
 ## 9. Ferramentas de design
 
