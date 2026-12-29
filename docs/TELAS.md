@@ -49,7 +49,7 @@ Levantamento de 24/12/2026, a partir dos sites, da documentação e das demonstr
 
 ## 3. Telas do Guará
 
-73 no total: 26 na primeira entrega (20 telas e 6 painéis dentro delas), 18 em seguida, 21 na segunda fase e 8 depois.
+74 no total: 26 na primeira entrega (20 telas e 6 painéis dentro delas), 19 em seguida, 21 na segunda fase e 8 depois.
 
 A divisão entre "primeira entrega" e "em seguida" é proposta e espera a aprovação do André. Na primeira entrega, 24 estão desenhadas, 1 em parte e 1 falta. Os códigos antigos (T01 a T32) não mudaram.
 
@@ -81,13 +81,13 @@ A divisão entre "primeira entrega" e "em seguida" é proposta e espera a aprova
 | Código | Tipo | Tela | Fase | Desenho |
 |---|---|---|---|---|
 | T07 | Tela | Canvas do fluxo, ao vivo | Primeira entrega 💡 | Desenhada |
-| T66 | Tela | Quadro livre: terminais, notas e loops ligados | Primeira entrega 💡 | Desenhada |
+| T66 | Tela | Quadro livre: terminais, notas e loops ligados | Em seguida | Desenhada |
 | T62 | Tela | Montar o time com ajuda da IA | Primeira entrega 💡 | Desenhada |
 | T08 | Painel | Bloco selecionado: IA, modelo, skills e limites | Primeira entrega 💡 | Desenhada |
 | T11 | Tela | Conversa e terminal do agente | Primeira entrega 💡 | Desenhada |
 | T12 | Painel | Precisa de você: perguntas e aprovações | Primeira entrega 💡 | Em parte |
-| T36 | Tela | Worktrees: agente, branch e mudanças de cada um | Primeira entrega 💡 | Desenhada |
-| T37 | Tela | Terminais lado a lado: Claude, Codex e projeto | Em seguida | Desenhada |
+| T36 | Tela | Worktrees: arrastar agentes e juntar na main | Primeira entrega 💡 | Desenhada |
+| T37 | Tela | Terminais: arrastar, dividir e guardar o arranjo | Primeira entrega 💡 | Desenhada |
 | T38 | Diálogo | Retomar depois de uma queda | Em seguida | Falta |
 | T14 | Diálogo | Busca e comandos (Ctrl+K) | Em seguida | Falta |
 | T39 | Tela | Editor de código com o agente ao lado | Segunda fase | Desenhada |
@@ -178,6 +178,7 @@ A divisão entre "primeira entrega" e "em seguida" é proposta e espera a aprova
 | T64 | Tela | Seus aparelhos: continuar de outro lugar | Depois | Falta |
 | T60 | Tela | Privacidade: o que sai do computador | Em seguida | Falta |
 | T61 | Painel | Avisos e menu ao lado do relógio | Em seguida | Falta |
+| T74 | Tela | Guarazinho: ajustar o Guará conversando | Em seguida | Desenhada |
 | T73 | Painel | Relatar problema e exportar seus dados | Segunda fase | Falta |
 | T32 | Diálogo | Atualização e novidades | Em seguida | Falta |
 
@@ -266,6 +267,29 @@ Fechada em 29/12/2026.
 | O canvas tem dois modos: Fluxo, que se organiza sozinho, e Livre, com quadros ligados | O Livre traz o melhor do Maestri, com loop que tem limite de voltas e de gasto |
 
 **Como fala com as IAs:** Claude Code por `claude -p`, em `stream-json`. Codex por `codex app-server`. Em 30/10/2026, a Anthropic informava que `claude -p` com login do plano gasta do limite do plano ([fonte](https://support.claude.com/en/articles/15036540-use-the-claude-agent-sdk-with-your-claude-plan)). Essa regra já mudou de rumo em 2026, então precisa ser conferida a cada versão.
+
+### Rodada 4: tela mexível, ajudante e memória 💡
+
+Propostas de 29/12/2026. Esperam a resposta do André.
+
+| Proposta | Motivo |
+|---|---|
+| Terminais: 1, 2 ou vários. Arrastar, dividir, mudar o tamanho e desfazer. O arranjo fica salvo por projeto | Cada tarefa pede uma tela diferente |
+| Tudo muda de lugar, menos a aprovação, os avisos e a barra de uso | O que protege a pessoa precisa estar sempre no mesmo lugar |
+| Só quem escreve ganha worktree. Revisor, conselho e planejador leem a cópia que já existe | O cache do Claude Code vale por pasta. Cada cópia nova começa sem cache e ocupa disco |
+| Soltar uma cópia na main abre a conferência. Nunca junta direto | Um arrasto errado não pode mudar a main |
+| Nomes mudam só na aparência. Pasta, comando e arquivo mantêm o nome técnico | Nada quebra, e a ajuda continua fazendo sentido |
+| Guarazinho: comando pronto primeiro, IA leve só se precisar, tudo com desfazer | Ajuda sem gastar em pedido simples |
+| Guarazinho não muda permissão, conta, limite de gasto nem regra de aprovação | O ajudante não pode abrir a própria porta |
+| Memória em arquivos Markdown no Git, com busca no SQLite. Sem mem0 na primeira versão | Um teste de terceiros mediu cerca de 12,4 mil tokens por gravação no mem0 aberto |
+| Cada decisão tem uma chave, e a nova substitui a antiga | Evita lembrar o que já não vale |
+| Gravar só no fim da tarefa, pela própria conversa, e pedir aprovação | Uma gravação por tarefa, com o cache ainda quente |
+| Não trocar de modelo no meio da tarefa | Cada modelo tem o próprio cache |
+| Terminais (T37) entra na primeira entrega e o quadro livre (T66) vai para depois | Terminal é uso diário. O quadro livre é o mais caro de fazer |
+
+Fontes: [cache do Claude Code](https://code.claude.com/docs/en/prompt-caching), [teste do mem0](https://upstash.com/kb/mem0-explained).
+
+**Marca:** nome desenhado a partir da Satoshi Bold, em curvas, com acento em pixels. Arquivos em `docs/marca/`. O Guarazinho em pixels é provisório.
 
 ## 9. Ferramentas de design
 
