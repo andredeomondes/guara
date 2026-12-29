@@ -49,44 +49,47 @@ Levantamento de 24/12/2026, a partir dos sites, da documentação e das demonstr
 
 ## 3. Telas do Guará
 
-65 no total: 40 na primeira versão, 17 na segunda fase e 8 depois.
+73 no total: 26 na primeira entrega (20 telas e 6 painéis dentro delas), 18 em seguida, 21 na segunda fase e 8 depois.
 
-Na primeira versão, 25 estão desenhadas, 1 em parte e 14 faltam. Os códigos antigos (T01 a T32) não mudaram.
+A divisão entre "primeira entrega" e "em seguida" é proposta e espera a aprovação do André. Na primeira entrega, 24 estão desenhadas, 1 em parte e 1 falta. Os códigos antigos (T01 a T32) não mudaram.
 
 ### Entrar
 
 | Código | Tipo | Tela | Fase | Desenho |
 |---|---|---|---|---|
-| T01 | Tela | Primeiro uso: só aparece se faltar algo | Primeira versão | Desenhada |
-| T02 | Tela | Início: projetos e o que precisa de você | Primeira versão | Desenhada |
-| T03 | Tela | Novo projeto: da ideia à proposta | Primeira versão | Desenhada |
-| T04 | Diálogo | Confiar nesta pasta? | Primeira versão | Desenhada |
-| T33 | Tela | Pasta aberta: o que o Guará encontrou | Primeira versão | Desenhada |
-| T34 | Tela | Ajustes do projeto: comandos, regras e limites | Primeira versão | Falta |
+| T01 | Tela | Primeiro uso: só aparece se faltar algo | Primeira entrega 💡 | Desenhada |
+| T02 | Tela | Início: projetos e o que precisa de você | Primeira entrega 💡 | Desenhada |
+| T03 | Tela | Novo projeto: da ideia à proposta | Primeira entrega 💡 | Desenhada |
+| T04 | Diálogo | Confiar nesta pasta? | Primeira entrega 💡 | Desenhada |
+| T33 | Tela | Pasta aberta: o que o Guará encontrou | Primeira entrega 💡 | Desenhada |
+| T34 | Tela | Ajustes do projeto: comandos, regras e limites | Em seguida | Falta |
 
 ### Planejar
 
 | Código | Tipo | Tela | Fase | Desenho |
 |---|---|---|---|---|
-| T05 | Tela | Entrevista e plano | Primeira versão | Desenhada |
-| T06 | Tela | Time recomendado e custo | Primeira versão | Desenhada |
-| T09 | Tela | Quadro de tarefas | Primeira versão | Desenhada |
-| T10 | Painel | Detalhe da tarefa e critérios de aceite | Primeira versão | Falta |
-| T35 | Diálogo | O plano mudou: o que fazer? | Primeira versão | Falta |
+| T05 | Tela | Entrevista e plano | Primeira entrega 💡 | Desenhada |
+| T06 | Tela | Time recomendado e custo | Primeira entrega 💡 | Desenhada |
+| T70 | Tela | Passo a passo para iniciantes | Segunda fase | Falta |
+| T71 | Tela | Conselheiro: RAG, fluxo ou agente? | Segunda fase | Falta |
+| T09 | Tela | Quadro de tarefas | Em seguida | Desenhada |
+| T10 | Painel | Detalhe da tarefa e critérios de aceite | Em seguida | Falta |
+| T35 | Diálogo | O plano mudou: o que fazer? | Em seguida | Falta |
 
 ### Trabalhar
 
 | Código | Tipo | Tela | Fase | Desenho |
 |---|---|---|---|---|
-| T07 | Tela | Canvas do fluxo, ao vivo | Primeira versão | Desenhada |
-| T62 | Tela | Montar o time com ajuda da IA | Primeira versão | Desenhada |
-| T08 | Painel | Bloco selecionado: IA, modelo, skills e limites | Primeira versão | Desenhada |
-| T11 | Tela | Conversa e terminal do agente | Primeira versão | Desenhada |
-| T12 | Painel | Precisa de você: perguntas e aprovações | Primeira versão | Em parte |
-| T36 | Tela | Worktrees: agente, branch e mudanças de cada um | Primeira versão | Desenhada |
-| T37 | Tela | Terminais lado a lado: Claude, Codex e projeto | Primeira versão | Desenhada |
-| T38 | Diálogo | Retomar depois de uma queda | Primeira versão | Falta |
-| T14 | Diálogo | Busca e comandos (Ctrl+K) | Primeira versão | Falta |
+| T07 | Tela | Canvas do fluxo, ao vivo | Primeira entrega 💡 | Desenhada |
+| T66 | Tela | Quadro livre: terminais, notas e loops ligados | Primeira entrega 💡 | Desenhada |
+| T62 | Tela | Montar o time com ajuda da IA | Primeira entrega 💡 | Desenhada |
+| T08 | Painel | Bloco selecionado: IA, modelo, skills e limites | Primeira entrega 💡 | Desenhada |
+| T11 | Tela | Conversa e terminal do agente | Primeira entrega 💡 | Desenhada |
+| T12 | Painel | Precisa de você: perguntas e aprovações | Primeira entrega 💡 | Em parte |
+| T36 | Tela | Worktrees: agente, branch e mudanças de cada um | Primeira entrega 💡 | Desenhada |
+| T37 | Tela | Terminais lado a lado: Claude, Codex e projeto | Em seguida | Desenhada |
+| T38 | Diálogo | Retomar depois de uma queda | Em seguida | Falta |
+| T14 | Diálogo | Busca e comandos (Ctrl+K) | Em seguida | Falta |
 | T39 | Tela | Editor de código com o agente ao lado | Segunda fase | Desenhada |
 | T40 | Tela | Prévia do app, apontando o que mudar | Segunda fase | Falta |
 | T13 | Tela | Conselho: debate entre as IAs | Segunda fase | Falta |
@@ -105,17 +108,17 @@ Na primeira versão, 25 estão desenhadas, 1 em parte e 14 faltam. Os códigos a
 
 | Código | Tipo | Tela | Fase | Desenho |
 |---|---|---|---|---|
-| T15 | Tela | Mudanças com comentários para o agente | Primeira versão | Desenhada |
-| T16 | Painel | Checagens antes de aprovar | Primeira versão | Desenhada |
-| T45 | Tela | Resolver conflito entre dois agentes | Primeira versão | Desenhada |
-| T46 | Diálogo | Juntar e apagar o worktree | Primeira versão | Falta |
+| T15 | Tela | Mudanças com comentários para o agente | Primeira entrega 💡 | Desenhada |
+| T16 | Painel | Checagens antes de aprovar | Primeira entrega 💡 | Desenhada |
+| T45 | Tela | Resolver conflito entre dois agentes | Primeira entrega 💡 | Desenhada |
+| T46 | Diálogo | Juntar e apagar o worktree | Primeira entrega 💡 | Falta |
 | T17 | Tela | Repositório: PRs, issues e CI | Segunda fase | Falta |
 
 ### Entregar
 
 | Código | Tipo | Tela | Fase | Desenho |
 |---|---|---|---|---|
-| T47 | Tela | Montar o CI: escolher as checagens | Primeira versão | Falta |
+| T47 | Tela | Montar o CI: escolher as checagens | Em seguida | Falta |
 | T48 | Tela | CI/CD em blocos, do teste ao deploy | Segunda fase | Falta |
 | T49 | Painel | CI falhou: mandar um agente corrigir | Segunda fase | Falta |
 | T18 | Tela | Deploy, ambientes e rollback | Segunda fase | Falta |
@@ -126,17 +129,19 @@ Na primeira versão, 25 estão desenhadas, 1 em parte e 14 faltam. Os códigos a
 
 | Código | Tipo | Tela | Fase | Desenho |
 |---|---|---|---|---|
-| T52 | Tela | Histórico compartilhado e troca de IA | Primeira versão | Desenhada |
-| T30 | Tela | Memória do projeto, com a sua aprovação | Primeira versão | Desenhada |
+| T52 | Tela | Histórico compartilhado e troca de IA | Primeira entrega 💡 | Desenhada |
+| T30 | Tela | Memória do projeto, com a sua aprovação | Primeira entrega 💡 | Desenhada |
 
 ### Qualidade e custo
 
 | Código | Tipo | Tela | Fase | Desenho |
 |---|---|---|---|---|
-| T19 | Tela | Custo e qualidade | Primeira versão | Desenhada |
-| T53 | Tela | Economia de tokens | Primeira versão | Desenhada |
-| T20 | Tela | Execução passo a passo | Primeira versão | Falta |
-| T21 | Tela | Evals: casos e resultados | Primeira versão | Falta |
+| T19 | Tela | Custo e qualidade | Primeira entrega 💡 | Desenhada |
+| T53 | Tela | Economia de tokens | Em seguida | Desenhada |
+| T20 | Tela | Execução passo a passo | Em seguida | Falta |
+| T69 | Tela | Plano de testes (QA) | Em seguida | Desenhada |
+| T72 | Tela | Uso do app criado: passos e erros | Segunda fase | Falta |
+| T21 | Tela | Evals: casos e resultados | Em seguida | Falta |
 | T22 | Tela | Laboratório RAG | Segunda fase | Falta |
 | T23 | Tela | Segurança: achados e correções | Segunda fase | Falta |
 | T24 | Tela | Teste de carga | Segunda fase | Falta |
@@ -145,11 +150,13 @@ Na primeira versão, 25 estão desenhadas, 1 em parte e 14 faltam. Os códigos a
 
 | Código | Tipo | Tela | Fase | Desenho |
 |---|---|---|---|---|
-| T25 | Tela | Skills: sugeridas, oficiais e comunidade | Primeira versão | Desenhada |
-| T54 | Tela | Página da skill: origem, licença e permissões | Primeira versão | Desenhada |
-| T26 | Tela | Agentes: os prontos e os seus | Primeira versão | Falta |
-| T55 | Tela | Criar agente: papel, modelo, skills e limites | Primeira versão | Desenhada |
+| T25 | Tela | Skills: sugeridas, oficiais e comunidade | Primeira entrega 💡 | Desenhada |
+| T54 | Tela | Página da skill: origem, licença e permissões | Em seguida | Desenhada |
+| T26 | Tela | Agentes: os prontos e os seus | Em seguida | Falta |
+| T55 | Tela | Criar agente: papel, modelo, skills e limites | Primeira entrega 💡 | Desenhada |
 | T27 | Tela | MCPs e permissão por ferramenta | Segunda fase | Falta |
+| T67 | Tela | Modelos prontos: harness, QA, Git e CI | Primeira entrega 💡 | Desenhada |
+| T68 | Tela | Regras de Git do projeto | Em seguida | Desenhada |
 | T56 | Tela | Meus fluxos e times salvos | Segunda fase | Falta |
 | T28 | Tela | Bases prontas | Depois | Falta |
 | T29 | Tela | Criar skill ou MCP | Depois | Falta |
@@ -166,12 +173,13 @@ Na primeira versão, 25 estão desenhadas, 1 em parte e 14 faltam. Os códigos a
 
 | Código | Tipo | Tela | Fase | Desenho |
 |---|---|---|---|---|
-| T31 | Tela | Configurações: contas, limites e aparência | Primeira versão | Falta |
-| T63 | Tela | Perfis e contas: empresa e pessoal | Primeira versão | Desenhada |
+| T31 | Tela | Configurações: contas, limites e aparência | Primeira entrega 💡 | Desenhada |
+| T63 | Tela | Perfis e contas: empresa e pessoal | Primeira entrega 💡 | Desenhada |
 | T64 | Tela | Seus aparelhos: continuar de outro lugar | Depois | Falta |
-| T60 | Tela | Privacidade: o que sai do computador | Primeira versão | Falta |
-| T61 | Painel | Avisos e menu ao lado do relógio | Primeira versão | Falta |
-| T32 | Diálogo | Atualização e novidades | Primeira versão | Falta |
+| T60 | Tela | Privacidade: o que sai do computador | Em seguida | Falta |
+| T61 | Painel | Avisos e menu ao lado do relógio | Em seguida | Falta |
+| T73 | Painel | Relatar problema e exportar seus dados | Segunda fase | Falta |
+| T32 | Diálogo | Atualização e novidades | Em seguida | Falta |
 
 ## 4. Navegação
 
@@ -242,10 +250,22 @@ Fechada em 29/12/2026.
 
 **Perfis:** cada perfil usa uma pasta própria para o login, com `CLAUDE_CONFIG_DIR` no Claude Code e `CODEX_HOME` no Codex. O Guará não copia nem lê senhas. Falta testar no Windows. Trocar de perfil serve para separar trabalho e vida pessoal, não para fugir do limite do plano.
 
-**Sugestões ainda sem resposta 💡**
-
-- LangGraph e LangChain não entram no motor, que é em Rust. Entram como tipo de projeto: base pronta e, na segunda fase, ver o grafo (T65).
+- LangGraph e LangChain não entram no motor, que é em Rust. Entram como tipo de projeto, com o grafo visível na segunda fase (T65).
 - Aparelhos: o que vale para todos vai pelo Git. Continuar uma tarefa em outro computador fica para depois (T64).
+
+### Rodada 3: contas, modelos e quadro livre ✅
+
+Fechada em 29/12/2026.
+
+| Decisão | Motivo |
+|---|---|
+| Dois perfis podem rodar juntos, mas nunca duas contas no mesmo projeto | Não mistura empresa e pessoal |
+| Limite do plano acabou: avisar, salvar e oferecer esperar ou usar a outra IA | O Guará nunca troca de conta sozinho |
+| Claude e Codex rodam pelo programa instalado e pelo login da pessoa | Usa o plano, sem chave de API. A chave é opcional |
+| Harness, QA, Git e CI começam de modelos, e a versão da pessoa fica no projeto | Pronto para iniciante, livre para quem sabe |
+| O canvas tem dois modos: Fluxo, que se organiza sozinho, e Livre, com quadros ligados | O Livre traz o melhor do Maestri, com loop que tem limite de voltas e de gasto |
+
+**Como fala com as IAs:** Claude Code por `claude -p`, em `stream-json`. Codex por `codex app-server`. Em 30/10/2026, a Anthropic informava que `claude -p` com login do plano gasta do limite do plano ([fonte](https://support.claude.com/en/articles/15036540-use-the-claude-agent-sdk-with-your-claude-plan)). Essa regra já mudou de rumo em 2026, então precisa ser conferida a cada versão.
 
 ## 9. Ferramentas de design
 
@@ -259,3 +279,69 @@ Checado em 29/12/2026, na documentação de cada uma.
 | Claude Design | Comandos `/design` e `/design-sync` | Não encontrei | Só pelo Claude |
 
 Fontes: [Figma](https://developers.figma.com/docs/figma-mcp-server/write-to-canvas), [Paper](https://paper.design/docs/mcp), [Claude Design](https://thenewstack.io/anthropic-claude-design-overhaul/).
+
+## 10. Conferência: cada requisito tem tela?
+
+Feita em 29/12/2026. Dos 59 requisitos, 58 têm tela. O RF-42 é técnico e não precisa.
+
+| Requisito | Telas |
+|---|---|
+| RF-01 Criar projeto do zero ou da base RAG | T03 |
+| RF-02 Abrir repositório existente e detectar a tecnologia | T33 |
+| RF-03 Checar pré-requisitos e login dos agentes | T01 |
+| RF-04 Entrevistar e gerar plano editável com critérios de aceite | T05 |
+| RF-05 Dividir o plano em tarefas com dependências | T05, T09 |
+| RF-48 Quadro de tarefas opcional, ligado aos agentes | T09 |
+| RF-54 Modo guiado para iniciantes | T70 |
+| RF-06 Outras cinco bases prontas | T28 |
+| RF-07 Harness versionado, sem segredos e com migração | T67, T34 |
+| RF-08 Recomendar agentes e skills pela stack e pelo objetivo, com o motivo | T06 |
+| RF-49 Memória própria do Guará, comum às IAs e à equipe pelo Git | T30 |
+| RF-09 Conselheiro técnico: RAG, workflow ou agente? | T71 |
+| RF-10 Harness para outros tipos de projeto | T67 |
+| RF-56 Índice local do código, para a IA ler menos | T53 |
+| RF-11 Claude Code e Codex no mesmo projeto | T07, T66 |
+| RF-12 Pausar, cancelar e retomar após queda | T38, T07 |
+| RF-13 Loops com limite de voltas, tempo e gasto | T66, T07 |
+| RF-50 Criar agentes próprios: papel, modelo e skills | T55 |
+| RF-14 Modo híbrido: uma IA faz, outra revisa | T67, T07 |
+| RF-15 Agentes em paralelo, cada um no seu worktree | T36 |
+| RF-57 Modelo certo por tarefa, subindo de nível só se falhar | T08, T55 |
+| RF-16 Agentes de segurança e otimização | T23, T26 |
+| RF-17 Conselho entre as IAs conectadas: ideia, segurança, arquitetura | T13 |
+| RF-18 Ver o fluxo ao vivo, com estado e custo | T07, T66 |
+| RF-19 Configurar blocos: agente, modelo e skills | T08 |
+| RF-20 Desenhar e ajustar o fluxo a partir de um grafo padrão | T07, T62 |
+| RF-51 Salvar e reutilizar times e fluxos próprios | T56 |
+| RF-21 Anotações e desenho livre | T66 |
+| RF-22 Skills recomendadas, com origem, licença e versão travada | T25, T54 |
+| RF-23 Skills próprias de front, back, otimização e segurança | T25 |
+| RF-24 Catálogo de MCPs com permissão por ferramenta | T27 |
+| RF-25 Assistentes para criar skills e MCPs | T29 |
+| RF-26 Biblioteca pública | T25 |
+| RF-27 30 casos de teste de exemplo, editáveis | T21 |
+| RF-28 Medir busca e resposta separadamente | T21 |
+| RF-29 Comparar chunking, busca e modelos | T22 |
+| RF-30 Juiz calibrado com notas humanas | T21 |
+| RF-31 Ataques simulados ao produto | T23 |
+| RF-52 Testes de carga com limite de gasto | T24 |
+| RF-32 Modo restrito até a pessoa confiar no repositório | T04 |
+| RF-33 Permissões de leitura, escrita, comandos e rede | T55, T34 |
+| RF-34 Segredos no cofre do sistema | T31 |
+| RF-35 Mostrar quais dados saem da máquina | T60 |
+| RF-36 Análise de código e dependências | T23 |
+| RF-55 Conectar ao GitHub: criar repositório, commit e PR | T63, T46 |
+| RF-37 Aprovar o diff antes de incorporar | T15 |
+| RF-38 Gerar CI com testes e evals | T47, T67 |
+| RF-39 Painel de PRs, CI e falhas | T17 |
+| RF-40 Mandar um agente corrigir o CI | T49 |
+| RF-41 Deploy guiado e rollback com aprovação | T18 |
+| RF-42 MCP próprio da IDE | Não precisa |
+| RF-43 Uso por etapa: medido, estimado ou desconhecido | T19 |
+| RF-44 Teto estimado, com interrupção automática | T31, T08 |
+| RF-45 Registro de passos, ferramentas e duração | T20 |
+| RF-53 Painel visual: custo do desenvolvimento e qualidade do produto | T19 |
+| RF-58 Mostrar aproveitamento do cache e desperdício | T53 |
+| RF-46 Tracing do produto criado | T72 |
+| RF-59 Medir economia comparando com e sem cada recurso | T53 |
+| RF-47 Erro em produção vira tarefa | T72 |

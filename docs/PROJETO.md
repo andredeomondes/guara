@@ -620,4 +620,4 @@ Depois disso: conselho, agentes de segurança e otimização, testes de carga, �
 2. Embeddings da base RAG? Sugestão: OpenAI por padrão, trocável
 3. Idiomas do app? Sugestão: português e inglês desde o início
 4. Telemetria? Sugestão: nenhuma por padrão
-5. Limite da assinatura acabou: avisar, esperar e só trocar de IA se a pessoa escolher?
+5. Limite da assinatura: decidido em 29/12/2026. Avisar, salvar e oferecer esperar ou usar a outra IA. Nunca trocar de conta sozinho
