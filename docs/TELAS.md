@@ -175,7 +175,7 @@ Todas estão desenhadas no canvas, com cliques e arrastos de exemplo. A primeira
 
 | Código | Tipo | Tela | Fase | Desenho |
 |---|---|---|---|---|
-| T31 | Tela | Configurações: contas, limites e aparência | Primeira entrega | Desenhada |
+| T31 | Tela | Ajustes: contas, limites e aparência | Primeira entrega | Desenhada |
 | T63 | Tela | Perfis e contas: empresa e pessoal | Em seguida | Desenhada |
 | T64 | Tela | Seus aparelhos: continuar de outro lugar | Depois | Desenhada |
 | T60 | Tela | Privacidade: o que sai do computador | Primeira entrega | Desenhada |
@@ -187,11 +187,26 @@ Todas estão desenhadas no canvas, com cliques e arrastos de exemplo. A primeira
 
 ## 4. Navegação
 
-- **Lateral:** Início, Trabalho, Revisão, Qualidade, Biblioteca. Configurações embaixo.
-- **Trabalho:** alterna entre canvas e quadro. São duas visões das mesmas tarefas.
-- **Topo:** projeto, gasto da execução, teto e botão de pausa.
-- **Direita:** painel do item selecionado.
-- **Rodapé:** uso do plano Claude e Codex.
+Fechada em 29/12/2026, em conselho com o Codex. São 7 destinos, com no máximo 5 abas cada. O resto fica em um botão "Mais", sempre visível.
+
+| Bloco | Destino | Abas | Mais |
+|---|---|---|---|
+| Projeto atual | Início | sem abas | nada |
+| Projeto atual | Trabalho | Fluxo, Tarefas, Terminais, Cópias, Conselho | Planejamento: Planejar, Montar o time, Corrida, Que tipo de IA?; Fluxos: Quadro livre, Fluxos salvos, Grafo LangGraph; Execução e Git: Conversa do agente, Execução passo a passo, Conflitos, Regras do Git |
+| Projeto atual | Projeto | Arquivos, Prévia, Design, Memória, Histórico | Editor, O que a IA lê, Estilo do projeto, Ajustes do projeto, Equipe |
+| Projeto atual | Entrega | Revisar, PRs, issues e CI, Publicar | Checagens, CI/CD, Segredos, Infra |
+| Projeto atual | Qualidade | Testes, Segurança, Evals, Custo, Economia | Laboratório RAG, Carga, Uso do app |
+| Aplicativo | Biblioteca | Skills, Agentes, MCPs, Bots, Modelos | Criar skill, Criar bot |
+| Aplicativo | Ajustes | Geral, Perfis e contas, Privacidade, Aparelhos | Ferramentas de design, Relatar problema |
+
+- **Lateral:** ícone com nome sempre visível. Passar o mouse abre tarefas recentes, Nova tarefa, busca e perfil, por cima da tela. Ctrl+B fixa aberta.
+- **Topo:** voltar e avançar (Alt+← e Alt+→), troca de projeto, abas da área e avisos.
+- **Troca de projeto:** também leva a Novo projeto, Abrir uma pasta, Bases prontas, Passo a passo, Ajustes e Equipe do projeto.
+- **Botão Mais:** quando uma tela dele está aberta, o nome dela aparece no lugar de "Mais".
+- **Rodapé:** uso das IAs abre Economia, gasto do dia abre Custo, e "esperam você" abre a lista do que precisa de resposta.
+- **Ctrl+K:** encontra todas as telas. Nenhuma existe só ali.
+- **Regra:** nunca mais de dois níveis. Tela nova entra em um "Mais" antes de virar aba.
+- **A testar com gente de verdade:** achar Terminais, Design e Cópias em até 5 segundos, sem ajuda.
 
 ## 5. Estados que toda tela precisa ter
 
@@ -336,7 +351,21 @@ Feito em 29/12/2026, em duas rodadas, com o Codex lendo os documentos sem altera
 
 **Onde discordamos:** o Codex queria cortar o Guarazinho e começar só pela linha de comando. Aceitou o ajudante sem IA. A linha de comando ficou primeiro.
 
-#### Notas por funcionalidade
+### Rodada 7: navegação ✅
+
+Feita em 29/12/2026, em duas rodadas com o Codex. O menu tinha 13 ícones sem nome e misturava critérios.
+
+| Ponto | Codex queria | Claude queria | Ficou |
+|---|---|---|---|
+| Destinos | 5 e Configurações | Separar Trabalho de Projeto | 7, em dois blocos |
+| Abas em Trabalho | 7 | No máximo 5 | 5, e o resto em "Mais" |
+| "Mais" de Trabalho | Dividir por assunto | Lista simples | Três títulos |
+| Nomes | Sempre visíveis | Igual | Sempre visíveis |
+| Caminho no topo | Projeto, área e tela | Sem caminho longo | Só projeto e abas |
+
+A tabela completa está na seção 4.
+
+### Notas por funcionalidade
 
 Valor e risco de 0 a 10. São opinião, não medida. Risco alto pede cuidado.
 
