@@ -308,6 +308,10 @@ Pedido do André em 29/12/2026. A referência é a prancha "Movimento e som", no
 | Menos movimento | Se o sistema pede, nada se mexe |
 
 - **Guarazinho:** pop-up em cima de qualquer tela. Sabe em que tela a pessoa está, voa até o botão certo e, em ação segura, clica por ela. Nunca aprova, junta ou publica.
+- **Terminal:** recolher vira uma faixa no mesmo lugar, ampliar ocupa tudo, "Todos" mostra cada agente, e tirar da tela não para o agente.
+- **Arrastar:** o terminal inteiro segue o mouse e os outros abrem espaço antes de soltar. A cópia, em Worktrees, também.
+- **Espiar:** parar o mouse em um agente, em qualquer tela, mostra o terminal dele ao vivo, seguindo o mouse. Só leitura.
+- **Rolagem:** a barra do Windows nunca aparece. Nos blocos, uma linha fina e escura surge com o mouse em cima.
 - **Menu lateral:** recolhe para só ícones, com `Ctrl B`. A escolha fica salva.
 
 ## 9. Ferramentas de design
