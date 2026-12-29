@@ -30,6 +30,7 @@ Se o código ou uma tarefa contrariar esses documentos, pare e pergunte.
 - Crie uma parte nova em `crates/` só na tarefa que precisar dela.
 - Nunca grave senha, token ou chave no código, nos registros ou nos documentos.
 - Dependência nova precisa de motivo no PR.
+- A autoria é só de pessoas. Nenhuma IA aparece como autora, coautora ou no rodapé de commits, PRs e issues.
 
 ## Conferir antes de entregar
 

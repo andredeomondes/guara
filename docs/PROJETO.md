@@ -616,7 +616,7 @@ Depois disso: conselho, agentes de segurança e otimização, testes de carga, �
 
 ## 23. Decisões em aberto ❓
 
-1. Símbolo: lobo-guará ou a ave guará? Sugestão: lobo, com laranja como cor da marca
+1. Símbolo: decidido em 29/12/2026. Lobo-guará formando o G, desenho do André, em `docs/marca/guara.svg`
 2. Embeddings da base RAG? Sugestão: OpenAI por padrão, trocável
 3. Idiomas do app? Sugestão: português e inglês desde o início
 4. Telemetria? Sugestão: nenhuma por padrão

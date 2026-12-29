@@ -49,69 +49,125 @@ Levantamento de 24/12/2026, a partir dos sites, da documentação e das demonstr
 
 ## 3. Telas do Guará
 
-32 no total: 23 na primeira versão, 7 na segunda fase e 2 depois.
+61 no total: 38 na primeira versão, 16 na segunda fase e 7 depois.
 
-### Entrada
+Na primeira versão, 14 estão desenhadas, 2 em parte e 22 faltam. Os códigos antigos (T01 a T32) não mudaram.
 
-| Código | Tipo | Tela | Fase |
-|---|---|---|---|
-| T01 | Tela | Boas-vindas e diagnóstico: login, Git e versões | Primeira versão |
-| T02 | Tela | Início: projetos e o que precisa de você | Primeira versão |
-| T03 | Tela | Novo projeto: zero, base pronta ou pasta existente | Primeira versão |
-| T04 | Diálogo | Confiar neste repositório? | Primeira versão |
-| T05 | Tela | Entrevista e plano | Primeira versão |
-| T06 | Tela | Time recomendado: agentes, skills, custo e motivo | Primeira versão |
+### Entrar
 
-### Trabalho
+| Código | Tipo | Tela | Fase | Desenho |
+|---|---|---|---|---|
+| T01 | Tela | Primeiro uso: só aparece se faltar algo | Primeira versão | Desenhada |
+| T02 | Tela | Início: projetos e o que precisa de você | Primeira versão | Desenhada |
+| T03 | Tela | Novo projeto: da ideia à proposta | Primeira versão | Em parte |
+| T04 | Diálogo | Confiar nesta pasta? | Primeira versão | Falta |
+| T33 | Tela | Pasta aberta: o que o Guará encontrou | Primeira versão | Falta |
+| T34 | Tela | Ajustes do projeto: comandos, regras e limites | Primeira versão | Falta |
 
-| Código | Tipo | Tela | Fase |
-|---|---|---|---|
-| T07 | Tela | Canvas do fluxo, ao vivo | Primeira versão |
-| T08 | Painel | Inspetor do bloco: papel, modelo, skills, limites | Primeira versão |
-| T09 | Tela | Quadro de tarefas | Primeira versão |
-| T10 | Painel | Detalhe da tarefa e critérios de aceite | Primeira versão |
-| T11 | Tela | Sessão do agente: conversa e terminal | Primeira versão |
-| T12 | Painel | Precisa de você: perguntas e aprovações | Primeira versão |
-| T14 | Diálogo | Busca e comandos (Ctrl+K) | Primeira versão |
-| T30 | Tela | Memória do projeto: decisões e contratos | Primeira versão |
-| T13 | Tela | Conselho: debate entre IAs | Segunda fase |
+### Planejar
 
-### Revisão e entrega
+| Código | Tipo | Tela | Fase | Desenho |
+|---|---|---|---|---|
+| T05 | Tela | Entrevista e plano | Primeira versão | Desenhada |
+| T06 | Tela | Time recomendado e custo | Primeira versão | Desenhada |
+| T09 | Tela | Quadro de tarefas | Primeira versão | Desenhada |
+| T10 | Painel | Detalhe da tarefa e critérios de aceite | Primeira versão | Falta |
+| T35 | Diálogo | O plano mudou: o que fazer? | Primeira versão | Falta |
 
-| Código | Tipo | Tela | Fase |
-|---|---|---|---|
-| T15 | Tela | Diff com comentários para o agente | Primeira versão |
-| T16 | Painel | Checagens antes do merge | Primeira versão |
-| T17 | Tela | Repositório: PRs, CI e falhas | Segunda fase |
-| T18 | Tela | Deploy, ambientes e rollback | Segunda fase |
+### Trabalhar
 
-### Qualidade
+| Código | Tipo | Tela | Fase | Desenho |
+|---|---|---|---|---|
+| T07 | Tela | Canvas do fluxo, ao vivo | Primeira versão | Desenhada |
+| T08 | Painel | Bloco selecionado: IA, modelo, skills e limites | Primeira versão | Desenhada |
+| T11 | Tela | Conversa e terminal do agente | Primeira versão | Desenhada |
+| T12 | Painel | Precisa de você: perguntas e aprovações | Primeira versão | Em parte |
+| T36 | Tela | Worktrees: agente, branch e mudanças de cada um | Primeira versão | Falta |
+| T37 | Tela | Terminais lado a lado: Claude, Codex e projeto | Primeira versão | Falta |
+| T38 | Diálogo | Retomar depois de uma queda | Primeira versão | Falta |
+| T14 | Diálogo | Busca e comandos (Ctrl+K) | Primeira versão | Falta |
+| T39 | Tela | Editor de código com o agente ao lado | Segunda fase | Desenhada |
+| T40 | Tela | Prévia do app, apontando o que mudar | Segunda fase | Falta |
+| T13 | Tela | Conselho: debate entre as IAs | Segunda fase | Falta |
+| T41 | Tela | Corrida: a mesma tarefa em duas IAs | Depois | Falta |
 
-| Código | Tipo | Tela | Fase |
-|---|---|---|---|
-| T19 | Tela | Painel de custo e qualidade | Primeira versão |
-| T20 | Tela | Execução passo a passo | Primeira versão |
-| T21 | Tela | Evals: casos e resultados | Primeira versão |
-| T22 | Tela | Laboratório RAG: comparar buscas e prompts | Segunda fase |
-| T23 | Tela | Segurança: achados e correções | Segunda fase |
-| T24 | Tela | Teste de carga | Segunda fase |
+### Design
+
+| Código | Tipo | Tela | Fase | Desenho |
+|---|---|---|---|---|
+| T42 | Tela | Aprovar o design antes do código | Segunda fase | Falta |
+| T43 | Tela | Conectar Claude Design, Figma ou Paper | Segunda fase | Falta |
+| T44 | Tela | Estilo do projeto: cores, letras e peças | Segunda fase | Falta |
+
+### Revisar e juntar
+
+| Código | Tipo | Tela | Fase | Desenho |
+|---|---|---|---|---|
+| T15 | Tela | Mudanças com comentários para o agente | Primeira versão | Desenhada |
+| T16 | Painel | Checagens antes de aprovar | Primeira versão | Desenhada |
+| T45 | Tela | Resolver conflito entre dois agentes | Primeira versão | Falta |
+| T46 | Diálogo | Juntar e apagar o worktree | Primeira versão | Falta |
+| T17 | Tela | Repositório: PRs, issues e CI | Segunda fase | Falta |
+
+### Entregar
+
+| Código | Tipo | Tela | Fase | Desenho |
+|---|---|---|---|---|
+| T47 | Tela | Montar o CI: escolher as checagens | Primeira versão | Falta |
+| T48 | Tela | CI/CD em blocos, do teste ao deploy | Segunda fase | Falta |
+| T49 | Painel | CI falhou: mandar um agente corrigir | Segunda fase | Falta |
+| T18 | Tela | Deploy, ambientes e rollback | Segunda fase | Falta |
+| T50 | Tela | Variáveis e segredos por ambiente | Segunda fase | Falta |
+| T51 | Tela | Infra: serviços, banco, domínio e custo | Depois | Falta |
+
+### Histórico e memória
+
+| Código | Tipo | Tela | Fase | Desenho |
+|---|---|---|---|---|
+| T52 | Tela | Histórico compartilhado e troca de IA | Primeira versão | Desenhada |
+| T30 | Tela | Memória do projeto, com a sua aprovação | Primeira versão | Falta |
+
+### Qualidade e custo
+
+| Código | Tipo | Tela | Fase | Desenho |
+|---|---|---|---|---|
+| T19 | Tela | Custo e qualidade | Primeira versão | Desenhada |
+| T53 | Tela | Economia de tokens | Primeira versão | Desenhada |
+| T20 | Tela | Execução passo a passo | Primeira versão | Falta |
+| T21 | Tela | Evals: casos e resultados | Primeira versão | Falta |
+| T22 | Tela | Laboratório RAG | Segunda fase | Falta |
+| T23 | Tela | Segurança: achados e correções | Segunda fase | Falta |
+| T24 | Tela | Teste de carga | Segunda fase | Falta |
 
 ### Biblioteca
 
-| Código | Tipo | Tela | Fase |
-|---|---|---|---|
-| T25 | Tela | Skills: recomendadas, oficiais e comunidade | Primeira versão |
-| T26 | Tela | Agentes: padrão e os seus | Primeira versão |
-| T27 | Tela | MCPs e permissões | Segunda fase |
-| T28 | Tela | Bases prontas | Depois |
-| T29 | Tela | Criador de skills e MCPs | Depois |
+| Código | Tipo | Tela | Fase | Desenho |
+|---|---|---|---|---|
+| T25 | Tela | Skills: sugeridas, oficiais e comunidade | Primeira versão | Desenhada |
+| T54 | Tela | Página da skill: origem, licença e permissões | Primeira versão | Falta |
+| T26 | Tela | Agentes: os prontos e os seus | Primeira versão | Falta |
+| T55 | Tela | Criar agente: papel, modelo, skills e limites | Primeira versão | Falta |
+| T27 | Tela | MCPs e permissão por ferramenta | Segunda fase | Falta |
+| T56 | Tela | Meus fluxos e times salvos | Segunda fase | Falta |
+| T28 | Tela | Bases prontas | Depois | Falta |
+| T29 | Tela | Criar skill ou MCP | Depois | Falta |
+
+### Bots e equipe
+
+| Código | Tipo | Tela | Fase | Desenho |
+|---|---|---|---|---|
+| T57 | Tela | Bots: pedidos e regras | Depois | Desenhada |
+| T58 | Tela | Criar bot: quando começa e o que pode | Depois | Falta |
+| T59 | Tela | Equipe: quem muda, aprova e publica | Depois | Desenhada |
 
 ### Aplicativo
 
-| Código | Tipo | Tela | Fase |
-|---|---|---|---|
-| T31 | Tela | Configurações: contas, limites, aparência | Primeira versão |
-| T32 | Diálogo | Atualização disponível e novidades | Primeira versão |
+| Código | Tipo | Tela | Fase | Desenho |
+|---|---|---|---|---|
+| T31 | Tela | Configurações: contas, limites e aparência | Primeira versão | Falta |
+| T60 | Tela | Privacidade: o que sai do computador | Primeira versão | Falta |
+| T61 | Painel | Avisos e menu ao lado do relógio | Primeira versão | Falta |
+| T32 | Diálogo | Atualização e novidades | Primeira versão | Falta |
 
 ## 4. Navegação
 
@@ -127,7 +183,9 @@ Vazio, carregando, trabalhando, precisa de você, erro, pausado, teto de gasto a
 
 ## 6. O que não copiar agora
 
-Celular, servidores remotos, navegador embutido, robôs de chat, editor completo e dezenas de agentes compatíveis. São caros de manter e não são o nosso diferencial.
+Celular, servidores remotos, robôs em Slack ou e-mail e dezenas de agentes compatíveis. São caros de manter e não são o nosso diferencial.
+
+Editor, prévia do app, bots e equipe entraram no mapa, mas ficam fora da primeira versão.
 
 ## 7. Skills para planejar as telas
 
@@ -139,3 +197,40 @@ Celular, servidores remotos, navegador embutido, robôs de chat, editor completo
 | 4 | `impeccable` (`shape` e `critique`) | Direção visual e crítica |
 | 5 | `to-spec` | Especificação por tela |
 | 6 | `to-tickets` | Tarefas com dependências |
+
+## 8. Jornadas
+
+Decisões da entrevista com o André. As jornadas 2 a 7 ainda vão ser fechadas.
+
+### Jornada 1: criar ou abrir um projeto ✅
+
+Fechada em 29/12/2026.
+
+| Decisão | Motivo |
+|---|---|
+| A primeira tela é "por onde começar". A checagem só aparece se faltar algo | Quem já tem tudo não perde tempo |
+| O mínimo é Git e uma IA. O GitHub é pedido no primeiro PR | Ninguém trava na porta |
+| Do zero, a ideia vem primeiro. O Guará propõe nome, pasta e base | Iniciante não sabe escolher a base |
+| Em pasta existente, o Guará só lê depois do "confio". Cria `.guara/` só com aceite | Não mexe no projeto sem avisar |
+
+| Tela | Objetivo | Mostra | Ações | Estados |
+|---|---|---|---|---|
+| T01 Primeiro uso | Resolver o que falta | Git, Claude e Codex, com o que fazer em cada um | Entrar, checar de novo, continuar | Tudo certo (não aparece), falta Git, nenhuma IA, login falhou |
+| T03 Novo projeto | Ir da ideia ao projeto | Campo da ideia e, depois, nome, pasta e base propostos | Trocar qualquer item, criar | Vazio, pensando, proposta, pasta já existe, erro ao criar |
+| T04 Confiar nesta pasta? | Evitar rodar código de estranhos | Caminho, origem e o que fica bloqueado até confiar | Confiar, abrir só para ler, cancelar | Pasta nova, já confiada |
+| T33 Pasta aberta | Conferir se o Guará entendeu | Tecnologia, comando de teste e regras que já existem | Corrigir, aceitar `.guara/`, seguir sem criar | Lendo, encontrado, não reconhecido, sem Git, mudanças não salvas |
+
+Falta decidir: o que fazer com pasta sem Git, mudanças não salvas e login que falha.
+
+## 9. Ferramentas de design
+
+Checado em 29/12/2026, na documentação de cada uma.
+
+| Ferramenta | Claude Code | Codex | Como entra |
+|---|---|---|---|
+| Skill `frontend-design` | Sim | A conferir | Biblioteca de skills |
+| Figma | Lê e escreve | Lê e escreve | MCP oficial. Escrever pede plano pago |
+| Paper | Lê e escreve | Lê e escreve | MCP do Paper Desktop, que precisa estar aberto |
+| Claude Design | Comandos `/design` e `/design-sync` | Não encontrei | Só pelo Claude |
+
+Fontes: [Figma](https://developers.figma.com/docs/figma-mcp-server/write-to-canvas), [Paper](https://paper.design/docs/mcp), [Claude Design](https://thenewstack.io/anthropic-claude-design-overhaul/).
