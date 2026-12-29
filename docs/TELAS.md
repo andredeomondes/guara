@@ -49,7 +49,7 @@ Levantamento de 24/12/2026, a partir dos sites, da documentação e das demonstr
 
 ## 3. Telas do Guará
 
-78 no total: 24 na primeira entrega (16 telas e 8 painéis dentro delas), 25 em seguida, 21 na segunda fase e 8 depois.
+84 no total: 26 na primeira entrega (16 telas e 10 painéis dentro delas), 28 em seguida, 22 na segunda fase e 8 depois.
 
 Todas estão desenhadas no canvas, com cliques e arrastos de exemplo. A primeira entrega foi decidida em 29/12/2026, depois do conselho com o Codex. Os códigos antigos (T01 a T32) não mudaram.
 
@@ -182,7 +182,13 @@ Todas estão desenhadas no canvas, com cliques e arrastos de exemplo. A primeira
 | T61 | Painel | Avisos e menu ao lado do relógio | Em seguida | Desenhada |
 | T74 | Painel | Guarazinho: ajuda em cima de qualquer tela | Primeira entrega | Desenhada |
 | T77 | Diálogo | O limite do plano acabou | Primeira entrega | Desenhada |
-| T78 | Tela | Agora: lista de tarefas, terminal, mudanças e aprovação juntos | Primeira entrega | Desenhada |
+| T78 | Tela | Agora: abas misturadas, terminal, mudanças e aprovação juntos | Primeira entrega | Desenhada |
+| T79 | Painel | Git, arquivos e conversas antigas ao lado do terminal | Primeira entrega | Desenhada |
+| T80 | Diálogo | Nova tarefa em uma janela só | Primeira entrega | Desenhada |
+| T81 | Tela | Personalizar: cor, tamanho, menu e layouts, com prévia | Em seguida | Desenhada |
+| T82 | Tela | Quem faz o quê: a IA certa para cada trabalho | Em seguida | Desenhada |
+| T83 | Tela | Diagnóstico: o que falta, o que mudou e como desfazer | Em seguida | Desenhada |
+| T84 | Tela | Resumo do dia: 3 prioridades | Segunda fase | Desenhada |
 | T73 | Painel | Relatar problema e exportar seus dados | Segunda fase | Desenhada |
 | T32 | Diálogo | Atualização e novidades | Em seguida | Desenhada |
 
@@ -192,13 +198,13 @@ Fechada em 29/12/2026, em conselho com o Codex. Ajustada no mesmo dia, a pedido 
 
 | Bloco | Destino | Abas | Mais |
 |---|---|---|---|
-| Projeto atual | Início | sem abas | nada |
-| Projeto atual | Trabalho | Agora, Fluxo, Tarefas, Terminais | Planejamento: Planejar, Montar o time, Conselho, Corrida, Que tipo de IA?; Fluxos: Quadro livre, Fluxos salvos, Grafo LangGraph; Execução e Git: Cópias, Conversa do agente, Execução passo a passo, Conflitos, Regras do Git |
+| Projeto atual | Início | Início, Resumo do dia | nada |
+| Projeto atual | Trabalho | Agora, Fluxo, Tarefas, Terminais | Planejamento: Planejar, Montar o time, Quem faz o quê, Conselho, Corrida, Que tipo de IA?; Fluxos: Quadro livre, Fluxos salvos, Grafo LangGraph; Execução e Git: Cópias, Conversa do agente, Execução passo a passo, Conflitos, Regras do Git |
 | Projeto atual | Projeto | Arquivos, Prévia, Design, Memória, Histórico | Editor, O que a IA lê, Estilo do projeto, Ajustes do projeto, Equipe |
 | Projeto atual | Entrega | Revisar, PRs, issues e CI, Publicar | Checagens, CI/CD, Segredos, Infra |
 | Projeto atual | Qualidade | Testes, Segurança, Evals, Custo, Economia | Laboratório RAG, Carga, Uso do app |
 | Projeto atual | Biblioteca | Skills, Agentes, MCPs, Bots, Modelos | Criar skill, Criar bot |
-| Aplicativo | Ajustes | Geral, Perfis e contas, Privacidade, Aparelhos | Ferramentas de design, Relatar problema |
+| Aplicativo | Ajustes | Geral, Personalizar, Perfis e contas, Privacidade, Aparelhos | Diagnóstico, Ferramentas de design, Relatar problema |
 
 - **Lateral:** Nova tarefa, busca, destinos com nome e tarefas por estado. Ctrl+B recolhe. Recolhida, passar o mouse abre por cima da tela.
 - **Topo:** voltar e avançar (Alt+← e Alt+→), troca de projeto, abas da área e avisos.
@@ -397,6 +403,36 @@ Pedido do André em 29/12/2026, com Orca, Octo e Kern como referência. Copiamos
 | Fica nosso: lobo no Início, Guarazinho no vidro, aprovação com testes e revisão | Guará |
 
 O menu vem aberto. Ctrl+B ou um clique na borda recolhe para 44 px, e passar o mouse abre por cima. Isso troca a decisão da rodada 7, de menu só com ícones.
+
+### Rodada 10: app próprio, do zero, em Rust ✅
+
+O André decidiu em 29/12/2026: o Guará é um app próprio, feito do zero em Rust, com mais recursos e mais personalização que o Orca. Não é plugin nem cópia do código dele. Por enquanto, só design e mapa.
+
+Do Orca, depois da auditoria em [ORCA.md](ORCA.md):
+
+| O que entrou | Tela |
+|---|---|
+| Terminal, arquivo e prévia na mesma fileira de abas | T78 |
+| Painel direito com Aprovar, Git, Arquivos e Sessões | T79 |
+| Achar e retomar conversas antigas do Claude e do Codex | T79 |
+| Nova tarefa a partir de ideia, issue, PR ou branch | T80 |
+
+Do [agentic-dev-stack](https://github.com/Gildaciolopes/agentic-dev-stack), licença MIT:
+
+| Ideia | Decisão | Motivo |
+|---|---|---|
+| Modelo caro decide, barato executa | Entra, T82 | É a maior economia possível sem perder qualidade |
+| Regra que bloqueia, em vez de texto | Entra, T82 | Texto a IA esquece |
+| Subir de modelo levando só o erro | Entra, T82 | Não paga pela conversa toda de novo |
+| Diagnóstico, versões testadas e desfazer | Entra, T83 | O app mexe no computador da pessoa |
+| Resumo com 3 prioridades | Entra, T84 | Montado por código, sem gastar tokens |
+| Plano que marca o que pode rodar junto | Já existe, T05 e T07 | O fluxo mostra as partes em paralelo |
+| Comprimir a saída do terminal (RTK) | Só medindo antes | Os 20% são de uma pessoa só, segundo o próprio autor |
+| Respostas curtas (caveman) | Só medindo antes | Testado com 4 textos |
+| Modelos grátis | Fora, por enquanto | Quebram toda hora, e no Windows não há isolamento que impeça ler senhas |
+| Bot sempre ligado no Discord ou Telegram (Hermes) | Fora, por enquanto | Os bots do Guará já cobrem, sem abrir outra porta |
+
+Personalizar (T81) muda cor, tamanho, menu, painéis e layouts. A aba Aprovar não pode ser escondida.
 
 ### Notas por funcionalidade
 

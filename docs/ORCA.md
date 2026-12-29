@@ -47,12 +47,9 @@ A versão instalada não mostra "Bots" no menu, só Automações. Os menus que s
 
 Fontes: https://github.com/stablyai/orca, https://orca.dev/docs/plugins/overview, https://github.com/stablyai/orca/blob/main/docs/reference/plugin-authoring.md, https://orca.dev/plugins/nurollinsiii/dorca
 
-## Recomendação (falta o André decidir)
+## Decisão
 
-Não refazer a IDE. O Guará vira um motor em Rust, por linha de comando, com um painel dentro do Orca:
+O André decidiu em 29/12/2026 fazer um app próprio, do zero, em Rust. A sugestão de motor com plugin e a de partir do código do Orca ficaram de fora.
 
-1. Porta de aprovação: o PR só sai com testes e revisão da outra IA.
-2. Memória de decisões que Claude e Codex leem.
-3. Medição de custo por tarefa.
-
-O motor não depende do Orca. Se o plugin não for suficiente, o app próprio usa o mesmo motor.
+- O código do Orca tem cerca de 4,8 milhões de linhas, sem os testes. Igualar tudo não é a meta. O Guará escolhe o que importa.
+- Copiamos o jeito de organizar, não o código, o nome nem a marca.
