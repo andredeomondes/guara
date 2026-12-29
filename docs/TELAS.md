@@ -200,7 +200,7 @@ Fechada em 29/12/2026, em conselho com o Codex. Ajustada no mesmo dia, a pedido 
 | Projeto atual | Biblioteca | Skills, Agentes, MCPs, Bots, Modelos | Criar skill, Criar bot |
 | Aplicativo | Ajustes | Geral, Perfis e contas, Privacidade, Aparelhos | Ferramentas de design, Relatar problema |
 
-- **Lateral:** ícone com nome sempre visível. Passar o mouse abre tarefas recentes, Nova tarefa, busca e perfil, por cima da tela. Ctrl+B fixa aberta.
+- **Lateral:** Nova tarefa, busca, destinos com nome e tarefas por estado. Ctrl+B recolhe. Recolhida, passar o mouse abre por cima da tela.
 - **Topo:** voltar e avançar (Alt+← e Alt+→), troca de projeto, abas da área e avisos.
 - **Troca de projeto:** também leva a Novo projeto, Abrir uma pasta, Bases prontas, Passo a passo, Ajustes e Equipe do projeto.
 - **Botão Mais:** quando uma tela dele está aberta, o nome dela aparece no lugar de "Mais".
@@ -380,6 +380,23 @@ Feita em 29/12/2026. O André achou o Guará menos direto que o Orca. A tela Ago
 | Cópias e Conselho foram para o "Mais" de Trabalho | Cada tarefa já tem a própria cópia. O conselho é para dúvida difícil |
 
 Isso muda parte do que foi combinado com o Codex na rodada 7. Ele ainda não revisou esta rodada.
+
+### Rodada 9: visual liso, como Orca e Octo ✅
+
+Pedido do André em 29/12/2026, com Orca, Octo e Kern como referência. Copiamos o jeito de organizar, não a marca.
+
+| Decisão | De onde veio |
+|---|---|
+| Menu único de 244 px com navegação e lista de agentes por estado, em todas as telas | Orca e Octo |
+| Painéis colados, separados por linha fina. Sem vidro e sem sombra | Os três |
+| Letra de 13 a 14 px, botão de 32 px, canto de 7 a 10 px | Os três |
+| Agora abre até três tarefas lado a lado | Orca |
+| Caixa de pedido com o modelo, e a branch embaixo | Orca |
+| Uma cor de destaque: "Nova tarefa" em laranja | Octo usa turquesa, nós usamos laranja |
+| Nada de letra de máquina em tudo, como no Kern | Cansa para ler. Só em código, terminal e branch |
+| Fica nosso: lobo no Início, Guarazinho no vidro, aprovação com testes e revisão | Guará |
+
+O menu vem aberto. Ctrl+B ou um clique na borda recolhe para 44 px, e passar o mouse abre por cima. Isso troca a decisão da rodada 7, de menu só com ícones.
 
 ### Notas por funcionalidade
 
