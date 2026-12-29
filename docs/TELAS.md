@@ -49,9 +49,9 @@ Levantamento de 24/12/2026, a partir dos sites, da documentação e das demonstr
 
 ## 3. Telas do Guará
 
-74 no total: 26 na primeira entrega (20 telas e 6 painéis dentro delas), 19 em seguida, 21 na segunda fase e 8 depois.
+74 no total: 27 na primeira entrega (20 telas e 7 painéis dentro delas), 18 em seguida, 21 na segunda fase e 8 depois.
 
-A divisão entre "primeira entrega" e "em seguida" é proposta e espera a aprovação do André. Na primeira entrega, 24 estão desenhadas, 1 em parte e 1 falta. Os códigos antigos (T01 a T32) não mudaram.
+A divisão entre "primeira entrega" e "em seguida" é proposta e espera a aprovação do André. Na primeira entrega, 26 estão desenhadas, 1 em parte e 0 falta. Os códigos antigos (T01 a T32) não mudaram.
 
 ### Entrar
 
@@ -111,7 +111,7 @@ A divisão entre "primeira entrega" e "em seguida" é proposta e espera a aprova
 | T15 | Tela | Mudanças com comentários para o agente | Primeira entrega 💡 | Desenhada |
 | T16 | Painel | Checagens antes de aprovar | Primeira entrega 💡 | Desenhada |
 | T45 | Tela | Resolver conflito entre dois agentes | Primeira entrega 💡 | Desenhada |
-| T46 | Diálogo | Juntar e apagar o worktree | Primeira entrega 💡 | Falta |
+| T46 | Diálogo | Juntar e apagar o worktree | Primeira entrega 💡 | Desenhada |
 | T17 | Tela | Repositório: PRs, issues e CI | Segunda fase | Falta |
 
 ### Entregar
@@ -178,7 +178,7 @@ A divisão entre "primeira entrega" e "em seguida" é proposta e espera a aprova
 | T64 | Tela | Seus aparelhos: continuar de outro lugar | Depois | Falta |
 | T60 | Tela | Privacidade: o que sai do computador | Em seguida | Falta |
 | T61 | Painel | Avisos e menu ao lado do relógio | Em seguida | Falta |
-| T74 | Tela | Guarazinho: ajustar o Guará conversando | Em seguida | Desenhada |
+| T74 | Painel | Guarazinho: ajuda em cima de qualquer tela | Primeira entrega 💡 | Desenhada |
 | T73 | Painel | Relatar problema e exportar seus dados | Segunda fase | Falta |
 | T32 | Diálogo | Atualização e novidades | Em seguida | Falta |
 
@@ -268,9 +268,9 @@ Fechada em 29/12/2026.
 
 **Como fala com as IAs:** Claude Code por `claude -p`, em `stream-json`. Codex por `codex app-server`. Em 30/10/2026, a Anthropic informava que `claude -p` com login do plano gasta do limite do plano ([fonte](https://support.claude.com/en/articles/15036540-use-the-claude-agent-sdk-with-your-claude-plan)). Essa regra já mudou de rumo em 2026, então precisa ser conferida a cada versão.
 
-### Rodada 4: tela mexível, ajudante e memória 💡
+### Rodada 4: tela mexível, ajudante e memória ✅
 
-Propostas de 29/12/2026. Esperam a resposta do André.
+Fechada em 29/12/2026. O André respondeu "pode usar".
 
 | Proposta | Motivo |
 |---|---|
@@ -290,6 +290,25 @@ Propostas de 29/12/2026. Esperam a resposta do André.
 Fontes: [cache do Claude Code](https://code.claude.com/docs/en/prompt-caching), [teste do mem0](https://upstash.com/kb/mem0-explained).
 
 **Marca:** nome desenhado a partir da Satoshi Bold, em curvas, com acento em pixels. Arquivos em `docs/marca/`. O Guarazinho em pixels é provisório.
+
+### Rodada 5: movimento, som e cor ✅
+
+Pedido do André em 29/12/2026. A referência é a prancha "Movimento e som", no canvas de design.
+
+| Regra | Valor |
+|---|---|
+| Laranja | Um só, `#FF8547`. A luz do fundo é o mesmo tom, mais escuro |
+| Entrar | Ease out `0.22, 1, 0.36, 1`, 600 ms |
+| Sair | Ease in `0.55, 0, 1, 0.45`, 170 ms |
+| Ir e voltar | Ease in-out `0.65, 0, 0.35, 1`, 700 ms |
+| Mola | Bounce leve `0.34, 1.56, 0.64, 1`, só no que a pessoa tocou |
+| Motion blur | Só em movimento rápido, na direção dele. Parado, tudo nítido |
+| Loop | Só no Guarazinho, no agente trabalhando, no caminho ativo e na luz do fundo |
+| Som | Curto e baixo, só em resposta à pessoa. Dá para desligar |
+| Menos movimento | Se o sistema pede, nada se mexe |
+
+- **Guarazinho:** pop-up em cima de qualquer tela. Sabe em que tela a pessoa está, voa até o botão certo e, em ação segura, clica por ela. Nunca aprova, junta ou publica.
+- **Menu lateral:** recolhe para só ícones, com `Ctrl B`. A escolha fica salva.
 
 ## 9. Ferramentas de design
 
