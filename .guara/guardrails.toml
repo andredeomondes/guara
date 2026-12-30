@@ -1,22 +1,22 @@
 # Rascunho do formato. O que vale para todo agente neste repositório.
 
-# "perguntar-tudo", "livre-na-copia" ou "livre-total"
-modo = "livre-na-copia"
+# "ask-everything", "free-in-copy" (Livre na cópia) ou "free"
+mode = "free-in-copy"
 
-[limites]
-agentes_juntos = 3
-tentativas = 3
-minutos = 30
-dolares = 3.00
+[limits]
+parallel_agents = 3
+attempts = 3
+minutes = 30
+usd = 3.00
 
 # As quatro travas da ADR 0010 valem sempre e não aparecem aqui, porque não se desligam.
 # O bloco abaixo só pode apertar mais, nunca afrouxar.
-[pergunta_antes]
-comandos = ["cargo add", "npm install", "pnpm add"]
-arquivos = ["LICENSE", "scripts/autoria.sh", ".githooks/", ".github/", "docs/adr/"]
+[ask_before]
+commands = ["cargo add", "npm install", "pnpm add"]
+files = ["LICENSE", "scripts/autoria.sh", ".githooks/", ".github/", "docs/adr/"]
 
-[prova]
-formato = "cargo fmt --check"
-avisos = "cargo clippy --all-targets -- -D warnings"
-testes = "cargo test"
-autoria = "sh scripts/autoria.sh commits main HEAD"
+[proof]
+format = "cargo fmt --check"
+lint = "cargo clippy --all-targets -- -D warnings"
+test = "cargo test"
+authorship = "sh scripts/autoria.sh commits main HEAD"

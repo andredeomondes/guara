@@ -7,7 +7,7 @@ Decidido em 29/12/2026, depois do conselho com o Codex. Telas: T30, T52, T75, T7
 | Camada | O que guarda | Onde | Usa IA para gravar? | Precisa de aprovação? |
 |---|---|---|---|---|
 | Regras | Objetivo e convenções | `AGENTS.md`, no Git | Não | Sim |
-| Decisões | Uma decisão por arquivo | `.guara/decisoes/`, no Git | Uma vez, no fim da tarefa | Sim |
+| Decisões | Uma decisão por arquivo | `.guara/decisions/`, no Git | Uma vez, no fim da tarefa | Sim |
 | Diário | Passos, comandos, testes, perguntas | SQLite, só no computador | Não | Não |
 | Índice | Nomes de funções e tipos, com as linhas | SQLite, só no computador | Não | Não |
 | Conversa | Texto completo | No próprio Claude ou Codex | Não | Não |
@@ -16,19 +16,19 @@ Decidido em 29/12/2026, depois do conselho com o Codex. Telas: T30, T52, T75, T7
 
 ```markdown
 ---
-chave: horario-unico
-estado: vale            # vale, em-duvida ou vencida
-escopo: db/, lib/horarios.ts
-arquivos: db/schema.sql, lib/horarios.ts
+key: horario-unico
+status: valid          # valid, in-doubt ou expired
+scope: db/, lib/horarios.ts
+files: db/schema.sql, lib/horarios.ts
 commit: a41f9c2
-aprovada_por: andre
+approved_by: andre
 ---
 A regra de não repetir horário fica no banco.
 Motivo: travar só no código deixou passar dois pedidos juntos.
 ```
 
 - A chave é única. A decisão nova substitui a antiga.
-- Se um arquivo ligado muda, o estado vira `em-duvida` sozinho. A mudança é um sinal, não uma prova.
+- Se um arquivo ligado muda, o estado vira `in-doubt` sozinho. A mudança é um sinal, não uma prova.
 - O agente pode dizer se a decisão serve para a tarefa atual. Só uma pessoa muda o que vale para todos.
 - Duas branches mudaram a mesma chave: o Guará pede uma escolha, mesmo que o Git junte sem conflito.
 - Perfil Empresa e perfil Pessoal nunca dividem memória.

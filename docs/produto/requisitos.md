@@ -135,3 +135,5 @@ Só entra no MVP o que falta para concluir uma tarefa do começo ao fim. O códi
 | RNF-06 | Segredos conhecidos mascarados nos registros |
 | RNF-07 | Windows, macOS e Linux, testados em cada PR |
 | RNF-08 | A base criada roda sem a IDE |
+| RNF-09 | Todo texto de tela em português e inglês |
+| RNF-10 | O Guará não envia nenhum dado de uso para nós |

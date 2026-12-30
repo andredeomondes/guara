@@ -45,17 +45,19 @@ Mudou de ideia? Troque a linha e conte o motivo no PR. O Git guarda a antiga.
 - **GitHub:** repositório privado em `andredeomondes/guara`. A organização `guara-ide` está reservada.
 - **Atualização:** automática, a partir das versões publicadas no GitHub.
 - **Limite do plano:** avisar, salvar e oferecer esperar ou usar a outra IA. Nunca trocar de conta sozinho.
+- **Abrir um projeto:** sem Git, oferecer para criar. Com mudança não salva, avisar e não tocar: o agente trabalha na cópia, a partir do último commit. Login que falha mostra o passo que falta.
 - **Perfis:** quantos a pessoa quiser, como Pessoal e Empresa, com contas, memória e gastos próprios. Cada projeto pertence a um. Ver [contas.md](../arquitetura/contas.md).
+- **Idiomas do app:** português e inglês desde o começo.
+- **Telemetria:** nenhuma. Se um dia existir, só com a pessoa ligando.
+- **Tema claro:** depois do MVP. As cores já nascem em um lugar só no código.
+- **Nomes dentro de `.guara/`:** em inglês, porque é um formato que outros vão usar. As telas seguem o idioma da pessoa.
 
 ## Em aberto ❓
+
+Nenhuma trava o MVP.
 
 | Pergunta | Sugestão |
 |---|---|
 | Quais embeddings na base RAG? | OpenAI por padrão, trocável |
-| Em quais idiomas sai o app? | Português e inglês desde o início |
-| Vai ter telemetria? | Nenhuma por padrão |
-| Tema claro? | Depois do MVP. Ainda sem desenho |
-| Pasta sem Git, mudança não salva e login que falha ao abrir? | Oferecer `git init`, avisar e não tocar, e mostrar o passo que falta |
-| Nomes dentro de `.guara/` em português ou inglês? | Inglês antes de abrir ao público, porque vira um formato que outros vão usar |
 | De quem é o nome e a marca? | A combinar entre a equipe |
 | Nome no INPI e domínios? | Consultar antes de abrir ao público |

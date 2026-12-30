@@ -10,7 +10,7 @@ Como o Guará parece e se comporta. As telas prontas estão no canvas "Design do
 - **Liso e compacto:** painéis separados por linha fina, letra de 13 a 14 px, cantos de 7 a 10 px. O vidro ficou só no Guarazinho.
 - **Cor:** laranja do guará, `#FF8547`, como único destaque. Vermelho só para erro.
 - **Personalização:** cor, tamanho, menu, painéis e layouts. A aba Aprovar não pode ser escondida.
-- ❓ Tema claro: ainda sem desenho.
+- **Tema claro:** depois do MVP. As cores ficam em um lugar só no código.
 - **Uma ação principal por tela**, em botão branco. "Nova tarefa" é a única em laranja.
 - **Letra de máquina** só em código, terminal e branch.
 

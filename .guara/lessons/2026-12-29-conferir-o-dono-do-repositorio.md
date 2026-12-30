@@ -1,6 +1,6 @@
 ---
-aprendida_em: 29/12/2026
-vale_para: docs/pesquisa/
+learned: 2026-12-29
+applies_to: docs/pesquisa/
 ---
 
 # Conferir o dono do repositório, não só o nome

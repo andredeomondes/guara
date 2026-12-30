@@ -1,0 +1,42 @@
+# Rascunho do formato. Os cinco campos de cada passo estão em docs/arquitetura/esteiras.md.
+# who: um agente de team.toml, "guara" (o app roda, sem IA) ou "person".
+# on_fail: "ask" chama a pessoa. "back:<passo>" devolve o trabalho, levando só o erro.
+
+name = "Grande"
+good_for = "Algo que muda a arquitetura ou não cabe em um PR"
+
+[[step]]
+name = "interview"
+who = "planner"
+receives = ["request", "docs/CONTEXTO.md"]
+done_when = "não sobrou pergunta sem resposta"
+on_fail = "ask"
+
+[[step]]
+name = "decide"
+who = "planner"
+receives = ["interview"]
+done_when = "o plano cabe em uma página e cada decisão cara tem uma ADR"
+on_fail = "ask"
+
+[[step]]
+name = "challenge"
+who = "reviewer"
+receives = ["plan"]
+done_when = "cada peça responde qual requisito quebra sem ela"
+on_fail = "back:decide"
+
+[[step]]
+name = "approve-plan"
+who = "person"
+receives = ["plan", "critique"]
+done_when = "a pessoa aprovou"
+on_fail = "back:decide"
+
+[[step]]
+name = "split"
+who = "planner"
+receives = ["plan"]
+done_when = "cada parte cabe em um PR e tem a sua prova"
+on_fail = "ask"
+each_part_follows = "medium"

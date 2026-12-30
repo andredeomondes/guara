@@ -188,4 +188,4 @@ O que o app faz em cada falha está em [mvp.md](mvp.md#quando-algo-dá-errado).
 | T04 Confiar nesta pasta? | Evitar rodar código de estranhos | Caminho, origem e o que fica bloqueado até confiar | Confiar, abrir só para ler, cancelar | Pasta nova, já confiada |
 | T33 Pasta aberta | Conferir se o Guará entendeu | Tecnologia, comando de teste e regras que já existem | Corrigir, aceitar `.guara/`, seguir sem criar | Lendo, encontrado, não reconhecido, sem Git, mudanças não salvas |
 
-Falta decidir: o que fazer com pasta sem Git, mudanças não salvas e login que falha.
+Pasta sem Git: oferecer para criar. Mudança não salva: avisar e não tocar. Login que falha: mostrar o passo que falta.

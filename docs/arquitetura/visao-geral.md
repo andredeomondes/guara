@@ -127,14 +127,14 @@ O app usa o login que a pessoa já fez em cada ferramenta. Não lê nem guarda s
 
 ```
 .guara/
-  projeto.md        objetivo, público e restrições
-  glossario.md      termos do projeto
-  decisoes/         uma decisão por arquivo
-  contratos/        API entre front e back
-  licoes/           erros que não devem se repetir
-  time.toml         agentes, modelos e skills
-  esteiras/         uma esteira por arquivo: passos, provas e limites
-  guardrails.toml   permissões e tetos de gasto
+  project.md        objetivo, público e restrições
+  glossary.md       termos do projeto
+  decisions/        uma decisão por arquivo
+  contracts/        API entre front e back
+  lessons/          erros que não devem se repetir
+  team.toml         agentes, níveis de modelo e skills
+  pipelines/        uma esteira por arquivo: passos, provas e limites
+  guardrails.toml   modo, limites e o que pergunta antes
   skills/           skills do projeto, com versão travada
   mcp.toml          MCPs e permissões de cada um
   evals/            casos de teste e notas de referência
