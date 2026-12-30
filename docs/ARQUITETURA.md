@@ -1,6 +1,6 @@
 # Guará: arquitetura
 
-Proposta para discussão, 24/12/2026. **Legenda:** ✅ decidido · 💡 sugestão · ❓ em aberto
+Proposta para discussão, 24/12/2026. As decisões já fechadas têm o motivo em [adr/](adr/README.md). **Legenda:** ✅ decidido · 💡 sugestão · ❓ em aberto
 
 ## 1. Princípios
 

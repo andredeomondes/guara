@@ -2,9 +2,9 @@
 
 > A IDE que já vem com o harness: você diz o que quer criar, ela monta o time de agentes, as skills, os MCPs, os testes e as proteções, e explica por quê.
 
-Documento vivo. Última atualização: 24/12/2026.
+Documento vivo. Última atualização: 29/12/2026.
 
-**Legenda:** ✅ pedido por você · 💡 sugestão, ainda não aprovada · ❓ em aberto
+**Legenda:** ✅ decidido pelo André · 💡 sugestão, ainda não aprovada · ❓ em aberto
 
 ---
 
@@ -381,13 +381,13 @@ Detalhes em `ARQUITETURA.md`.
 
 ### Aparência
 
-- **Do Maestri:** canvas com grade leve, barras flutuantes, linhas entre blocos.
-- **Do Octo:** quadro com "Precisa de você", "Trabalhando", "Pronto" e "Parado".
-- **Do Orca:** projetos à esquerda, conversa e terminal lado a lado, uso no rodapé.
-- **Vidro só na moldura:** barra lateral, barras flutuantes e diálogos. Código, terminal, diff e blocos do canvas ficam opacos, para ler bem e não travar.
-- **Por sistema:** Liquid Glass no macOS 26+, Mica ou Acrylic no Windows e fundo sólido no Linux.
-- **Tema:** claro e escuro, seguindo o sistema. Opção "reduzir transparência".
-- **Cor:** laranja do guará como destaque. Vermelho só para erro.
+- **Do Maestri:** canvas com grade leve e linhas entre blocos.
+- **Do Octo:** lista de agentes por estado, com "Precisa de você" no alto.
+- **Do Orca:** menu, abas e painel direito colados. Terminal, arquivo e prévia na mesma fileira de abas. Uso no rodapé.
+- **Liso e compacto:** painéis separados por linha fina, letra de 13 a 14 px, cantos de 7 a 10 px. O vidro ficou só no Guarazinho.
+- **Cor:** laranja do guará, `#FF8547`, como único destaque. Vermelho só para erro.
+- **Personalização:** cor, tamanho, menu, painéis e layouts. A aba Aprovar não pode ser escondida.
+- ❓ Tema claro: ainda sem desenho.
 
 ### Atualizações
 
@@ -596,7 +596,7 @@ Depois disso: conselho, agentes de segurança e otimização, testes de carga, �
 - **Skills:** recomendadas pela linguagem, stack e objetivo.
 - **Quadro de tarefas:** opcional.
 - **Nome:** Guará. Identificador técnico: `guara-ide`.
-- **Origem:** do zero e open source.
+- **Origem:** do zero e em Rust. Privado por enquanto, open source depois.
 - **Stack:** Rust e Tauri 2, detalhada na seção 17.
 - **Agentes em paralelo:** 3 por padrão, ajustável.
 - **Base RAG:** do zero, com Next.js, Postgres e pgvector.
@@ -609,8 +609,8 @@ Depois disso: conselho, agentes de segurança e otimização, testes de carga, �
 - **Economia de tokens:** faz parte do produto e é medida pelo custo por tarefa aprovada.
 - **Git, testes e CI:** na primeira versão. Deploy guiado na segunda fase.
 - **GitHub:** repositório privado em `andredeomondes/guara`. A organização `guara-ide` fica guardada para quando houver equipe.
-- **Autoria:** criado por André Deomondes.
-- **Aparência:** minimalista e translúcida, com Orca, Octo e Maestri como referência.
+- **Autoria:** criado por André Deomondes. Só pessoas aparecem como autoras.
+- **Aparência:** lisa e compacta, com Orca, Octo e Maestri como referência.
 - **Atualização:** automática, a partir das versões publicadas no GitHub.
 
 

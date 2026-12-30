@@ -11,6 +11,8 @@ Abra só o que a tarefa pedir.
 - `docs/ARQUITETURA.md`: partes do código, estados do motor, memória e segurança
 - `docs/PROJETO.md`: requisitos (códigos RF e RNF) e decisões
 - `docs/TELAS.md`: telas (códigos T)
+- `docs/adr/`: decisões e motivos. Valem mais que os outros documentos
+- `GLOSSARY.md`: nome certo de cada coisa
 
 Se o código ou uma tarefa contrariar esses documentos, pare e pergunte.
 
@@ -30,6 +32,7 @@ Se o código ou uma tarefa contrariar esses documentos, pare e pergunte.
 - Crie uma parte nova em `crates/` só na tarefa que precisar dela.
 - Nunca grave senha, token ou chave no código, nos registros ou nos documentos.
 - Dependência nova precisa de motivo no PR.
+- Mudança de arquitetura ou de tecnologia pede uma ADR no mesmo PR.
 - A autoria é só de pessoas. Nenhuma IA aparece como autora, coautora ou no rodapé de commits, PRs e issues.
 
 ## Conferir antes de entregar

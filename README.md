@@ -4,7 +4,7 @@ IDE de engenharia de IA, feita em Rust. Várias IAs trabalham juntas no seu proj
 
 **Criado por André Deomondes** ([@andredeomondes](https://github.com/andredeomondes))
 
-> Em planejamento. Ainda não há versão para usar.
+> Em planejamento: as telas e os documentos existem, o código ainda não. Repositório privado por enquanto, com plano de virar open source.
 
 ## O que vai fazer
 
@@ -16,12 +16,27 @@ IDE de engenharia de IA, feita em Rust. Várias IAs trabalham juntas no seu proj
 
 Tudo roda no seu computador.
 
+## Como trabalhar aqui
+
+Comece pelo [CONTRIBUTING.md](CONTRIBUTING.md): instalação, branches, revisão e a regra de autoria. A próxima tarefa é a [issue 2](https://github.com/andredeomondes/guara/issues/2), a estrutura em Rust.
+
+## Pastas
+
+| Pasta | O que tem |
+|---|---|
+| `docs/` | Projeto, arquitetura, telas, decisões e marca |
+| `crates/` | Código em Rust. Nasce na issue 2 |
+| `scripts/` e `.githooks/` | Conferência de autoria |
+| `.github/` | Modelos de issue e PR, e checagens |
+
 ## Documentos
 
 - [Projeto](docs/PROJETO.md): visão, requisitos e decisões
 - [Arquitetura](docs/ARQUITETURA.md): como as partes se encaixam
 - [Telas](docs/TELAS.md): mapa das telas
-- `docs/requisitos.excalidraw`: diagrama, abra em [excalidraw.com](https://excalidraw.com)
+- [Decisões](docs/adr/README.md): o que escolhemos e por quê
+- [Glossário](GLOSSARY.md): os nomes que usamos
+- [Todos os documentos](docs/README.md)
 
 ## Licença
 

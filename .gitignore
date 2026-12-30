@@ -1,0 +1,28 @@
+# Rust
+/target/
+
+# Interface
+node_modules/
+dist/
+.svelte-kit/
+
+# Segredos
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Cópias de trabalho e ajustes só desta máquina
+.worktrees/
+.claude/settings.local.json
+.claude/skills/
+.agents/
+skills-lock.json
+
+# Sistema e editores
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json

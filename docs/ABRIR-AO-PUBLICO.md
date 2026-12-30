@@ -1,0 +1,31 @@
+# Antes de abrir ao público
+
+O repositório é privado por enquanto. Quando for abrir:
+
+**Combinar entre a equipe**
+
+- [ ] Quem decide quando não houver acordo
+- [ ] De quem é o nome Guará e a marca. A Apache 2.0 libera o código, não a marca
+- [ ] Se o repositório muda para a organização `guara-ide`
+
+**Conferir**
+
+- [ ] Nenhum segredo no histórico inteiro, não só na versão atual
+- [ ] Nenhuma IA nos autores e coautores: `sh scripts/autoria.sh commits <primeiro-commit> main`
+- [ ] Documentos sem dado pessoal, conversa interna ou nome de cliente
+- [ ] Crédito e licença do que veio de outros projetos
+- [ ] Direito de uso da fonte da marca, a Satoshi
+- [ ] Nome no INPI e domínios
+
+**Ligar no GitHub**
+
+- [ ] Proteção da `main`: PR, uma aprovação e checagens verdes
+- [ ] Aviso privado de falha de segurança, e atualizar o `SECURITY.md`
+- [ ] Bloqueio de segredo no envio
+- [ ] `CODEOWNERS` e código de conduta
+
+**Ter pronto**
+
+- [ ] Uma versão que alguém de fora consiga instalar
+- [ ] README em inglês
+- [ ] Algumas issues marcadas como `good first issue`
