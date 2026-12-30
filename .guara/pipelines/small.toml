@@ -1,0 +1,28 @@
+# Rascunho do formato. Os cinco campos de cada passo estão em docs/arquitetura/esteiras.md.
+# who: um agente de team.toml, "guara" (o app roda, sem IA) ou "person".
+# on_fail: "ask" chama a pessoa. "back:<passo>" devolve o trabalho, levando só o erro.
+
+name = "Pequena"
+good_for = "Mudar um texto, um nome ou uma cor"
+
+[[step]]
+name = "build"
+who = "rust|interface"
+receives = ["request"]
+done_when = "o agente terminou e o diff não está vazio"
+on_fail = "ask"
+limit = { attempts = 3, minutes = 30, usd = 3.00 }
+
+[[step]]
+name = "test"
+who = "guara"
+receives = ["copy"]
+done_when = "todos os comandos de [proof] passam"
+on_fail = "back:build"
+
+[[step]]
+name = "approve"
+who = "person"
+receives = ["diff", "tests", "review"]
+done_when = "a pessoa aprovou"
+on_fail = "back:build"
