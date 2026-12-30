@@ -8,7 +8,7 @@
 - O agente pode editar e testar no próprio worktree.
 - Merge, deploy, acesso a segredos, sair da cópia e gasto acima do teto pedem aprovação em qualquer modo ([ADR 0010](../adr/0010-travas-que-nenhum-modo-remove.md)).
 - Só a janela e a linha de comando da própria pessoa falam com o motor.
-- Hook que falha barra a ação. Tarefa que anda sem mandar avisos para.
+- Hook de antes da ação que falha barra a ação. Tarefa que anda sem mandar avisos para.
 - A pergunta "você confia nesta pasta?" de cada agente é respondida pela pessoa, nunca pelo Guará.
 - O Guará não guarda senha dos programas. Os segredos dele, quando existirem, ficam no cofre do sistema. Todos são mascarados nos registros.
 - Worktree separa arquivos, mas não é uma barreira de segurança. O limite real vem das permissões e do sandbox de cada agente.

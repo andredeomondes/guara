@@ -20,7 +20,8 @@ O que decide a aprovação não depende do agente: o próprio Guará roda os tes
 
 ## Consequências
 
-- Um hook que falha precisa barrar, não liberar. No Claude Code, isso pede `onFailure: "block"`. O Codex não tem essa opção: o comando do hook precisa devolver o código 2 em qualquer erro.
+- Um hook que falha precisa barrar, não liberar. No Claude Code, isso pede `onFailure: "block"`. No Codex, o comando do hook precisa devolver o código 2 em qualquer erro.
+- Isso vale só para o aviso de antes da ação. No aviso de fim, erro deixa o agente parar, senão ele fica em volta.
 - Se um agente trabalhar e nenhum aviso chegar, o Guará para a tarefa e avisa. A trava não pode depender só do hook.
 - O Codex só roda hooks novos depois que a pessoa confia neles. Isso vira um passo do primeiro uso.
 - Hook não é cofre: um comando disfarçado pode escapar. O limite real vem das permissões e do sandbox de cada programa.

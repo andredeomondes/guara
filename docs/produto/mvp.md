@@ -17,11 +17,11 @@ Um programa pequeno e descartável, fora deste repositório. Se um item falhar, 
 |---|---|---|---|---|
 | 1 | Claude Code e Codex abrem e funcionam em um terminal nosso | Sim | | |
 | 2 | Cada passo do agente gera um aviso para o Guará | Sim | | |
-| 3 | Um comando proibido é barrado, também quando o hook falha | Claude: sim. Codex: só com o hook funcionando | | |
+| 3 | Um comando proibido é barrado, também quando o hook falha | Sim | | |
 | 4 | Com teste falhando, o agente recebe o erro e continua | Sim | | |
-| 5 | A janela fecha, abre de novo, e o agente ainda está trabalhando | Claude: sim. Codex: não testado | | |
+| 5 | A janela fecha, abre de novo, e o agente ainda está trabalhando | Sim | | |
 
-Falta refazer o item 3 no Codex com a correção. O registro está em [2026-12-30-prova-do-terminal.md](../historico/2026-12-30-prova-do-terminal.md).
+O registro está em [2026-12-30-prova-do-terminal.md](../historico/2026-12-30-prova-do-terminal.md).
 
 ## Problema
 
