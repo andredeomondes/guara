@@ -4,7 +4,7 @@ O repositório é privado por enquanto. Quando for abrir:
 
 **Combinar entre a equipe**
 
-- [ ] Quem decide quando não houver acordo
+- [x] Quem decide quando não houver acordo: o André, que lidera o projeto
 - [ ] De quem é o nome Guará e a marca. A Apache 2.0 libera o código, não a marca
 - [ ] Se o repositório muda para a organização `guara-ide`
 

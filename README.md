@@ -2,7 +2,7 @@
 
 IDE de engenharia de IA, feita em Rust. Várias IAs trabalham juntas no seu projeto, sem perder o contexto, e você vê quanto custa e se está ficando bom.
 
-**Criado por André Deomondes** ([@andredeomondes](https://github.com/andredeomondes))
+**Criado e liderado por André Deomondes** ([@andredeomondes](https://github.com/andredeomondes))
 
 > Em planejamento: as telas e os documentos existem, o código ainda não. Repositório privado por enquanto, com plano de virar open source.
 

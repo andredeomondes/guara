@@ -39,6 +39,18 @@ Documentos, issues e PRs em português. Nomes no código em inglês. Os termos d
 
 Um PR faz uma coisa só. Perto de 300 linhas é o ideal. Passou muito disso, divida.
 
+## Quem decide
+
+O André Deomondes ([@andredeomondes](https://github.com/andredeomondes)) lidera o projeto.
+
+| Assunto | Quem decide |
+|---|---|
+| Como fazer uma tarefa | Quem pegou a tarefa |
+| Se o PR está bom | Quem revisa |
+| Produto, prioridade, arquitetura e o que entra na versão | A equipe conversa, e o André dá a palavra final |
+
+A regra de revisão vale para todos, inclusive para o André. Quem discordar de uma decisão escreve o motivo na ADR, e ela fica registrada mesmo se não for aceita.
+
 ## Decisões
 
 Mudou a arquitetura, trocou uma tecnologia ou contrariou um documento? Escreva uma ADR em [`docs/adr/`](docs/adr/README.md) no mesmo PR. Assim a conversa acontece na revisão e fica registrada.
