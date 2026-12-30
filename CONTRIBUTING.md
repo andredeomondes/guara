@@ -40,7 +40,7 @@
 4. **Outra pessoa revisa.** Quem escreveu não aprova o próprio PR.
 5. **Junte com squash.** Um PR vira um commit na `main`. Depois, apague a branch.
 
-Ninguém envia direto para a `main`. No repositório privado gratuito o GitHub não bloqueia isso, então vale a combinação.
+Ninguém envia direto para a `main`, nem quem lidera.
 
 ## Nomes
 

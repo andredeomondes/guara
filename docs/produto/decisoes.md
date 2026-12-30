@@ -39,10 +39,10 @@ Mudou de ideia? Troque a linha e conte o motivo no PR. O Git guarda a antiga.
 ## Projeto e código
 
 - **Sistemas:** Windows, Mac e Linux desde o MVP.
-- **Origem:** do zero e em Rust. Privado por enquanto, open source depois.
+- **Origem:** do zero e em Rust. Open source desde 30/12/2026.
 - **Stack:** Rust e Tauri 2, detalhada em [arquitetura](../arquitetura/visao-geral.md).
 - **Git e testes:** no MVP. **CI:** logo em seguida. Deploy guiado na segunda fase.
-- **GitHub:** repositório privado em `andredeomondes/guara`. A organização `guara-ide` está reservada.
+- **GitHub:** repositório público em `andredeomondes/guara`. A organização `guara-ide` está reservada.
 - **Atualização:** automática, a partir das versões publicadas no GitHub.
 - **Limite do plano:** avisar, salvar e oferecer esperar ou usar a outra IA. Nunca trocar de conta sozinho.
 - **Abrir um projeto:** sem Git, oferecer para criar. Com mudança não salva, avisar e não tocar: o agente trabalha na cópia, a partir do último commit. Login que falha mostra o passo que falta.

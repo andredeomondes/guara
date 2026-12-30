@@ -1,6 +1,6 @@
-# Antes de abrir ao público
+# Projeto aberto: o que falta
 
-O repositório é privado por enquanto. Quando for abrir:
+Aberto em 30/12/2026, ainda em planejamento. Os itens sem marca continuam pendentes.
 
 **Combinar entre a equipe**
 
