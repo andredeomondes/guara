@@ -60,4 +60,4 @@ Nenhuma trava o MVP.
 |---|---|
 | Quais embeddings na base RAG? | OpenAI por padrão, trocável |
 | De quem é o nome e a marca? | A combinar entre a equipe |
-| Nome no INPI e domínios? | Consultar antes de abrir ao público |
+| Nome no INPI e domínios? | Consultar logo, porque o projeto abriu |

@@ -40,7 +40,7 @@ Issues 2 a 11, a rever depois da prova.
 
 Entram também: entrevista e plano em tela própria, quadro de tarefas, agentes próprios, CI gerado, painel de custo, Guarazinho e a base RAG com evals.
 
-## Antes de abrir ao público
+## Antes da primeira versão pública
 
 O teste com 8 pessoas de fora, descrito no [conselho de 24/12/2026](../historico/2026-12-24-conselho.md#teste-antes-de-construir), e a lista de [abrir-ao-publico.md](../abrir-ao-publico.md).
 

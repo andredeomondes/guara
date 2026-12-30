@@ -49,7 +49,7 @@
 
 ### Outros
 
-- [abrir-ao-publico.md](abrir-ao-publico.md): o que falta para virar open source.
+- [abrir-ao-publico.md](abrir-ao-publico.md): o que falta agora que o projeto abriu.
 - [Glossário](../GLOSSARY.md): o nome certo de cada coisa.
 - Os requisitos desenhados em 24/12/2026 estão em `historico/`. Abra em [excalidraw.com](https://excalidraw.com). As fases ali são antigas.
 
