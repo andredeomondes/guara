@@ -155,16 +155,19 @@ Todas estão desenhadas no canvas, com cliques e arrastos de exemplo. O MVP foi 
 | T73 | Painel | Relatar problema e exportar seus dados | Segunda fase | Desenhada |
 | T32 | Diálogo | Atualização e novidades | Em seguida | Desenhada |
 
-## O que falta desenhar
+## Esteira, modo e perfis nas telas
 
-| Tela | O que muda |
+Desenhado em 30/12/2026.
+
+| Tela | O que tem |
 |---|---|
-| T80 Nova tarefa | Mostra a esteira sugerida e o tamanho. Troca modelo e skills, liga ou desliga passos e salva em Minhas esteiras |
-| T78 Agora | O terminal é o programa original. Ao lado do modelo fica o modo |
-| T01 Primeiro uso | Ganha um passo: autorizar os hooks |
-| T31 Ajustes | Ganha o modo padrão do projeto |
+| T80 Nova tarefa | Esteira sugerida pelo pedido, com os passos à vista. "Personalizar" troca modelo e skills, liga ou desliga plano e revisão e salva como sua |
+| T78 Agora | O modo fica ao lado do modelo. O painel Aprovar mostra em que passo a esteira está |
+| T01 Primeiro uso | Pede para autorizar os avisos dos agentes, que são os hooks |
+| T31 Ajustes | Modo padrão das tarefas novas. "Livre total" não aparece, porque só vale tarefa por tarefa |
+| T63 Perfis | Cada projeto pertence a um perfil, com o e-mail dos commits de cada um |
 
-Continuam 14 telas no MVP. Os detalhes estão em [esteiras.md](../arquitetura/esteiras.md).
+Fazer, Testar e Você aprova não se desligam. A revisão é sempre da IA que não escreveu.
 
 ## Estados que toda tela precisa ter
 
