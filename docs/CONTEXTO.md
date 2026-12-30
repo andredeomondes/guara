@@ -50,7 +50,7 @@ A pessoa escreve "filtro por data na agenda". O Guará sugere a esteira média. 
 | Ideia, requisitos e decisões | Feitos, abertos a mudança |
 | Telas | 84 desenhadas, 14 no MVP |
 | Arquitetura | Definida no papel |
-| Prova do terminal | Passou no Windows, com uma correção a fazer no Codex. Faltam Mac e Linux |
+| Prova do terminal | A supervisão passou no Windows, com o Claude Code e o Codex. Faltam corrigir o desenho da tela e testar em Mac e Linux |
 | Código | Não existe ainda |
 
 ## Como chegamos aqui
