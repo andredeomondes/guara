@@ -1,6 +1,6 @@
 # MVP
 
-**Situação:** aceito na ideia, aberto a mudança depois da prova do terminal.
+**Situação:** aceito. A prova do terminal passou no Windows. Faltam Mac e Linux.
 **Data:** 29/12/2026
 
 São 19 [requisitos](requisitos.md) e [14 telas e painéis](telas.md). O formato vem da skill `to-spec`, do Matt Pocock. Os nomes seguem o [glossário](../../GLOSSARY.md).
@@ -15,11 +15,13 @@ Um programa pequeno e descartável, fora deste repositório. Se um item falhar, 
 
 | Nº | Precisa mostrar | Windows | Mac | Linux |
 |---|---|---|---|---|
-| 1 | Claude Code e Codex abrem e funcionam em um terminal nosso | | | |
-| 2 | Cada passo do agente gera um aviso para o Guará | | | |
-| 3 | Um comando proibido é barrado, também quando o hook falha | | | |
-| 4 | Com teste falhando, o agente recebe o erro e continua | | | |
-| 5 | A janela fecha, abre de novo, e o agente ainda está trabalhando | | | |
+| 1 | Claude Code e Codex abrem e funcionam em um terminal nosso | Sim | | |
+| 2 | Cada passo do agente gera um aviso para o Guará | Sim | | |
+| 3 | Um comando proibido é barrado, também quando o hook falha | Claude: sim. Codex: só com o hook funcionando | | |
+| 4 | Com teste falhando, o agente recebe o erro e continua | Sim | | |
+| 5 | A janela fecha, abre de novo, e o agente ainda está trabalhando | Claude: sim. Codex: não testado | | |
+
+Falta refazer o item 3 no Codex com a correção. O registro está em [2026-12-30-prova-do-terminal.md](../historico/2026-12-30-prova-do-terminal.md).
 
 ## Problema
 
