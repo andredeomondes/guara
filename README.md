@@ -9,12 +9,14 @@ IDE de engenharia de IA, feita em Rust. Várias IAs trabalham juntas no seu proj
 ## O que vai fazer
 
 - Usar Claude Code e Codex no mesmo projeto, em paralelo ou um revisando o outro.
-- Desenhar o fluxo de trabalho em um canvas, com limites de voltas, tempo e gasto.
+- Desenhar o fluxo de trabalho em um canvas, com limites de voltas, tempo e gasto. Vem depois do MVP.
 - Guardar decisões e contratos em uma memória que a equipe compartilha pelo Git.
 - Recomendar agentes, modelos e skills, com o motivo.
 - Mostrar custo por etapa e a qualidade do que foi criado.
 
 Tudo roda no seu computador.
+
+O [MVP](docs/PROJETO.md#21-ordem-de-construção-) tem 14 telas e painéis: pedir uma tarefa, uma IA faz, a outra revisa, você aprova e o PR sai no seu nome.
 
 ## Como trabalhar aqui
 

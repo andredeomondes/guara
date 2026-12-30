@@ -406,18 +406,18 @@ Detalhes em `ARQUITETURA.md`.
 
 ## 18. Requisitos funcionais
 
-Mesmos códigos do arquivo `requisitos.excalidraw`. Fases propostas pelo conselho Claude + Codex e ajustadas pelas suas decisões.
+Mesmos códigos do arquivo `requisitos.excalidraw`. Fases propostas pelo conselho Claude + Codex e ajustadas pelas suas decisões. Em 29/12/2026, os 34 requisitos da primeira versão viraram 16 no MVP e 18 em seguida. Critério: só entra o que falta para concluir uma tarefa do começo ao fim.
 
 ### Começar e planejar
 
 | Código | Requisito | Fase |
 |---|---|---|
-| RF-01 | ✅ Criar projeto do zero ou da base RAG | Primeira versão |
-| RF-02 | ✅ Abrir repositório existente e detectar a tecnologia | Primeira versão |
-| RF-03 | 💡 Checar pré-requisitos e login dos agentes | Primeira versão |
-| RF-04 | ✅ Entrevistar e gerar plano editável com critérios de aceite | Primeira versão |
-| RF-05 | ✅ Dividir o plano em tarefas com dependências | Primeira versão |
-| RF-48 | ✅ Quadro de tarefas opcional, ligado aos agentes | Primeira versão |
+| RF-01 | ✅ Criar projeto do zero ou da base RAG | Em seguida |
+| RF-02 | ✅ Abrir repositório existente e detectar a tecnologia | MVP |
+| RF-03 | 💡 Checar pré-requisitos e login dos agentes | MVP |
+| RF-04 | ✅ Entrevistar e gerar plano editável com critérios de aceite | Em seguida |
+| RF-05 | ✅ Dividir o plano em tarefas com dependências | Em seguida |
+| RF-48 | ✅ Quadro de tarefas opcional, ligado aos agentes | Em seguida |
 | RF-54 | ✅ Modo guiado para iniciantes | Segunda fase |
 | RF-06 | ✅ Outras cinco bases prontas | Depois |
 
@@ -425,9 +425,9 @@ Mesmos códigos do arquivo `requisitos.excalidraw`. Fases propostas pelo conselh
 
 | Código | Requisito | Fase |
 |---|---|---|
-| RF-07 | ✅ Harness versionado, sem segredos e com migração | Primeira versão |
-| RF-08 | ✅ Recomendar agentes e skills pela stack e pelo objetivo, com o motivo | Primeira versão |
-| RF-49 | ✅ Memória própria do Guará, comum às IAs e à equipe pelo Git | Primeira versão |
+| RF-07 | ✅ Harness versionado, sem segredos e com migração | MVP |
+| RF-08 | ✅ Recomendar agentes e skills pela stack e pelo objetivo, com o motivo | Em seguida |
+| RF-49 | ✅ Memória própria do Guará, comum às IAs e à equipe pelo Git | MVP |
 | RF-09 | ✅ Conselheiro técnico: RAG, workflow ou agente? | Segunda fase |
 | RF-10 | ✅ Harness para outros tipos de projeto | Segunda fase |
 | RF-56 | ✅ Índice local do código, para a IA ler menos | Segunda fase |
@@ -436,13 +436,13 @@ Mesmos códigos do arquivo `requisitos.excalidraw`. Fases propostas pelo conselh
 
 | Código | Requisito | Fase |
 |---|---|---|
-| RF-11 | ✅ Claude Code e Codex no mesmo projeto | Primeira versão |
-| RF-12 | 💡 Pausar, cancelar e retomar após queda | Primeira versão |
-| RF-13 | ✅ Loops com limite de voltas, tempo e gasto | Primeira versão |
-| RF-50 | ✅ Criar agentes próprios: papel, modelo e skills | Primeira versão |
-| RF-14 | ✅ Modo híbrido: uma IA faz, outra revisa | Primeira versão |
-| RF-15 | ✅ Agentes em paralelo, cada um no seu worktree | Primeira versão |
-| RF-57 | ✅ Modelo certo por tarefa, subindo de nível só se falhar | Primeira versão |
+| RF-11 | ✅ Claude Code e Codex no mesmo projeto | MVP |
+| RF-12 | 💡 Pausar, cancelar e retomar após queda | MVP |
+| RF-13 | ✅ Loops com limite de voltas, tempo e gasto | MVP |
+| RF-50 | ✅ Criar agentes próprios: papel, modelo e skills | Em seguida |
+| RF-14 | ✅ Modo híbrido: uma IA faz, outra revisa | MVP |
+| RF-15 | ✅ Agentes em paralelo, cada um no seu worktree | MVP |
+| RF-57 | ✅ Modelo certo por tarefa, subindo de nível só se falhar | Em seguida |
 | RF-16 | ✅ Agentes de segurança e otimização | Segunda fase |
 | RF-17 | ✅ Conselho entre as IAs conectadas: ideia, segurança, arquitetura | Segunda fase |
 
@@ -450,9 +450,9 @@ Mesmos códigos do arquivo `requisitos.excalidraw`. Fases propostas pelo conselh
 
 | Código | Requisito | Fase |
 |---|---|---|
-| RF-18 | ✅ Ver o fluxo ao vivo, com estado e custo | Primeira versão |
-| RF-19 | ✅ Configurar blocos: agente, modelo e skills | Primeira versão |
-| RF-20 | ✅ Desenhar e ajustar o fluxo a partir de um grafo padrão | Primeira versão |
+| RF-18 | ✅ Ver o fluxo ao vivo, com estado e custo | Em seguida |
+| RF-19 | ✅ Configurar blocos: agente, modelo e skills | Em seguida |
+| RF-20 | ✅ Desenhar e ajustar o fluxo a partir de um grafo padrão | Em seguida |
 | RF-51 | ✅ Salvar e reutilizar times e fluxos próprios | Segunda fase |
 | RF-21 | ✅ Anotações e desenho livre | Depois |
 
@@ -460,7 +460,7 @@ Mesmos códigos do arquivo `requisitos.excalidraw`. Fases propostas pelo conselh
 
 | Código | Requisito | Fase |
 |---|---|---|
-| RF-22 | ✅ Skills recomendadas, com origem, licença e versão travada | Primeira versão |
+| RF-22 | ✅ Skills recomendadas, com origem, licença e versão travada | Em seguida |
 | RF-23 | ✅ Skills próprias de front, back, otimização e segurança | Segunda fase |
 | RF-24 | ✅ Catálogo de MCPs com permissão por ferramenta | Segunda fase |
 | RF-25 | ✅ Assistentes para criar skills e MCPs | Depois |
@@ -470,8 +470,8 @@ Mesmos códigos do arquivo `requisitos.excalidraw`. Fases propostas pelo conselh
 
 | Código | Requisito | Fase |
 |---|---|---|
-| RF-27 | ✅ 30 casos de teste de exemplo, editáveis | Primeira versão |
-| RF-28 | ✅ Medir busca e resposta separadamente | Primeira versão |
+| RF-27 | ✅ 30 casos de teste de exemplo, editáveis | Em seguida |
+| RF-28 | ✅ Medir busca e resposta separadamente | Em seguida |
 | RF-29 | ✅ Comparar chunking, busca e modelos | Segunda fase |
 | RF-30 | ✅ Juiz calibrado com notas humanas | Segunda fase |
 | RF-31 | ✅ Ataques simulados ao produto | Segunda fase |
@@ -481,19 +481,19 @@ Mesmos códigos do arquivo `requisitos.excalidraw`. Fases propostas pelo conselh
 
 | Código | Requisito | Fase |
 |---|---|---|
-| RF-32 | 💡 Modo restrito até a pessoa confiar no repositório | Primeira versão |
-| RF-33 | ✅ Permissões de leitura, escrita, comandos e rede | Primeira versão |
-| RF-34 | 💡 Segredos no cofre do sistema | Primeira versão |
-| RF-35 | 💡 Mostrar quais dados saem da máquina | Primeira versão |
+| RF-32 | 💡 Modo restrito até a pessoa confiar no repositório | MVP |
+| RF-33 | ✅ Permissões de leitura, escrita, comandos e rede | MVP |
+| RF-34 | 💡 Segredos no cofre do sistema | Em seguida |
+| RF-35 | 💡 Mostrar quais dados saem da máquina | Em seguida |
 | RF-36 | ✅ Análise de código e dependências | Segunda fase |
 
 ### Repositório e entrega
 
 | Código | Requisito | Fase |
 |---|---|---|
-| RF-55 | ✅ Conectar ao GitHub: criar repositório, commit e PR | Primeira versão |
-| RF-37 | ✅ Aprovar o diff antes de incorporar | Primeira versão |
-| RF-38 | ✅ Gerar CI com testes e evals | Primeira versão |
+| RF-55 | ✅ Conectar ao GitHub: commit e PR. Criar repositório fica para depois do MVP | MVP |
+| RF-37 | ✅ Aprovar o diff antes de incorporar | MVP |
+| RF-38 | ✅ Gerar CI com testes e evals | Em seguida |
 | RF-39 | ✅ Painel de PRs, CI e falhas | Segunda fase |
 | RF-40 | ✅ Mandar um agente corrigir o CI | Segunda fase |
 | RF-41 | ✅ Deploy guiado e rollback com aprovação | Segunda fase |
@@ -503,11 +503,11 @@ Mesmos códigos do arquivo `requisitos.excalidraw`. Fases propostas pelo conselh
 
 | Código | Requisito | Fase |
 |---|---|---|
-| RF-43 | ✅ Uso por etapa: medido, estimado ou desconhecido | Primeira versão |
-| RF-44 | 💡 Teto estimado, com interrupção automática | Primeira versão |
-| RF-45 | ✅ Registro de passos, ferramentas e duração | Primeira versão |
-| RF-53 | ✅ Painel visual: custo do desenvolvimento e qualidade do produto | Primeira versão |
-| RF-58 | ✅ Mostrar aproveitamento do cache e desperdício | Primeira versão |
+| RF-43 | ✅ Uso por etapa: medido, estimado ou desconhecido | MVP |
+| RF-44 | 💡 Teto estimado, com interrupção automática | MVP |
+| RF-45 | ✅ Registro de passos, ferramentas e duração | MVP |
+| RF-53 | ✅ Painel visual: custo do desenvolvimento e qualidade do produto | Em seguida |
+| RF-58 | ✅ Mostrar aproveitamento do cache e desperdício | Em seguida |
 | RF-46 | ✅ Tracing do produto criado | Segunda fase |
 | RF-59 | 💡 Medir economia comparando com e sem cada recurso | Segunda fase |
 | RF-47 | 💡 Erro em produção vira tarefa | Depois |
@@ -534,8 +534,8 @@ Claude e Codex responderam separadamente e depois debateram uma rodada.
 | Fornecedores na primeira versão | Os dois, um por execução, para o motor não nascer preso a um CLI | Queria só um. Cedeu | Você decidiu: as duas juntas no mesmo projeto |
 | Controle de gasto | Reservar por etapa e interromper no teto | Queria reservar por chamada. Cedeu | Teto estimado, com aviso de possível estouro |
 | Agentes em paralelo | Até dois, se não tocarem os mesmos arquivos | Manteve: arquivos diferentes ainda disputam dependências e contratos | Você decidiu: paralelo já na primeira versão |
-| Canvas | Ver ao vivo e configurar; desenhar depois | Meio-termo: configurar sem desligar etapas obrigatórias | Você decidiu: desenho já na primeira versão, partindo do padrão |
-| CI gerado pela IDE | Sem evals no CI, a piora passa | Queria cortar. Cedeu | Você decidiu: testes e CI já na primeira versão |
+| Canvas | Ver ao vivo e configurar; desenhar depois | Meio-termo: configurar sem desligar etapas obrigatórias | Você decidiu: desenho já na primeira versão, partindo do padrão. Em 29/12, foi para depois do MVP |
+| CI gerado pela IDE | Sem evals no CI, a piora passa | Queria cortar. Cedeu | Você decidiu: testes e CI já na primeira versão. Em 29/12, o CI foi para depois do MVP |
 | Casos de avaliação | 30, com busca e resposta separadas | Sugeriu 20. Meio-termo: separar importa mais que a quantidade | 30 casos de exemplo, sem prometer que garantem qualidade |
 
 **Concordaram desde o início:**
@@ -560,36 +560,49 @@ Proposta do Codex, até duas semanas: 8 devs que programam, mas são novos em IA
 - **Parar se:** o protótipo não melhorar a conclusão nem o esforço, e a maioria preferir o agente direto.
 - **Limite:** oito pessoas ajudam a descartar uma ideia ruim, mas não provam estatisticamente uma boa.
 
-## 21. Ordem de construção 💡
+## 21. Ordem de construção ✅
 
-A primeira versão está com 34 requisitos. Para não virar um projeto sem fim, sai em três entregas:
+Fechada com o André em 29/12/2026. O MVP tem 16 requisitos e [14 telas e painéis](TELAS.md#3-telas-do-guará).
 
-**Entrega A: o motor, por linha de comando**
+**O que o MVP faz:** abrir um projeto, pedir uma tarefa, o Claude ou o Codex escrever em uma cópia, o outro revisar, a pessoa aprovar e o PR sair no nome dela.
 
-1. Adaptadores de Claude Code e Codex: login, execução, cancelamento e uso.
-2. Harness mínimo e memória comum do projeto.
-3. Grafo padrão com agentes em paralelo, testes, loops e revisão cruzada.
-4. Uso e custo por etapa.
+**Fica pronto quando:** a equipe usar o Guará por uma semana para construir o próprio Guará, sem voltar para outro app.
 
-**Entrega B: o visual**
+**Duas diferenças que não saem do MVP**, para ele não virar um Orca menor:
 
-5. Canvas: ver ao vivo, ajustar e desenhar.
-6. Quadro de tarefas ligado aos agentes.
-7. Agentes próprios e recomendação de skills pela stack.
-8. Aprovação do diff e painel de custo e qualidade.
+- Uma IA faz e a outra revisa.
+- A memória é a mesma para o Claude e o Codex.
 
-**Entrega C: a prova**
+**Etapa 1: o motor, por linha de comando** (issues 2 a 11)
 
-9. Base RAG com evals de busca e de resposta.
-10. GitHub: repositório, PR e CI com testes e evals.
-11. Teste com 8 pessoas.
+1. Chamar o Claude Code e o Codex: login, execução, parada e uso.
+2. Cópia separada por tarefa, com até 3 agentes ao mesmo tempo.
+3. Testes, até 3 tentativas e revisão pela outra IA.
+4. Eventos gravados, para retomar depois de uma queda.
+5. Memória e ajustes mínimos em `.guara/`.
 
-Depois disso: conselho, agentes de segurança e otimização, testes de carga, índice do código, deploy guiado, modo guiado e fluxos reutilizáveis.
+**Etapa 2: o app** (issues ainda não criadas)
+
+6. Primeiro uso, confiar na pasta e pasta aberta.
+7. Tela Agora: terminal, Nova tarefa, perguntas, parar e descartar.
+8. Mudanças, checagens, commit, PR e juntar.
+9. Falhas, limite do plano, memória e ajustes simples.
+
+**Etapa 3: a prova**
+
+10. Uma semana de uso pela equipe.
+11. Medir em 10 tarefas reais contra o uso direto dos programas.
+
+**Em seguida:** entrevista e plano, fluxo em blocos, quadro de tarefas, skills e agentes próprios, CI, painel de custo, Guarazinho e base RAG com evals. O teste com 8 pessoas de fora vem antes de abrir ao público.
+
+Depois disso: conselho, agentes de segurança e otimização, testes de carga, deploy guiado, modo guiado e fluxos reutilizáveis.
 
 ## 22. Decisões tomadas ✅
 
 - **Público:** dev que já programa e também iniciante. 💡 Validar primeiro com devs.
-- **Paralelo e desenho:** já na primeira versão.
+- **MVP:** 14 telas e painéis e 16 requisitos, fechado em 29/12/2026.
+- **Paralelo:** já no MVP.
+- **Fluxo em blocos:** logo depois do MVP. Troca a decisão de 24/12/2026, que o colocava na primeira versão.
 - **Grafo:** vem um padrão pronto, e a pessoa ajusta ou cria o seu.
 - **Várias IAs:** trabalham no mesmo projeto sem perder o contexto.
 - **Personalização:** agentes, skills e fluxo podem ser trocados.
@@ -607,7 +620,7 @@ Depois disso: conselho, agentes de segurança e otimização, testes de carga, �
 - **Mudança de plano:** detalhe é do agente, dúvida é do planejador, o que é grande é da pessoa.
 - **Licença:** Apache 2.0.
 - **Economia de tokens:** faz parte do produto e é medida pelo custo por tarefa aprovada.
-- **Git, testes e CI:** na primeira versão. Deploy guiado na segunda fase.
+- **Git e testes:** no MVP. **CI:** logo em seguida. Deploy guiado na segunda fase.
 - **GitHub:** repositório privado em `andredeomondes/guara`. A organização `guara-ide` fica guardada para quando houver equipe.
 - **Autoria:** criado por André Deomondes. Só pessoas aparecem como autoras.
 - **Aparência:** lisa e compacta, com Orca, Octo e Maestri como referência.

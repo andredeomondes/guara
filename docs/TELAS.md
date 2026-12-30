@@ -49,26 +49,36 @@ Levantamento de 24/12/2026, a partir dos sites, da documentação e das demonstr
 
 ## 3. Telas do Guará
 
-84 no total: 26 na primeira entrega (16 telas e 10 painéis dentro delas), 28 em seguida, 22 na segunda fase e 8 depois.
+84 no total: 14 no MVP (6 telas e 8 painéis ou diálogos), 40 em seguida, 22 na segunda fase e 8 depois.
 
-Todas estão desenhadas no canvas, com cliques e arrastos de exemplo. A primeira entrega foi decidida em 29/12/2026, depois do conselho com o Codex. Os códigos antigos (T01 a T32) não mudaram.
+Todas estão desenhadas no canvas, com cliques e arrastos de exemplo. O MVP foi fechado com o André em 29/12/2026 e troca a primeira entrega de 26, combinada antes com o Codex.
+
+| Passo | Telas do MVP |
+|---|---|
+| Abrir | T01 Primeiro uso, T04 Confiar na pasta, T33 Pasta aberta |
+| Pedir | T80 Nova tarefa |
+| Acompanhar | T78 Agora, T12 Precisa de você |
+| Conferir | T15 Mudanças, T16 Checagens |
+| Juntar | T79 Git ao lado do terminal, T46 Juntar e apagar |
+| Não perder nada | T38 Retomar, T77 Limite do plano |
+| Base | T30 Memória, T31 Ajustes simples |
 
 ### Entrar
 
 | Código | Tipo | Tela | Fase | Desenho |
 |---|---|---|---|---|
-| T01 | Tela | Primeiro uso: só aparece se faltar algo | Primeira entrega | Desenhada |
-| T02 | Tela | Início: projetos e o que precisa de você | Primeira entrega | Desenhada |
+| T01 | Tela | Primeiro uso: só aparece se faltar algo | MVP | Desenhada |
+| T02 | Tela | Início: projetos e o que precisa de você | Em seguida | Desenhada |
 | T03 | Tela | Novo projeto: da ideia à proposta | Em seguida | Desenhada |
-| T04 | Diálogo | Confiar nesta pasta? | Primeira entrega | Desenhada |
-| T33 | Tela | Pasta aberta: o que o Guará encontrou | Primeira entrega | Desenhada |
+| T04 | Diálogo | Confiar nesta pasta? | MVP | Desenhada |
+| T33 | Tela | Pasta aberta: o que o Guará encontrou | MVP | Desenhada |
 | T34 | Tela | Ajustes do projeto: comandos, regras e limites | Em seguida | Desenhada |
 
 ### Planejar
 
 | Código | Tipo | Tela | Fase | Desenho |
 |---|---|---|---|---|
-| T05 | Tela | Entrevista e plano | Primeira entrega | Desenhada |
+| T05 | Tela | Entrevista e plano | Em seguida | Desenhada |
 | T06 | Tela | Time recomendado e custo | Em seguida | Desenhada |
 | T70 | Tela | Passo a passo para iniciantes | Segunda fase | Desenhada |
 | T71 | Tela | Conselheiro: RAG, fluxo ou agente? | Segunda fase | Desenhada |
@@ -80,17 +90,17 @@ Todas estão desenhadas no canvas, com cliques e arrastos de exemplo. A primeira
 
 | Código | Tipo | Tela | Fase | Desenho |
 |---|---|---|---|---|
-| T07 | Tela | Canvas do fluxo, ao vivo | Primeira entrega | Desenhada |
+| T07 | Tela | Canvas do fluxo, ao vivo | Em seguida | Desenhada |
 | T66 | Tela | Quadro livre: terminais, notas e loops ligados | Em seguida | Desenhada |
 | T62 | Tela | Montar o time com ajuda da IA | Em seguida | Desenhada |
-| T08 | Painel | Bloco selecionado: IA, modelo, skills e limites | Primeira entrega | Desenhada |
+| T08 | Painel | Bloco selecionado: IA, modelo, skills e limites | Em seguida | Desenhada |
 | T11 | Tela | Conversa e terminal do agente | Em seguida | Desenhada |
-| T12 | Painel | Precisa de você: perguntas e aprovações | Primeira entrega | Desenhada |
-| T36 | Tela | Worktrees: arrastar agentes e juntar na main | Primeira entrega | Desenhada |
-| T37 | Tela | Terminais: arrastar, dividir e guardar o arranjo | Primeira entrega | Desenhada |
-| T38 | Diálogo | Retomar depois de uma queda | Primeira entrega | Desenhada |
+| T12 | Painel | Precisa de você: perguntas e aprovações | MVP | Desenhada |
+| T36 | Tela | Worktrees: arrastar agentes e juntar na main | Em seguida | Desenhada |
+| T37 | Tela | Terminais: arrastar, dividir e guardar o arranjo | Em seguida | Desenhada |
+| T38 | Diálogo | Retomar depois de uma queda | MVP | Desenhada |
 | T14 | Diálogo | Busca e comandos (Ctrl+K) | Em seguida | Desenhada |
-| T75 | Tela | Projeto: arquivos, explicação e mapa | Primeira entrega | Desenhada |
+| T75 | Tela | Projeto: arquivos, explicação e mapa | Em seguida | Desenhada |
 | T39 | Tela | Editor de código com o agente ao lado | Segunda fase | Desenhada |
 | T40 | Tela | Prévia do app, apontando o que mudar | Segunda fase | Desenhada |
 | T13 | Tela | Conselho: debate entre as IAs | Segunda fase | Desenhada |
@@ -109,10 +119,10 @@ Todas estão desenhadas no canvas, com cliques e arrastos de exemplo. A primeira
 
 | Código | Tipo | Tela | Fase | Desenho |
 |---|---|---|---|---|
-| T15 | Tela | Mudanças com comentários para o agente | Primeira entrega | Desenhada |
-| T16 | Painel | Checagens antes de aprovar | Primeira entrega | Desenhada |
-| T45 | Tela | Resolver conflito entre dois agentes | Primeira entrega | Desenhada |
-| T46 | Diálogo | Juntar e apagar o worktree | Primeira entrega | Desenhada |
+| T15 | Tela | Mudanças com comentários para o agente | MVP | Desenhada |
+| T16 | Painel | Checagens antes de aprovar | MVP | Desenhada |
+| T45 | Tela | Resolver conflito entre dois agentes | Em seguida | Desenhada |
+| T46 | Diálogo | Juntar e apagar o worktree | MVP | Desenhada |
 | T17 | Tela | Repositório: PRs, issues e CI | Segunda fase | Desenhada |
 
 ### Entregar
@@ -130,9 +140,9 @@ Todas estão desenhadas no canvas, com cliques e arrastos de exemplo. A primeira
 
 | Código | Tipo | Tela | Fase | Desenho |
 |---|---|---|---|---|
-| T52 | Tela | Histórico compartilhado e troca de IA | Primeira entrega | Desenhada |
-| T30 | Tela | Memória: decisões, diário e índice | Primeira entrega | Desenhada |
-| T76 | Tela | O que a IA vai ler, com peso e corte | Primeira entrega | Desenhada |
+| T52 | Tela | Histórico compartilhado e troca de IA | Em seguida | Desenhada |
+| T30 | Tela | Memória: decisões, diário e índice | MVP | Desenhada |
+| T76 | Tela | O que a IA vai ler, com peso e corte | Em seguida | Desenhada |
 
 ### Qualidade e custo
 
@@ -175,16 +185,16 @@ Todas estão desenhadas no canvas, com cliques e arrastos de exemplo. A primeira
 
 | Código | Tipo | Tela | Fase | Desenho |
 |---|---|---|---|---|
-| T31 | Tela | Ajustes: contas, limites e aparência | Primeira entrega | Desenhada |
+| T31 | Tela | Ajustes: contas, limites e aparência | MVP | Desenhada |
 | T63 | Tela | Perfis e contas: empresa e pessoal | Em seguida | Desenhada |
 | T64 | Tela | Seus aparelhos: continuar de outro lugar | Depois | Desenhada |
-| T60 | Tela | Privacidade: o que sai do computador | Primeira entrega | Desenhada |
+| T60 | Tela | Privacidade: o que sai do computador | Em seguida | Desenhada |
 | T61 | Painel | Avisos e menu ao lado do relógio | Em seguida | Desenhada |
-| T74 | Painel | Guarazinho: ajuda em cima de qualquer tela | Primeira entrega | Desenhada |
-| T77 | Diálogo | O limite do plano acabou | Primeira entrega | Desenhada |
-| T78 | Tela | Agora: abas misturadas, terminal, mudanças e aprovação juntos | Primeira entrega | Desenhada |
-| T79 | Painel | Git, arquivos e conversas antigas ao lado do terminal | Primeira entrega | Desenhada |
-| T80 | Diálogo | Nova tarefa em uma janela só | Primeira entrega | Desenhada |
+| T74 | Painel | Guarazinho: ajuda em cima de qualquer tela | Em seguida | Desenhada |
+| T77 | Diálogo | O limite do plano acabou | MVP | Desenhada |
+| T78 | Tela | Agora: abas misturadas, terminal, mudanças e aprovação juntos | MVP | Desenhada |
+| T79 | Painel | Git, arquivos e conversas antigas ao lado do terminal | MVP | Desenhada |
+| T80 | Diálogo | Nova tarefa em uma janela só | MVP | Desenhada |
 | T81 | Tela | Personalizar: cor, tamanho, menu e layouts, com prévia | Em seguida | Desenhada |
 | T82 | Tela | Quem faz o quê: a IA certa para cada trabalho | Em seguida | Desenhada |
 | T83 | Tela | Diagnóstico: o que falta, o que mudou e como desfazer | Em seguida | Desenhada |
@@ -223,7 +233,7 @@ Vazio, carregando, trabalhando, precisa de você, erro, pausado, teto de gasto a
 
 Celular, servidores remotos, robôs em Slack ou e-mail e dezenas de agentes compatíveis. São caros de manter e não são o nosso diferencial.
 
-Editor, prévia do app, bots e equipe entraram no mapa, mas ficam fora da primeira versão.
+Editor, prévia do app, bots e equipe entraram no mapa, mas ficam fora do MVP.
 
 ## 7. Skills para planejar as telas
 
@@ -434,6 +444,26 @@ Do [agentic-dev-stack](https://github.com/Gildaciolopes/agentic-dev-stack), lice
 
 Personalizar (T81) muda cor, tamanho, menu, painéis e layouts. A aba Aprovar não pode ser escondida.
 
+### Rodada 11: MVP e o que fazer quando dá errado ✅
+
+Feita em 29/12/2026. O André fechou o MVP em 14 telas e painéis. A prancha "Quando algo dá errado" mostra os casos.
+
+| O que aconteceu | O que o Guará faz | O que a pessoa pode fazer |
+|---|---|---|
+| O teste não passa | Tenta 3 vezes e para | Dar uma dica, passar para a outra IA ou tentar mais 1 vez |
+| O login venceu | Para no ponto em que estava | Entrar de novo no site oficial ou passar para a outra IA |
+| O agente travou | Avisa depois de 5 minutos sem resposta | Reiniciar daqui ou passar para a outra IA |
+| Caiu a internet | Espera e tenta de novo sozinho | Nada, ou tentar agora |
+| O limite do plano acabou | Salva e mostra a hora em que volta | Esperar ou passar para a outra IA |
+| O computador desligou | Mostra onde cada agente parou | Retomar um por um |
+| A pessoa quer parar | Para na hora e guarda o que foi feito | Continuar, escrever algo ou descartar |
+| A pessoa não gostou | Apaga a cópia só depois da confirmação | Desfazer na hora ou trazer de volta em até 7 dias |
+
+- Nada disso cria tela nova. Tudo aparece na Agora (T78), no lugar das perguntas.
+- O Guará nunca passa para a outra IA sozinho.
+- Os números (3 tentativas, 5 minutos e 7 dias) são ponto de partida e podem mudar com o uso.
+- Para trazer de volta, o Guará guarda a branch e as mudanças sem commit antes de apagar a cópia.
+
 ### Notas por funcionalidade
 
 Valor e risco de 0 a 10. São opinião, não medida. Risco alto pede cuidado.
@@ -483,18 +513,18 @@ Feita em 29/12/2026. Dos 59 requisitos, 58 têm tela. O RF-42 é técnico e não
 | RF-48 Quadro de tarefas opcional, ligado aos agentes | T09 |
 | RF-54 Modo guiado para iniciantes | T70 |
 | RF-06 Outras cinco bases prontas | T28 |
-| RF-07 Harness versionado, sem segredos e com migração | T67, T34 |
+| RF-07 Harness versionado, sem segredos e com migração | T33, T67, T34 |
 | RF-08 Recomendar agentes e skills pela stack e pelo objetivo, com o motivo | T06 |
 | RF-49 Memória própria do Guará, comum às IAs e à equipe pelo Git | T30 |
 | RF-09 Conselheiro técnico: RAG, workflow ou agente? | T71 |
 | RF-10 Harness para outros tipos de projeto | T67 |
 | RF-56 Índice local do código, para a IA ler menos | T53 |
-| RF-11 Claude Code e Codex no mesmo projeto | T07, T66 |
-| RF-12 Pausar, cancelar e retomar após queda | T38, T07 |
-| RF-13 Loops com limite de voltas, tempo e gasto | T66, T07 |
+| RF-11 Claude Code e Codex no mesmo projeto | T80, T07, T66 |
+| RF-12 Pausar, cancelar e retomar após queda | T78, T38, T07 |
+| RF-13 Loops com limite de voltas, tempo e gasto | T78, T66, T07 |
 | RF-50 Criar agentes próprios: papel, modelo e skills | T55 |
-| RF-14 Modo híbrido: uma IA faz, outra revisa | T67, T07 |
-| RF-15 Agentes em paralelo, cada um no seu worktree | T36 |
+| RF-14 Modo híbrido: uma IA faz, outra revisa | T16, T67, T07 |
+| RF-15 Agentes em paralelo, cada um no seu worktree | T78, T36 |
 | RF-57 Modelo certo por tarefa, subindo de nível só se falhar | T08, T55 |
 | RF-16 Agentes de segurança e otimização | T23, T26 |
 | RF-17 Conselho entre as IAs conectadas: ideia, segurança, arquitetura | T13 |
@@ -515,20 +545,20 @@ Feita em 29/12/2026. Dos 59 requisitos, 58 têm tela. O RF-42 é técnico e não
 | RF-31 Ataques simulados ao produto | T23 |
 | RF-52 Testes de carga com limite de gasto | T24 |
 | RF-32 Modo restrito até a pessoa confiar no repositório | T04 |
-| RF-33 Permissões de leitura, escrita, comandos e rede | T55, T34 |
+| RF-33 Permissões de leitura, escrita, comandos e rede | T04, T31, T55, T34 |
 | RF-34 Segredos no cofre do sistema | T31 |
 | RF-35 Mostrar quais dados saem da máquina | T60 |
 | RF-36 Análise de código e dependências | T23 |
-| RF-55 Conectar ao GitHub: criar repositório, commit e PR | T63, T46 |
-| RF-37 Aprovar o diff antes de incorporar | T15 |
+| RF-55 Conectar ao GitHub: criar repositório, commit e PR | T78, T79, T46, T63 |
+| RF-37 Aprovar o diff antes de incorporar | T78, T15 |
 | RF-38 Gerar CI com testes e evals | T47, T67 |
 | RF-39 Painel de PRs, CI e falhas | T17 |
 | RF-40 Mandar um agente corrigir o CI | T49 |
 | RF-41 Deploy guiado e rollback com aprovação | T18 |
 | RF-42 MCP próprio da IDE | Não precisa |
-| RF-43 Uso por etapa: medido, estimado ou desconhecido | T19 |
+| RF-43 Uso por etapa: medido, estimado ou desconhecido | T78, T19 |
 | RF-44 Teto estimado, com interrupção automática | T31, T08 |
-| RF-45 Registro de passos, ferramentas e duração | T20 |
+| RF-45 Registro de passos, ferramentas e duração | T78, T20 |
 | RF-53 Painel visual: custo do desenvolvimento e qualidade do produto | T19 |
 | RF-58 Mostrar aproveitamento do cache e desperdício | T53 |
 | RF-46 Tracing do produto criado | T72 |
