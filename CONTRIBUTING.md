@@ -12,7 +12,7 @@
    ```
 
 3. Confira se o Git usa o seu nome e o e-mail da sua conta do GitHub: `git config user.name` e `git config user.email`.
-4. Leia o [README](README.md) e a [arquitetura](docs/ARQUITETURA.md). O resto, só quando precisar: [índice dos documentos](docs/README.md).
+4. Leia o [contexto](docs/CONTEXTO.md). O resto, só quando precisar: [índice dos documentos](docs/README.md).
 
 5. Instale as skills do [Matt Pocock](https://github.com/mattpocock/skills), que usamos para decidir, dividir e revisar:
 
@@ -71,7 +71,13 @@ A regra de revisão vale para todos, inclusive para o André. Quem discordar de 
 
 ## Decisões
 
-Mudou a arquitetura, trocou uma tecnologia ou contrariou um documento? Escreva uma ADR em [`docs/adr/`](docs/adr/README.md) no mesmo PR. Assim a conversa acontece na revisão e fica registrada.
+| O que mudou | Onde registrar |
+|---|---|
+| Arquitetura, tecnologia ou algo caro de desfazer | Uma ADR nova em [`docs/adr/`](docs/adr/README.md) |
+| Produto, prioridade ou regra fácil de mudar | Uma linha em [decisoes.md](docs/produto/decisoes.md) |
+| Um nome | O [glossário](GLOSSARY.md) |
+
+No mesmo PR da mudança. Assim a conversa acontece na revisão e fica registrada.
 
 ## Autoria
 

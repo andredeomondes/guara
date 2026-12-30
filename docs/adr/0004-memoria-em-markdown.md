@@ -15,4 +15,4 @@ O arquivo em Markdown é a fonte e vai para o Git. O SQLite é só um índice e 
 
 - Memória é revisada no PR, como código.
 - O filtro de segredos roda antes de gravar.
-- Os detalhes estão em [MEMORIA.md](../MEMORIA.md).
+- Os detalhes estão em [memoria.md](../arquitetura/memoria.md).

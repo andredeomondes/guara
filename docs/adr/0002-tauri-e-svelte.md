@@ -5,7 +5,7 @@
 
 ## Problema
 
-O app precisa de terminal, canvas com blocos e boa leitura de código, em Windows, macOS e Linux.
+O app precisa de terminal, canvas e boa leitura de código, em Windows, macOS e Linux.
 
 ## Decisão
 

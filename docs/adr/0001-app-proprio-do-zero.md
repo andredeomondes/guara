@@ -15,4 +15,4 @@ App próprio, do zero, em Rust. Do Orca vem o jeito de organizar a tela, não o 
 
 - Controle total sobre o produto e a personalização.
 - Demora mais. Igualar o Orca não é a meta: cada recurso precisa justificar a entrada.
-- A comparação está em [ORCA.md](../ORCA.md).
+- A comparação está em [orca.md](../pesquisa/orca.md).

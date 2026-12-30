@@ -1,9 +1,13 @@
-# Especificação do MVP
+# MVP
 
-**Situação:** rascunho para a revisão do sênior. Ainda não virou issue.
+**Situação:** aceito na ideia, aberto a mudança depois da prova do terminal.
 **Data:** 29/12/2026
 
-Escrita com a skill `to-spec`, do Matt Pocock. Os nomes seguem o [glossário](../../GLOSSARY.md), e as decisões estão em [adr/](../adr/README.md).
+São 19 [requisitos](requisitos.md) e [14 telas e painéis](telas.md). O formato vem da skill `to-spec`, do Matt Pocock. Os nomes seguem o [glossário](../../GLOSSARY.md).
+
+**Fica pronto quando** a equipe usar o Guará por uma semana para construir o próprio Guará, sem voltar para outro app.
+
+**Duas diferenças que não saem**, para ele não virar um Orca menor: uma IA faz e a outra revisa, e a memória é a mesma para o Claude e o Codex.
 
 ## Antes de tudo: a prova
 
@@ -77,6 +81,24 @@ Um app no computador da pessoa. Ela escreve o que quer, e o Guará escolhe uma e
 31. Como dev, quero aprovar cada decisão antes de ela valer para a equipe.
 32. Como dev, quero que senha nunca entre na memória.
 
+## Quando algo dá errado
+
+| O que aconteceu | O que o Guará faz | O que a pessoa pode fazer |
+|---|---|---|
+| O teste não passa | Tenta 3 vezes e para | Dar uma dica, passar para a outra IA ou tentar mais 1 vez |
+| O login venceu | Para no ponto em que estava | Entrar de novo no site oficial ou passar para a outra IA |
+| O agente travou | Avisa depois de 5 minutos sem resposta | Reiniciar daqui ou passar para a outra IA |
+| Caiu a internet | Espera e tenta de novo sozinho | Nada, ou tentar agora |
+| O limite do plano acabou | Salva e mostra a hora em que volta | Esperar ou passar para a outra IA |
+| O computador desligou | Mostra onde cada agente parou | Retomar um por um |
+| A pessoa quer parar | Para na hora e guarda o que foi feito | Continuar, escrever algo ou descartar |
+| A pessoa não gostou | Apaga a cópia só depois da confirmação | Desfazer na hora ou trazer de volta em até 7 dias |
+
+- Nada disso cria tela nova. Tudo aparece na Agora (T78), no lugar das perguntas.
+- O Guará não passa para a outra IA sozinho. Depois do MVP, a pessoa pode ligar isso para quando o limite do plano acabar.
+- Os números (3 tentativas, 5 minutos e 7 dias) são ponto de partida e podem mudar com o uso.
+- Para trazer de volta, o Guará guarda a branch e as mudanças sem commit antes de apagar a cópia.
+
 ## Decisões de implementação
 
 - Três peças: a janela, o motor em processo separado e a linha de comando. As duas pontas falam com o mesmo motor.
@@ -96,14 +118,14 @@ Um app no computador da pessoa. Ela escreve o que quer, e o Guará escolhe uma e
 - Um bom teste diz "o teste falhou três vezes, então a tarefa espera pela pessoa", não "a função X foi chamada".
 - Tudo roda em Windows, Mac e Linux em cada PR.
 
-❓ O sênior precisa confirmar esses dois pontos antes da primeira issue das telas.
+❓ Os dois pontos de teste são uma proposta. A equipe fecha antes de escrever código.
 
 ## Fora do MVP
 
-Projeto do zero, editor visual de esteiras, importar esteira, outras IAs, conselho, automação, infra, CI gerado, painel de custo, quadro de tarefas e Guarazinho. A ordem está em [ESTEIRAS.md](../ESTEIRAS.md#ordem-do-que-vem-depois-do-mvp).
+Projeto do zero, editor visual de esteiras, importar esteira, outras IAs, conselho, automação, infra, CI gerado, painel de custo, quadro de tarefas e Guarazinho. A ordem está em [roteiro.md](roteiro.md).
 
 ## Observações
 
-- As 14 telas estão em [TELAS.md](../TELAS.md#3-telas-do-guará). A esteira entra dentro de Nova tarefa (T80), sem tela nova.
+- As 14 telas estão em [telas.md](telas.md). A esteira entra dentro de Nova tarefa (T80), sem tela nova.
+- Na tarefa grande, a entrevista e a divisão acontecem no próprio terminal, com as skills. A tela Entrevista e plano (T05) vem depois.
 - As issues 2 a 11 foram escritas antes da ADR 0007. As que falam em chamar o Claude e o Codex precisam ser revistas depois da prova.
-- Pronto quando a equipe usar o Guará por uma semana para construir o próprio Guará.

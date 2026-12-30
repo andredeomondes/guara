@@ -24,4 +24,4 @@ O que decide a aprovação não depende do agente: o próprio Guará roda os tes
 - O Codex só roda hooks novos depois que a pessoa confia neles. Isso vira um passo do primeiro uso.
 - Hook não é cofre: um comando disfarçado pode escapar. O limite real vem das permissões e do sandbox de cada programa.
 - Se um deles mudar os hooks, a supervisão quebra até a correção. O diagnóstico compara com a versão testada.
-- Depende da prova descrita em [specs/mvp.md](../specs/mvp.md#antes-de-tudo-a-prova). Se ela falhar, esta decisão volta para a mesa.
+- Depende da prova descrita em [mvp.md](../produto/mvp.md#antes-de-tudo-a-prova). Se ela falhar, esta decisão volta para a mesa.

@@ -1,6 +1,6 @@
 # Esteiras
 
-Como uma tarefa anda no Guará. O motivo está na [ADR 0009](adr/0009-esteira-em-passos-iguais.md). Os nomes seguem o [glossário](../GLOSSARY.md).
+Como uma tarefa anda no Guará. O motivo está na [ADR 0009](../adr/0009-esteira-em-passos-iguais.md). Os nomes seguem o [glossário](../../GLOSSARY.md).
 
 ## O que todo passo responde
 
@@ -23,6 +23,8 @@ Como uma tarefa anda no Guará. O motivo está na [ADR 0009](adr/0009-esteira-em
 | Grande | Login com pagamento | Entrevista, plano, dividir. Cada parte segue o caminho médio | MVP |
 
 O Guará sugere o tamanho com o motivo, e a pessoa troca com um clique.
+
+Na tarefa grande, a entrevista e a divisão acontecem no terminal, com as skills. A tela própria vem depois do MVP.
 
 ## Projeto do zero (em seguida)
 
@@ -59,7 +61,7 @@ Nunca se corta: login seguro, backup, proteção de senhas e teste do caminho pr
 | Achar bug difícil | Forte | `diagnosing-bugs` |
 | Revisar | Forte, da outra IA | `code-review` |
 
-As skills são do [Matt Pocock](https://github.com/mattpocock/skills), licença MIT. Cada linguagem e framework acrescenta as suas. No máximo 4 por agente: skill demais gasta contexto e confunde. Quem tem uma IA só recebe a revisão dela mesma, em conversa nova, marcada como mais fraca.
+As skills são do [Matt Pocock](https://github.com/mattpocock/skills), licença MIT. Cada linguagem e framework acrescenta as suas. No máximo 3 por agente: skill demais gasta contexto e confunde. Quem tem uma IA só recebe a revisão dela mesma, em conversa nova, marcada como mais fraca.
 
 ## Personalizar
 
@@ -74,19 +76,10 @@ As skills são do [Matt Pocock](https://github.com/mattpocock/skills), licença 
 - Uma esteira salva vale para um projeto ou para todos.
 - Modelo pronto não muda: personalizar é duplicar.
 - Toda mudança guarda a versão anterior.
-- Nenhuma esteira remove as [quatro travas](adr/0010-travas-que-nenhum-modo-remove.md).
+- Nenhuma esteira remove as [quatro travas](../adr/0010-travas-que-nenhum-modo-remove.md).
 
 ## Medir e aprender
 
 - **Desde o MVP, só gravar:** aprovada de primeira ou não, tentativas, tempo e custo de cada tarefa, por versão da esteira.
 - **Em seguida, mostrar:** custo por tarefa aprovada e taxa de aprovação de primeira.
 - **Depois, aprender:** quando a pessoa corrige a mesma coisa duas vezes, o Guará propõe uma regra. Ela aceita ou não.
-
-## Ordem do que vem depois do MVP
-
-1. Projeto do zero.
-2. Editor visual e importação.
-3. Outras IAs, pelo [OpenCode](https://opencode.ai).
-4. Conselho: cada IA responde sozinha, critica as outras e uma junta tudo. Só para arquitetura, porque custa várias vezes mais.
-5. Automação por horário e por [MCP Events](https://modelcontextprotocol.io/extensions/events/overview.md). O texto de um evento é dado, nunca ordem.
-6. Infra, começando pela Hostinger e só lendo: ver, avisar e sugerir. Mudar exige o sim da pessoa. Apagar exige backup antes.

@@ -11,7 +11,7 @@ Cada tarefa pede um caminho diferente. Programar cada caminho como uma função 
 
 O caminho de uma tarefa é uma esteira: uma lista de passos guardada em arquivo. Todo passo responde às mesmas cinco perguntas: quem faz, o que recebe, quando está pronto, o que fazer se falhar e qual o limite. O código anda pela esteira. A IA só trabalha dentro do passo.
 
-O tamanho da tarefa escolhe o caminho. O Guará sugere e a pessoa troca. Os detalhes estão em [ESTEIRAS.md](../ESTEIRAS.md).
+O tamanho da tarefa escolhe o caminho. O Guará sugere e a pessoa troca. Os detalhes estão em [esteiras.md](../arquitetura/esteiras.md).
 
 ## O que ficou de fora
 

@@ -8,37 +8,26 @@ IDE de engenharia de IA, feita em Rust. Várias IAs trabalham juntas no seu proj
 
 ## O que vai fazer
 
-- Usar Claude Code e Codex no mesmo projeto, em paralelo ou um revisando o outro.
-- Desenhar o fluxo de trabalho em um canvas, com limites de voltas, tempo e gasto. Vem depois do MVP.
-- Guardar decisões e contratos em uma memória que a equipe compartilha pelo Git.
-- Recomendar agentes, modelos e skills, com o motivo.
-- Mostrar custo por etapa e a qualidade do que foi criado.
+- Abrir o Claude Code e o Codex originais, cada um em uma cópia do seu projeto.
+- Levar cada tarefa por uma esteira: fazer, testar, outra IA revisar, você aprovar.
+- Guardar decisões em uma memória que as IAs e a equipe dividem pelo Git.
+- Trazer esteiras prontas para quem começa, e deixar tudo editável para quem já sabe.
+- Mostrar o custo e se o resultado está bom.
 
-Tudo roda no seu computador.
-
-O [MVP](docs/PROJETO.md#21-ordem-de-construção-) tem 14 telas e painéis: pedir uma tarefa, uma IA faz, a outra revisa, você aprova e o PR sai no seu nome.
+Tudo roda no seu computador. **Comece pelo [contexto](docs/CONTEXTO.md)**, em cinco minutos.
 
 ## Como trabalhar aqui
 
-Comece pelo [CONTRIBUTING.md](CONTRIBUTING.md): instalação, branches, revisão e a regra de autoria. A próxima tarefa é a [issue 2](https://github.com/andredeomondes/guara/issues/2), a estrutura em Rust.
+Comece pelo [CONTRIBUTING.md](CONTRIBUTING.md): instalação, branches, revisão e a regra de autoria.
 
 ## Pastas
 
 | Pasta | O que tem |
 |---|---|
-| `docs/` | Projeto, arquitetura, telas, decisões e marca |
-| `crates/` | Código em Rust. Nasce na issue 2 |
+| `docs/` | [Contexto](docs/CONTEXTO.md), produto, arquitetura, decisões e pesquisa. O [índice](docs/README.md) diz onde está cada coisa |
+| `crates/` | Código em Rust. Ainda não existe |
 | `scripts/` e `.githooks/` | Conferência de autoria |
-| `.github/` | Modelos de issue e PR, e checagens |
-
-## Documentos
-
-- [Projeto](docs/PROJETO.md): visão, requisitos e decisões
-- [Arquitetura](docs/ARQUITETURA.md): como as partes se encaixam
-- [Telas](docs/TELAS.md): mapa das telas
-- [Decisões](docs/adr/README.md): o que escolhemos e por quê
-- [Glossário](GLOSSARY.md): os nomes que usamos
-- [Todos os documentos](docs/README.md)
+| `GLOSSARY.md` | Os nomes que usamos |
 
 ## Licença
 

@@ -15,7 +15,7 @@ Feita em 29/12/2026, no app instalado no computador do André, só olhando. Nenh
 | Criar worktree | Uma janela: projeto, onde rodar, issue, PR ou branch, e o agente | 10 | Planejar tem mais passos |
 | Quadro | Todo, In progress, In review e Done, com todos os projetos juntos | 7 | Parecido |
 | Tarefas | Issues, PRs e projetos do GitHub, e Jira | 8 | Só GitHub |
-| Automações | Quatro modelos prontos e histórico de execuções | 8 | Bots |
+| Automações | Quatro modelos prontos e histórico de execuções | 8 | Bots, depois do MVP |
 | Orquestração | Skill para agentes, profundidade de workers, fecha worker pronto | 8 | Fluxo visual |
 | Editor | Markdown editável, busca por nome e conteúdo | 8 | Parecido |
 | Busca | Conversas, terminais, worktrees, ajustes e ações em um lugar | 10 | Parecido |
@@ -53,3 +53,12 @@ O André decidiu em 29/12/2026 fazer um app próprio, do zero, em Rust. A sugest
 
 - O código do Orca tem cerca de 4,8 milhões de linhas, sem os testes. Igualar tudo não é a meta. O Guará escolhe o que importa.
 - Copiamos o jeito de organizar, não o código, o nome nem a marca.
+
+## Como ele funciona por dentro
+
+Lido no código, versão 1.4.214, em 29/12/2026.
+
+- TypeScript, Electron e React. Terminal com `node-pty` e xterm.js.
+- Os terminais são de um processo separado. Fechar a janela não para os agentes, e a volta se reconecta. Reiniciar o computador para.
+- A situação de cada agente vem de hooks no Claude Code e no Codex.
+- A automação olha a cada 60 segundos se algo chegou na hora. Se o app estava fechado, roda na volta, dentro de uma tolerância.

@@ -8,13 +8,16 @@ Fale com a pessoa em português do Brasil. Nomes no código em inglês.
 
 Abra só o que a tarefa pedir.
 
-- `docs/ARQUITETURA.md`: partes do código, estados do motor, memória e segurança
-- `docs/PROJETO.md`: requisitos (códigos RF e RNF) e decisões
-- `docs/specs/mvp.md`: o que o MVP faz e como testar
-- `docs/ESTEIRAS.md`: esteiras, passos, modelos e skills
-- `docs/TELAS.md`: telas (códigos T)
-- `docs/adr/`: decisões e motivos. Valem mais que os outros documentos
+- `docs/CONTEXTO.md`: o que é o projeto e onde estamos. Leia primeiro
+- `docs/produto/mvp.md`: o que o MVP faz e como testar
+- `docs/produto/requisitos.md`: requisitos (RF e RNF) e a tela de cada um
+- `docs/produto/telas.md` e `design.md`: telas (T), navegação e visual
+- `docs/produto/decisoes.md`: decisões de produto e o que está em aberto
+- `docs/arquitetura/`: partes do código, esteiras, memória e segurança
+- `docs/adr/`: decisões caras e motivos. Valem mais que os outros documentos
 - `GLOSSARY.md`: nome certo de cada coisa
+
+`docs/historico/` e `docs/pesquisa/` não são regra. Não siga o que está ali sem conferir nos outros.
 
 Se o código ou uma tarefa contrariar esses documentos, pare e pergunte.
 
@@ -34,6 +37,7 @@ Se o código ou uma tarefa contrariar esses documentos, pare e pergunte.
 - Crie uma parte nova em `crates/` só na tarefa que precisar dela.
 - Nunca grave senha, token ou chave no código, nos registros ou nos documentos.
 - Dependência nova precisa de motivo no PR.
+- Cada informação mora em um documento só. Mudou algo decidido, atualize o documento no mesmo PR.
 - Mudança de arquitetura ou de tecnologia pede uma ADR no mesmo PR.
 - A autoria é só de pessoas. Nenhuma IA aparece como autora, coautora ou no rodapé de commits, PRs e issues.
 

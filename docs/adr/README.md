@@ -15,7 +15,7 @@ Uma decisão por arquivo. Decisão antiga não se apaga: a nova aponta para a qu
 | [0009](0009-esteira-em-passos-iguais.md) | Esteira feita de passos com a mesma forma | Aceita |
 | [0010](0010-travas-que-nenhum-modo-remove.md) | Quatro travas que nenhum modo remove | Aceita |
 
-As dez foram tomadas pelo André antes de a equipe entrar. Quem discordar abre um PR com uma ADR nova.
+As dez foram tomadas pelo André antes de a equipe entrar. Quem discordar abre um PR com uma ADR nova. Decisão de produto, fácil de mudar, fica em [decisoes.md](../produto/decisoes.md).
 
 ## Quando escrever uma
 
