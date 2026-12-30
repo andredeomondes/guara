@@ -50,7 +50,7 @@ A pessoa escreve "filtro por data na agenda". O Guará sugere a esteira média. 
 | Ideia, requisitos e decisões | Feitos, abertos a mudança |
 | Telas | 84 desenhadas, 14 no MVP |
 | Arquitetura | Definida no papel |
-| Prova do terminal | Não começou. Pode mudar parte do plano |
+| Prova do terminal | Passou no Windows, com uma correção a fazer no Codex. Faltam Mac e Linux |
 | Código | Não existe ainda |
 
 ## Como chegamos aqui
@@ -62,5 +62,7 @@ A pessoa escreve "filtro por data na agenda". O Guará sugere a esteira média. 
 | 29/12/2026 | Auditoria do Orca. Decisão de fazer um app próprio, do zero, em Rust |
 | 29/12/2026 | MVP cortado de 26 para 14 telas |
 | 29/12/2026 | Terminal original com hooks, motor separado e esteiras |
+| 30/12/2026 | Projeto aberto ao público |
+| 30/12/2026 | Prova do terminal no Windows |
 
 Os registros estão em [historico/](historico/).

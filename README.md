@@ -58,7 +58,8 @@ Cada perfil tem as próprias contas, memória e gastos, e cada projeto pertence 
 - [x] Ideia, requisitos e decisões
 - [x] 84 telas desenhadas, 14 no MVP
 - [x] Arquitetura no papel
-- [ ] Prova do terminal com supervisão, em Windows, Mac e Linux
+- [x] Prova do terminal com supervisão no Windows
+- [ ] A mesma prova em Mac e Linux
 - [ ] Motor, por linha de comando
 - [ ] App
 

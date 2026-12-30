@@ -1,6 +1,6 @@
 # 0007: terminal original em cada tarefa, supervisionado por hooks
 
-**Situação:** aceita, depende da prova do terminal
+**Situação:** aceita. Provada no Windows em 30/12/2026
 **Data:** 29/12/2026
 
 ## Problema
@@ -20,8 +20,9 @@ O que decide a aprovação não depende do agente: o próprio Guará roda os tes
 
 ## Consequências
 
-- Um hook que falha precisa barrar, não liberar. Esse não é o padrão do Claude Code.
+- Um hook que falha precisa barrar, não liberar. No Claude Code, isso pede `onFailure: "block"`. O Codex não tem essa opção: o comando do hook precisa devolver o código 2 em qualquer erro.
+- Se um agente trabalhar e nenhum aviso chegar, o Guará para a tarefa e avisa. A trava não pode depender só do hook.
 - O Codex só roda hooks novos depois que a pessoa confia neles. Isso vira um passo do primeiro uso.
 - Hook não é cofre: um comando disfarçado pode escapar. O limite real vem das permissões e do sandbox de cada programa.
 - Se um deles mudar os hooks, a supervisão quebra até a correção. O diagnóstico compara com a versão testada.
-- Depende da prova descrita em [mvp.md](../produto/mvp.md#antes-de-tudo-a-prova). Se ela falhar, esta decisão volta para a mesa.
+- O resultado da prova está em [2026-12-30-prova-do-terminal.md](../historico/2026-12-30-prova-do-terminal.md). Faltam Mac e Linux.
