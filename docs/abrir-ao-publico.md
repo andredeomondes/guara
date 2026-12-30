@@ -10,9 +10,9 @@ O repositório é privado por enquanto. Quando for abrir:
 
 **Conferir**
 
-- [ ] Nenhum segredo no histórico inteiro, não só na versão atual
-- [ ] Nenhuma IA nos autores e coautores: `sh scripts/autoria.sh commits <primeiro-commit> main`
-- [ ] Documentos sem dado pessoal, conversa interna ou nome de cliente
+- [x] Nenhum segredo no histórico inteiro, não só na versão atual. Conferido em 30/12/2026
+- [x] Nenhuma IA nos autores e coautores: `sh scripts/autoria.sh commits <primeiro-commit> main`
+- [x] Documentos sem dado pessoal, conversa interna ou nome de cliente. Conferido em 30/12/2026
 - [ ] Crédito e licença do que veio de outros projetos
 - [ ] Direito de uso da fonte da marca, a Satoshi
 - [ ] Nome no INPI e domínios
@@ -27,5 +27,5 @@ O repositório é privado por enquanto. Quando for abrir:
 **Ter pronto**
 
 - [ ] Uma versão que alguém de fora consiga instalar
-- [ ] README em inglês
+- [x] README em inglês
 - [ ] Algumas issues marcadas como `good first issue`

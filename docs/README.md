@@ -17,6 +17,7 @@
 | **pesquisa/** | O que olhamos lá fora, com data e fonte |
 | **historico/** | Registros de um dia. Não são atualizados |
 | **marca/** | Logo, nome e ícones |
+| **imagens/** | Telas usadas no README |
 | **agents/** | Ajustes que as skills do Matt Pocock leem |
 
 ### produto/
