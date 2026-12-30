@@ -34,7 +34,7 @@ Documento vivo. Última atualização: 29/12/2026.
 .guara/
   projeto.md        objetivo, restrições e decisões
   time.toml         agentes, níveis de modelo e skills
-  fluxo.toml        grafo: blocos, linhas, loops e limites
+  esteiras/         uma esteira por arquivo: passos, provas e limites
   guardrails.toml   permissões, segredos e tetos de gasto
   skills/           skills do projeto, com versão travada
   mcp.toml          MCPs e permissões de cada um
@@ -573,18 +573,20 @@ Fechada com o André em 29/12/2026. O MVP tem 16 requisitos e [14 telas e painé
 - Uma IA faz e a outra revisa.
 - A memória é a mesma para o Claude e o Codex.
 
-**Etapa 1: o motor, por linha de comando** (issues 2 a 11)
+**Etapa 0: a prova do terminal**, fora do repositório, com os 5 itens da [especificação](specs/mvp.md#antes-de-tudo-a-prova).
 
-1. Chamar o Claude Code e o Codex: login, execução, parada e uso.
+**Etapa 1: o motor, por linha de comando** (issues 2 a 11, a rever depois da prova)
+
+1. Abrir o Claude Code e o Codex originais, com hooks: login, execução, parada e uso.
 2. Cópia separada por tarefa, com até 3 agentes ao mesmo tempo.
-3. Testes, até 3 tentativas e revisão pela outra IA.
+3. Esteiras pequena, média e grande, com testes, até 3 tentativas e revisão pela outra IA.
 4. Eventos gravados, para retomar depois de uma queda.
 5. Memória e ajustes mínimos em `.guara/`.
 
 **Etapa 2: o app** (issues ainda não criadas)
 
 6. Primeiro uso, confiar na pasta e pasta aberta.
-7. Tela Agora: terminal, Nova tarefa, perguntas, parar e descartar.
+7. Tela Agora: terminal, Nova tarefa com a esteira, perguntas, parar e descartar.
 8. Mudanças, checagens, commit, PR e juntar.
 9. Falhas, limite do plano, memória e ajustes simples.
 
@@ -593,7 +595,7 @@ Fechada com o André em 29/12/2026. O MVP tem 16 requisitos e [14 telas e painé
 10. Uma semana de uso pela equipe.
 11. Medir em 10 tarefas reais contra o uso direto dos programas.
 
-**Em seguida:** entrevista e plano, fluxo em blocos, quadro de tarefas, skills e agentes próprios, CI, painel de custo, Guarazinho e base RAG com evals. O teste com 8 pessoas de fora vem antes de abrir ao público.
+**Em seguida:** projeto do zero, entrevista e plano, fluxo em blocos, quadro de tarefas, skills e agentes próprios, CI, painel de custo, Guarazinho e base RAG com evals. O teste com 8 pessoas de fora vem antes de abrir ao público.
 
 Depois disso: conselho, agentes de segurança e otimização, testes de carga, deploy guiado, modo guiado e fluxos reutilizáveis.
 
@@ -603,7 +605,14 @@ Depois disso: conselho, agentes de segurança e otimização, testes de carga, d
 - **MVP:** 14 telas e painéis e 16 requisitos, fechado em 29/12/2026.
 - **Paralelo:** já no MVP.
 - **Fluxo em blocos:** logo depois do MVP. Troca a decisão de 24/12/2026, que o colocava na primeira versão.
-- **Grafo:** vem um padrão pronto, e a pessoa ajusta ou cria o seu.
+- **Esteiras:** vêm modelos prontos por tamanho de tarefa, e a pessoa duplica, ajusta e salva as suas. Ver [ESTEIRAS.md](ESTEIRAS.md).
+- **Terminal:** o programa original em cada tarefa, supervisionado por hooks.
+- **Modos:** Perguntar tudo, Livre na cópia (padrão) e Livre total, com quatro travas em todos.
+- **Sistemas:** Windows, Mac e Linux desde o MVP.
+- **Uma IA ou duas:** funciona com uma e recomenda as duas.
+- **Outras IAs:** depois do MVP, pelo OpenCode.
+- **Skills de base:** as do Matt Pocock, no máximo 4 por agente.
+- **Infra e automação:** depois do MVP. Infra começa só lendo.
 - **Várias IAs:** trabalham no mesmo projeto sem perder o contexto.
 - **Personalização:** agentes, skills e fluxo podem ser trocados.
 - **Skills:** recomendadas pela linguagem, stack e objetivo.
@@ -614,7 +623,7 @@ Depois disso: conselho, agentes de segurança e otimização, testes de carga, d
 - **Agentes em paralelo:** 3 por padrão, ajustável.
 - **Base RAG:** do zero, com Next.js, Postgres e pgvector.
 - **Primeiro deploy:** Vercel com Neon. Railway em seguida.
-- **Fechar a janela:** o Guará vai para perto do relógio e os agentes continuam.
+- **Fechar a janela:** o Guará vai para perto do relógio e os agentes continuam em um motor separado.
 - **Memória:** própria e embutida. Curta no computador, longa no Git, compartilhada com a equipe.
 - **Conflito entre agentes:** um agente resolve, os testes rodam e a pessoa aprova.
 - **Mudança de plano:** detalhe é do agente, dúvida é do planejador, o que é grande é da pessoa.

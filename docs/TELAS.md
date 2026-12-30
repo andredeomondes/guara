@@ -464,6 +464,19 @@ Feita em 29/12/2026. O André fechou o MVP em 14 telas e painéis. A prancha "Qu
 - Os números (3 tentativas, 5 minutos e 7 dias) são ponto de partida e podem mudar com o uso.
 - Para trazer de volta, o Guará guarda a branch e as mudanças sem commit antes de apagar a cópia.
 
+### Rodada 12: esteira dentro de Nova tarefa ✅
+
+Feita em 29/12/2026, em entrevista com o André. Ainda não está desenhada.
+
+| Tela | O que muda |
+|---|---|
+| T80 Nova tarefa | Mostra a esteira sugerida e o tamanho. Troca modelo e skills, liga ou desliga passos e salva em Minhas esteiras |
+| T78 Agora | O terminal é o programa original. Ao lado do modelo fica o modo |
+| T01 Primeiro uso | Ganha um passo: autorizar os hooks |
+| T31 Ajustes | Ganha o modo padrão do projeto |
+
+Continuam 14 telas no MVP. Os detalhes estão em [ESTEIRAS.md](ESTEIRAS.md).
+
 ### Notas por funcionalidade
 
 Valor e risco de 0 a 10. São opinião, não medida. Risco alto pede cuidado.

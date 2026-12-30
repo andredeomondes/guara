@@ -1,11 +1,11 @@
 # Guará: arquitetura
 
-Proposta para discussão, 24/12/2026. As decisões já fechadas têm o motivo em [adr/](adr/README.md). **Legenda:** ✅ decidido · 💡 sugestão · ❓ em aberto
+Proposta para discussão, 24/12/2026. Atualizada em 29/12/2026 com o terminal original, o motor separado e as esteiras. As decisões já fechadas têm o motivo em [adr/](adr/README.md). **Legenda:** ✅ decidido · 💡 sugestão · ❓ em aberto
 
 ## 1. Princípios
 
 - ✅ Tudo roda no computador da pessoa. Sem servidor nosso e sem conta Guará.
-- 💡 O código decide o fluxo. A IA só trabalha dentro de cada bloco.
+- 💡 O código decide o fluxo. A IA só trabalha dentro de cada passo.
 - 💡 Tudo que acontece vira um evento gravado. Tela, custo, histórico e retomada saem dele.
 - 💡 O motor não conhece a interface. A mesma base serve ao app e à linha de comando.
 
@@ -13,32 +13,32 @@ Proposta para discussão, 24/12/2026. As decisões já fechadas têm o motivo em
 
 ```
 +--------------------------------------------------+
-|  Interface: Svelte 5 + Svelte Flow               |
-|  canvas · quadro · diff · custo · qualidade      |
+|  Janela: guara-app (Tauri 2 + Svelte 5)          |
+|  pode fechar, travar ou atualizar                |
 +-----------------------+--------------------------+
-        comandos  |     ^  eventos ao vivo
+        pedidos   |     ^  eventos ao vivo
                   v     |
 +--------------------------------------------------+
-|  guara-app (Tauri 2)          guara-cli          |
-+-----------------------+--------------------------+
-                        v
-+--------------------------------------------------+
-|  guara-core: motor do grafo                      |
-|  estados · loops · limites · aprovações          |
+|  Motor: processo sem janela                      |
+|  guara-core: esteiras, estados, limites, travas  |
 +-----+-----------+-----------+-----------+--------+
       v           v           v           v
  guara-agents  guara-git  guara-harness guara-store
- Claude Code   worktrees  .guara/       SQLite
- Codex         diff/merge skills        eventos
-                                       guara-memory
+ terminal      cópias     .guara/       SQLite
+ e hooks       diff/merge esteiras      eventos
+      |                                 guara-memory
+      v
+ Claude Code e Codex originais, um terminal por tarefa
 ```
+
+A `guara-cli` fala com o mesmo motor. Os motivos estão nas ADRs [0007](adr/0007-terminal-original-com-hooks.md) e [0008](adr/0008-motor-em-processo-separado.md).
 
 ## 3. Partes do código
 
 | Parte | Responsabilidade | Não faz |
 |---|---|---|
-| `guara-core` | Grafo, estados, loops, limites, fila | Não chama IA nem Git diretamente |
-| `guara-agents` | Conversa com Claude Code e Codex | Não decide o próximo passo |
+| `guara-core` | Esteiras, estados, voltas, limites, travas e fila | Não chama IA nem Git diretamente |
+| `guara-agents` | Abre o Claude Code e o Codex no terminal e recebe os hooks | Não decide o próximo passo |
 | `guara-git` | Worktrees, diff, merge, conflitos | Não apaga trabalho sem aprovação |
 | `guara-harness` | Lê e valida a pasta `.guara/` e as skills | Não executa nada |
 | `guara-memory` | Memória própria: filtra segredos, grava, busca e entrega o resumo | Não chama IA no modo padrão |
@@ -48,7 +48,7 @@ Proposta para discussão, 24/12/2026. As decisões já fechadas têm o motivo em
 
 ## 4. Como o motor funciona
 
-Estados de um bloco:
+Uma tarefa segue uma [esteira](ESTEIRAS.md). Estados de um passo:
 
 ```
 Pendente -> Pronto -> Rodando -> Concluído
@@ -60,8 +60,8 @@ Rodando -> Falhou -> volta ao responsável, até o limite
 Rodando -> Pausado | Cancelado | Teto atingido
 ```
 
-1. Um bloco fica **Pronto** quando tudo de que ele depende terminou.
-2. O motor roda até 3 blocos prontos ao mesmo tempo.
+1. Um passo fica **Pronto** quando tudo de que ele depende terminou.
+2. O motor roda até 3 passos prontos ao mesmo tempo.
 3. Cada agente que escreve recebe um worktree próprio.
 4. Testes e comandos rodam como processos comuns, sem IA.
 5. Uma linha de volta conta as tentativas. No limite, chama a pessoa.
@@ -80,13 +80,25 @@ trait Agent {
 }
 ```
 
-| IA | Conexão | Motivo |
+| Uso | Conexão | Motivo |
 |---|---|---|
-| Claude Code | `claude -p` com `stream-json` | Já vem no Claude Code instalado |
-| Codex | `codex app-server` ou `codex exec --json` | Já vem no Codex instalado |
-| Outras, depois | ACP | Protocolo comum a vários agentes |
+| Tarefa, Claude Code | Programa original no terminal, com hooks | A pessoa vê e digita |
+| Tarefa, Codex | Programa original no terminal, com hooks | Igual |
+| Revisão | `claude -p` ou `codex exec`, sem tela | Ninguém digita, e o resultado volta em dados |
+| Outras IAs, depois | OpenCode | Um programa só dá acesso a vários provedores |
 
-O ACP ficou para depois porque, para Claude e Codex, exigiria adaptadores extras em Node.
+**O que cada aviso faz**
+
+| Aviso do programa | O que o motor faz |
+|---|---|
+| Vai usar uma ferramenta | Confere o modo e as travas. Libera ou barra, com o motivo |
+| Pediu permissão | Mostra em "Precisa de você" |
+| Terminou | Roda os testes. Se falharem, manda continuar até o limite |
+| Falhou ou parou de responder | Mostra o caso na tela Agora |
+
+**Custo:** o Claude Code informa uma estimativa e o uso do plano pela linha de status. ❓ No Codex, falta conferir.
+
+O ACP saiu do plano por enquanto. Volta se o OpenCode não bastar.
 
 O app usa o login que a pessoa já fez em cada ferramenta. Não lê nem guarda senhas ou tokens.
 
@@ -108,7 +120,7 @@ O app usa o login que a pessoa já fez em cada ferramenta. Não lê nem guarda s
   contratos/        API entre front e back
   licoes/           erros que não devem se repetir
   time.toml         agentes, modelos e skills
-  fluxo.toml        o grafo desenhado no canvas
+  esteiras/         uma esteira por arquivo
   guardrails.toml   permissões e tetos
   evals/            casos e notas de referência
 ```
@@ -196,25 +208,40 @@ Em ordem de confiança:
 | Código com escopo claro | Sonnet 5.6 | GPT-6.2 Sol | Nível forte |
 | Plano, arquitetura, bug difícil, segurança | Opus 5.6 | GPT-6.2 Sol, esforço alto | Pergunta à pessoa |
 
+**Ferramentas de fora**, conferidas em 29/12/2026 na página de cada projeto:
+
+| Ferramenta | O que faz | Decisão |
+|---|---|---|
+| [CodeGraph](https://github.com/colbymchenry/codegraph) (MIT) | Mapa do código, atualizado a cada arquivo salvo. O autor mediu 44% menos custo, mas ocupa mais contexto em conversa longa | Testar primeiro, antes de fazer o nosso índice |
+| [Graphify](https://github.com/safishamsi/graphify) (Apache 2.0) | Mapa de código e documentos | Só em projeto com muito documento |
+| [RTK](https://github.com/rtk-ai/rtk) (Apache 2.0 e BUSL) | Encurta a saída dos comandos. Isso não é o mesmo que cortar a conta | Testar depois |
+| [Caveman](https://github.com/JuliusBrussee/caveman) (Apache 2.0) | Respostas curtas. A [JetBrains](https://blog.jetbrains.com/ai/2026/07/speak-to-ai-agents-like-cavemen-tosave-tokens/) mediu 8,5%, contra 65% anunciados | Opcional |
+| [Context Mode](https://github.com/mksglu/context-mode) (ELv2) | Parecido com o RTK | Fora, pela licença |
+| [Token Optimizer](https://github.com/alexgreensh/token-optimizer) (não comercial) | Audita o que pesa no início da conversa | Fora, pela licença. A ideia é boa |
+| [Claude-Mem](https://github.com/thedotmack/claude-mem) (Apache 2.0) | Memória com um segundo agente | Fora. Repete a nossa memória |
+
+As porcentagens não se somam. Nenhuma vem ligada sem medir com e sem.
+
 **Como medir:** custo por tarefa aprovada, com e sem cada recurso, nas mesmas tarefas. Não contar "tokens economizados" pela própria ferramenta.
 
 **Índice, segunda fase:** tree-sitter para funções e chamadas, e busca de texto do SQLite. Sem embeddings no início. Atualiza só o arquivo que mudou.
 
 ## 7. O que fica no SQLite
 
-Projetos, execuções, blocos, eventos, uso de tokens, preços, aprovações e resultados de evals. É local, fora do Git. O custo é sempre marcado como medido, estimado ou desconhecido.
+Projetos, fluxos, passos, eventos, uso de tokens, preços, aprovações e resultados de evals. É local, fora do Git. O custo é sempre marcado como medido, estimado ou desconhecido.
 
 ## 8. Segurança
 
 - Repositório novo abre em modo restrito: nenhum script, MCP ou skill dele roda antes da aprovação.
 - O agente pode editar e testar no próprio worktree.
-- Merge, deploy, acesso a segredos e gasto acima do teto pedem aprovação.
+- Merge, deploy, acesso a segredos, sair da cópia e gasto acima do teto pedem aprovação em qualquer modo ([ADR 0010](adr/0010-travas-que-nenhum-modo-remove.md)).
+- Só a janela e a linha de comando da própria pessoa falam com o motor.
 - Segredos ficam no cofre do sistema e são mascarados nos registros.
 - Worktree separa arquivos, mas não é uma barreira de segurança. O limite real vem das permissões e do sandbox de cada agente.
 
 ## 9. Primeira fatia
 
-Prova que a arquitetura funciona, ainda sem janela:
+Vem depois da [prova do terminal](specs/mvp.md#antes-de-tudo-a-prova). Mostra que a arquitetura funciona, ainda sem janela:
 
 ```
 guara run "adicionar filtro por data"
@@ -244,7 +271,9 @@ Não encontrei uma skill oficial do Tauri. Para ele, usar a documentação.
 
 ## 11. Decidido ✅
 
-- Ao fechar a janela, o Guará vai para perto do relógio e os agentes continuam. Se o computador desligar, a execução é retomada depois.
+- Ao fechar a janela, o Guará vai para perto do relógio e os agentes continuam em um processo separado.
+- Windows, Mac e Linux desde o MVP, com compilação e testes nos três em cada PR.
+- Se o computador desligar, a execução é retomada depois.
 
 ## 12. Git, testes, CI e deploy
 
@@ -252,7 +281,7 @@ Não encontrei uma skill oficial do Tauri. Para ele, usar a documentação.
 |---|---|---|
 | Git | Cria repositório, branch, commit e PR usando o login do `gh` | Primeira |
 | Testes | Detecta os que existem, cria os que faltam e roda antes de cada junção | Primeira |
-| CI | Gera o workflow do GitHub Actions com testes e evals | Primeira |
+| CI | Gera o workflow do GitHub Actions com testes e evals | Em seguida ao MVP |
 | CI quebrado | Mostra o erro e manda um agente corrigir | Segunda |
 | Deploy | Conecta a Vercel e o Neon, confere variáveis e publica com aprovação | Segunda |
 | Volta | Retorna à versão anterior com um clique | Segunda |
@@ -270,7 +299,7 @@ Não encontrei uma skill oficial do Tauri. Para ele, usar a documentação.
 Proposta para o Guará:
 
 1. **Antes:** se o uso já estiver alto, avisa antes de começar.
-2. **Perto do limite:** não inicia bloco novo. O agente fecha o que está fazendo e grava o resumo.
+2. **Perto do limite:** não inicia passo novo. O agente fecha o que está fazendo e grava o resumo.
 3. **No limite:** mostra o horário de volta e três botões: esperar, passar para outra IA ou usar chave de API.
 4. **Sem resposta:** espera e continua sozinho.
 5. **A pessoa pode mudar o padrão** para "passar para outra IA".

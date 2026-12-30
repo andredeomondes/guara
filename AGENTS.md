@@ -10,6 +10,8 @@ Abra só o que a tarefa pedir.
 
 - `docs/ARQUITETURA.md`: partes do código, estados do motor, memória e segurança
 - `docs/PROJETO.md`: requisitos (códigos RF e RNF) e decisões
+- `docs/specs/mvp.md`: o que o MVP faz e como testar
+- `docs/ESTEIRAS.md`: esteiras, passos, modelos e skills
 - `docs/TELAS.md`: telas (códigos T)
 - `docs/adr/`: decisões e motivos. Valem mais que os outros documentos
 - `GLOSSARY.md`: nome certo de cada coisa

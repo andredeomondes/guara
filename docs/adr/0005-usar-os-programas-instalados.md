@@ -9,7 +9,7 @@ O Guará precisa conversar com as IAs sem pedir senha nem cobrar por fora do pla
 
 ## Decisão
 
-O Guará chama os programas que a pessoa já tem, com o login feito em cada um. Não lê nem guarda senha ou token. Outras IAs entram depois, pelo ACP.
+O Guará chama os programas que a pessoa já tem, com o login feito em cada um. Não lê nem guarda senha ou token. Outras IAs entram depois do MVP, também por um programa instalado.
 
 ## Consequências
 

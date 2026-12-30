@@ -14,6 +14,24 @@
 3. Confira se o Git usa o seu nome e o e-mail da sua conta do GitHub: `git config user.name` e `git config user.email`.
 4. Leia o [README](README.md) e a [arquitetura](docs/ARQUITETURA.md). O resto, só quando precisar: [índice dos documentos](docs/README.md).
 
+5. Instale as skills do [Matt Pocock](https://github.com/mattpocock/skills), que usamos para decidir, dividir e revisar:
+
+   ```
+   claude plugin install mattpocock-skills@claude-plugins-official
+   codex plugin marketplace add mattpocock/skills
+   codex plugin add mattpocock-skills@mattpocock
+   ```
+
+   Não precisa rodar o `setup-matt-pocock-skills`: o repositório já está configurado, em `docs/agents/`.
+
+| Para | Skill |
+|---|---|
+| Pensar uma ideia antes de decidir | `grill-with-docs` |
+| Escrever e dividir | `to-spec`, `to-tickets` |
+| Programar | `implement`, `tdd` |
+| Achar um bug difícil | `diagnosing-bugs` |
+| Revisar | `code-review` |
+
 ## Do pedido à main
 
 1. **Pegue uma issue** e coloque o seu nome nela. Sem issue, crie uma.
