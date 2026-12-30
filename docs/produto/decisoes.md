@@ -45,7 +45,7 @@ Mudou de ideia? Troque a linha e conte o motivo no PR. O Git guarda a antiga.
 - **GitHub:** repositório privado em `andredeomondes/guara`. A organização `guara-ide` está reservada.
 - **Atualização:** automática, a partir das versões publicadas no GitHub.
 - **Limite do plano:** avisar, salvar e oferecer esperar ou usar a outra IA. Nunca trocar de conta sozinho.
-- **Perfis:** Empresa e Pessoal separados, com contas, memória e gastos próprios.
+- **Perfis:** quantos a pessoa quiser, como Pessoal e Empresa, com contas, memória e gastos próprios. Cada projeto pertence a um. Ver [contas.md](../arquitetura/contas.md).
 
 ## Em aberto ❓
 
@@ -56,5 +56,6 @@ Mudou de ideia? Troque a linha e conte o motivo no PR. O Git guarda a antiga.
 | Vai ter telemetria? | Nenhuma por padrão |
 | Tema claro? | Depois do MVP. Ainda sem desenho |
 | Pasta sem Git, mudança não salva e login que falha ao abrir? | Oferecer `git init`, avisar e não tocar, e mostrar o passo que falta |
+| Nomes dentro de `.guara/` em português ou inglês? | Inglês antes de abrir ao público, porque vira um formato que outros vão usar |
 | De quem é o nome e a marca? | A combinar entre a equipe |
 | Nome no INPI e domínios? | Consultar antes de abrir ao público |

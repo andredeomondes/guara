@@ -1,0 +1,40 @@
+# Rascunho do formato. Quem trabalha neste repositório.
+# nivel: "barato", "medio" ou "forte". O modelo de cada nível é escolha da pessoa, não do projeto.
+# No máximo 3 skills por agente.
+
+[agente.planejador]
+faz = "Entrevista, decide e divide em tarefas"
+nivel = "forte"
+escreve = ["docs/", "GLOSSARY.md"]
+skills = ["grill-with-docs", "to-spec", "to-tickets"]
+
+[agente.rust]
+faz = "Motor, linha de comando e testes"
+nivel = "medio"
+escreve = ["crates/", "tests/"]
+skills = ["implement", "tdd", "rust-best-practices"]
+
+[agente.interface]
+faz = "Telas em Svelte, seguindo docs/produto/design.md"
+nivel = "medio"
+escreve = ["ui/"]
+skills = ["implement", "svelte-code-writer", "svelte-core-bestpractices"]
+
+[agente.detetive]
+faz = "Acha a causa de um erro difícil antes de alguém mexer"
+nivel = "forte"
+escreve = ["tests/"]
+skills = ["diagnosing-bugs"]
+
+[agente.leitor]
+faz = "Procura no código e resume"
+nivel = "barato"
+escreve = []
+skills = []
+
+[agente.revisor]
+faz = "Confere contra a tarefa, as ADRs e o padrão do projeto"
+nivel = "forte"
+ia = "a que não escreveu"
+escreve = []
+skills = ["code-review"]

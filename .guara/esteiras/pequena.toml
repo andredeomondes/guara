@@ -1,0 +1,27 @@
+# Rascunho do formato. Os cinco campos de cada passo estão em docs/arquitetura/esteiras.md.
+# quem: um agente de time.toml, "guara" (o app roda, sem IA) ou "pessoa".
+
+nome = "Pequena"
+serve_para = "Mudar um texto, um nome ou uma cor"
+
+[[passo]]
+nome = "fazer"
+quem = "rust ou interface"
+recebe = ["pedido"]
+pronto_quando = "o agente terminou e o diff não está vazio"
+se_falhar = "chama a pessoa"
+limite = { tentativas = 3, minutos = 30, dolares = 3.00 }
+
+[[passo]]
+nome = "testar"
+quem = "guara"
+recebe = ["copia"]
+pronto_quando = "todos os comandos de [prova] passam"
+se_falhar = "volta para: fazer, levando só o erro"
+
+[[passo]]
+nome = "aprovar"
+quem = "pessoa"
+recebe = ["diff", "testes", "revisao"]
+pronto_quando = "a pessoa aprovou"
+se_falhar = "volta para: fazer"

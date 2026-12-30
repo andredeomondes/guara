@@ -1,0 +1,41 @@
+# Rascunho do formato. Os cinco campos de cada passo estão em docs/arquitetura/esteiras.md.
+# quem: um agente de time.toml, "guara" (o app roda, sem IA) ou "pessoa".
+
+nome = "Grande"
+serve_para = "Algo que muda a arquitetura ou não cabe em um PR"
+
+[[passo]]
+nome = "entrevistar"
+quem = "planejador"
+recebe = ["pedido", "docs/CONTEXTO.md"]
+pronto_quando = "não sobrou pergunta sem resposta"
+se_falhar = "chama a pessoa"
+
+[[passo]]
+nome = "decidir"
+quem = "planejador"
+recebe = ["entrevista"]
+pronto_quando = "o plano cabe em uma página e cada decisão cara tem uma ADR"
+se_falhar = "chama a pessoa"
+
+[[passo]]
+nome = "desafiar"
+quem = "revisor"
+recebe = ["plano"]
+pronto_quando = "cada peça responde qual requisito quebra sem ela"
+se_falhar = "volta para: decidir"
+
+[[passo]]
+nome = "aprovar plano"
+quem = "pessoa"
+recebe = ["plano", "criticas"]
+pronto_quando = "a pessoa aprovou"
+se_falhar = "volta para: decidir"
+
+[[passo]]
+nome = "dividir"
+quem = "planejador"
+recebe = ["plano"]
+pronto_quando = "cada parte cabe em um PR e tem a sua prova"
+se_falhar = "chama a pessoa"
+cada_parte_segue = "media"

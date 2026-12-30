@@ -5,7 +5,7 @@
 | Fase | Quantos |
 |---|---|
 | MVP | 19 |
-| Em seguida | 19 |
+| Em seguida | 20 |
 | Segunda fase | 18 |
 | Depois | 8 |
 
@@ -51,6 +51,7 @@ Só entra no MVP o que falta para concluir uma tarefa do começo ao fim. O códi
 | RF-60 | ✅ Esteiras prontas por tamanho, que a pessoa duplica, ajusta e salva | MVP | T80 |
 | RF-61 | ✅ Agentes continuam com a janela fechada | MVP | T78, T38, T61 |
 | RF-62 | ✅ Outras IAs, pelo OpenCode | Em seguida | T31, T62 |
+| RF-65 | ✅ Vários perfis, cada um com as suas contas, e cada projeto ligado a um | Em seguida | T63 |
 | RF-16 | ✅ Agentes de segurança e otimização | Segunda fase | T23, T26 |
 | RF-17 | ✅ Conselho entre as IAs: ideia, segurança, arquitetura | Segunda fase | T13 |
 

@@ -13,8 +13,9 @@ Abra só o que a tarefa pedir.
 - `docs/produto/requisitos.md`: requisitos (RF e RNF) e a tela de cada um
 - `docs/produto/telas.md` e `design.md`: telas (T), navegação e visual
 - `docs/produto/decisoes.md`: decisões de produto e o que está em aberto
-- `docs/arquitetura/`: partes do código, esteiras, memória e segurança
+- `docs/arquitetura/`: partes do código, esteiras, memória, contas e segurança
 - `docs/adr/`: decisões caras e motivos. Valem mais que os outros documentos
+- `.guara/`: time, esteiras e limites deste repositório. Rascunho do formato
 - `GLOSSARY.md`: nome certo de cada coisa
 
 `docs/historico/` e `docs/pesquisa/` não são regra. Não siga o que está ali sem conferir nos outros.

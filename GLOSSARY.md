@@ -27,7 +27,8 @@ Um nome para cada coisa, igual na tela, nos documentos e na conversa. Os nomes n
 | Conselho | Mais de uma IA opinando sobre a mesma dúvida | `Council` | votação |
 | Bot | Trabalho agendado, que roda sem alguém pedir | `Bot` | automação |
 | Skill | Instruções prontas para um tipo de trabalho | `Skill` | plugin |
-| Perfil | Conjunto de contas e ajustes, como Pessoal e Empresa | `Profile` | usuário |
+| Perfil | Conjunto de contas e ajustes, como Pessoal e Empresa. Cada projeto pertence a um | `Profile` | usuário, conta |
+| Conta | Um login em uma IA. Um perfil tem no máximo uma de cada | `Account` | perfil |
 | Guarazinho | O ajudante do app. Explica e leva até a tela. Não aprova nem gasta | `Helper` | assistente |
 
 **Esteira ou fluxo?** A esteira é a receita guardada. O fluxo é ela sendo usada em uma tarefa. Telas e requisitos mais antigos ainda dizem "bloco" onde agora se diz "passo".

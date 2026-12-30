@@ -39,6 +39,7 @@
 | Ver as partes, os agentes e as tecnologias | [visao-geral.md](arquitetura/visao-geral.md) |
 | Entender como uma tarefa anda | [esteiras.md](arquitetura/esteiras.md) |
 | Entender memória e economia de tokens | [memoria.md](arquitetura/memoria.md) |
+| Entender contas pessoais e de empresa | [contas.md](arquitetura/contas.md) |
 | Conferir as regras de segurança | [seguranca.md](arquitetura/seguranca.md) |
 
 ### pesquisa/

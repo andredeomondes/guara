@@ -46,6 +46,25 @@ A `guara-cli` fala com o mesmo motor. Os motivos estão nas ADRs [0007](../adr/0
 | `guara-cli` | Usa o motor pelo terminal | Não tem regra própria |
 | `guara-app` | Janela, avisos, atualização | Não tem regra própria |
 
+### Onde o código vai morar 💡
+
+Nenhuma dessas pastas existe ainda. Cada uma nasce na tarefa que precisar dela, para não ter pasta vazia.
+
+```
+crates/
+  guara-core/        esteiras, estados, limites e travas
+  guara-agents/      terminal e hooks
+  guara-git/         cópias, diff e merge
+  guara-harness/     leitura da pasta .guara/
+  guara-memory/      memória
+  guara-store/       SQLite
+  guara-engine/      o motor, sem janela, que junta as de cima
+  guara-cli/         linha de comando
+  guara-app/         a janela (Tauri)
+ui/                  telas em Svelte
+tests/fake-agent/    agente falso, para testar sem gastar plano
+```
+
 ## 4. Como o motor funciona
 
 Uma tarefa segue uma [esteira](esteiras.md). Estados de um passo:
@@ -100,11 +119,11 @@ trait Agent {
 
 O ACP saiu do plano por enquanto. Volta se o OpenCode não bastar.
 
-O app usa o login que a pessoa já fez em cada ferramenta. Não lê nem guarda senhas ou tokens.
+O app usa o login que a pessoa já fez em cada ferramenta. Não lê nem guarda senhas ou tokens. Várias contas estão em [contas.md](contas.md).
 
 ## 6. A pasta `.guara/`
 
-É o harness do projeto, versionado no Git, sem segredos. Só existe depois do aceite da pessoa.
+É o harness do projeto, versionado no Git, sem segredos. Só existe depois do aceite da pessoa. A [deste repositório](../../.guara/README.md) é o primeiro exemplo.
 
 ```
 .guara/

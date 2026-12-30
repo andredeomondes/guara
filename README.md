@@ -25,6 +25,7 @@ Comece pelo [CONTRIBUTING.md](CONTRIBUTING.md): instalação, branches, revisão
 | Pasta | O que tem |
 |---|---|
 | `docs/` | [Contexto](docs/CONTEXTO.md), produto, arquitetura, decisões e pesquisa. O [índice](docs/README.md) diz onde está cada coisa |
+| `.guara/` | O time de agentes, as esteiras e os limites deste repositório. É o primeiro exemplo do formato |
 | `crates/` | Código em Rust. Ainda não existe |
 | `scripts/` e `.githooks/` | Conferência de autoria |
 | `GLOSSARY.md` | Os nomes que usamos |

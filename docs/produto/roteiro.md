@@ -30,12 +30,13 @@ Issues 2 a 11, a rever depois da prova.
 
 ## Em seguida
 
-1. Projeto do zero.
-2. Editor visual e importação.
-3. Outras IAs, pelo [OpenCode](https://opencode.ai).
-4. Conselho: cada IA responde sozinha, critica as outras e uma junta tudo. Só para arquitetura, porque custa várias vezes mais.
-5. Automação por horário e por [MCP Events](https://modelcontextprotocol.io/extensions/events/overview.md). O texto de um evento é dado, nunca ordem.
-6. Infra, começando pela Hostinger e só lendo: ver, avisar e sugerir. Mudar exige o sim da pessoa. Apagar exige backup antes.
+1. Vários perfis e contas. A base já vem pronta do MVP.
+2. Projeto do zero.
+3. Editor visual e importação.
+4. Outras IAs, pelo [OpenCode](https://opencode.ai).
+5. Conselho: cada IA responde sozinha, critica as outras e uma junta tudo. Só para arquitetura, porque custa várias vezes mais.
+6. Automação por horário e por [MCP Events](https://modelcontextprotocol.io/extensions/events/overview.md). O texto de um evento é dado, nunca ordem.
+7. Infra, começando pela Hostinger e só lendo: ver, avisar e sugerir. Mudar exige o sim da pessoa. Apagar exige backup antes.
 
 Entram também: entrevista e plano em tela própria, quadro de tarefas, agentes próprios, CI gerado, painel de custo, Guarazinho e a base RAG com evals.
 

@@ -14,8 +14,9 @@ Uma decisão por arquivo. Decisão antiga não se apaga: a nova aponta para a qu
 | [0008](0008-motor-em-processo-separado.md) | Motor em um processo separado da janela | Aceita |
 | [0009](0009-esteira-em-passos-iguais.md) | Esteira feita de passos com a mesma forma | Aceita |
 | [0010](0010-travas-que-nenhum-modo-remove.md) | Quatro travas que nenhum modo remove | Aceita |
+| [0011](0011-uma-pasta-de-login-por-perfil.md) | Uma pasta de login por perfil | Aceita |
 
-As dez foram tomadas pelo André antes de a equipe entrar. Quem discordar abre um PR com uma ADR nova. Decisão de produto, fácil de mudar, fica em [decisoes.md](../produto/decisoes.md).
+As onze foram tomadas pelo André antes de a equipe entrar. Quem discordar abre um PR com uma ADR nova. Decisão de produto, fácil de mudar, fica em [decisoes.md](../produto/decisoes.md).
 
 ## Quando escrever uma
 
