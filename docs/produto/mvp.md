@@ -1,6 +1,6 @@
 # MVP
 
-**Situação:** aceito. A prova do terminal passou no Windows. Faltam Mac e Linux.
+**Situação:** aceito. A supervisão foi provada no Windows. Faltam o desenho da tela, Mac e Linux.
 **Data:** 29/12/2026
 
 São 19 [requisitos](requisitos.md) e [14 telas e painéis](telas.md). O formato vem da skill `to-spec`, do Matt Pocock. Os nomes seguem o [glossário](../../GLOSSARY.md).
@@ -15,7 +15,7 @@ Um programa pequeno e descartável, fora deste repositório. Se um item falhar, 
 
 | Nº | Precisa mostrar | Windows | Mac | Linux |
 |---|---|---|---|---|
-| 1 | Claude Code e Codex abrem e funcionam em um terminal nosso | Sim | | |
+| 1 | Claude Code e Codex abrem e funcionam em um terminal nosso | Abrem e trabalham, mas a tela embaralhou no Codex | | |
 | 2 | Cada passo do agente gera um aviso para o Guará | Sim | | |
 | 3 | Um comando proibido é barrado, também quando o hook falha | Sim | | |
 | 4 | Com teste falhando, o agente recebe o erro e continua | Sim | | |

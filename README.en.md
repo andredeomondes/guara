@@ -40,7 +40,8 @@ A small text change shouldn't go through the same process as a login system. You
 - [x] Idea, requirements and decisions
 - [x] 84 screens designed, 14 in the MVP
 - [x] Architecture on paper
-- [x] Proof of the supervised terminal on Windows
+- [x] Proof of agent supervision on Windows
+- [ ] Terminal that renders correctly
 - [ ] The same proof on macOS and Linux
 - [ ] Engine, from the command line
 - [ ] App

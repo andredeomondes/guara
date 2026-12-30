@@ -10,7 +10,7 @@ Uma decisão por arquivo. Decisão antiga não se apaga: a nova aponta para a qu
 | [0004](0004-memoria-em-markdown.md) | Memória em Markdown, com SQLite como índice | Aceita |
 | [0005](0005-usar-os-programas-instalados.md) | Usar o Claude Code e o Codex já instalados | Aceita |
 | [0006](0006-autoria-so-de-pessoas.md) | Autoria só de pessoas | Aceita |
-| [0007](0007-terminal-original-com-hooks.md) | Terminal original, supervisionado por hooks | Aceita, provada no Windows |
+| [0007](0007-terminal-original-com-hooks.md) | Terminal original, supervisionado por hooks | Aceita, supervisão provada no Windows |
 | [0008](0008-motor-em-processo-separado.md) | Motor em um processo separado da janela | Aceita |
 | [0009](0009-esteira-em-passos-iguais.md) | Esteira feita de passos com a mesma forma | Aceita |
 | [0010](0010-travas-que-nenhum-modo-remove.md) | Quatro travas que nenhum modo remove | Aceita |

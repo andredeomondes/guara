@@ -40,6 +40,14 @@ O aviso do Codex passou a devolver o código 2 em qualquer erro. A pessoa aprovo
 
 O item 3 passou, e o item 5 também passou no Codex.
 
+## O que ainda falhou: o desenho da tela
+
+Uma captura do André mostrou a janela do Codex embaralhada, com pedaços de texto depois da coluna 120. O agente trabalhou certo, mas a tela não serve para uso.
+
+Os testes liam o texto dentro do motor, e ninguém tinha conferido a janela. A do Claude também não foi conferida.
+
+**Causa mais provável, ainda não confirmada:** a janela informa o tamanho só ao abrir. O programa de teste fixava 120 colunas, e a janela do Windows Terminal era mais larga.
+
 ## O que aprendemos
 
 1. **O Codex abre quando o hook quebra.** Sem o programa dos avisos, ele mostrou "Hook failed" e rodou o comando. Um comando que transforma qualquer erro em código 2 respondeu certo fora do Codex. Na segunda rodada, funcionou dentro dele.
@@ -50,5 +58,6 @@ O item 3 passou, e o item 5 também passou no Codex.
 6. **A pessoa pode ter os próprios hooks.** Eles rodam junto e também barram. O Guará precisa mostrar quem barrou.
 7. **O Codex oferece atualização ao abrir**, na frente da tarefa.
 8. **Desligar o motor encerra os agentes.** Os dois fecharam sozinhos em segundos.
-9. **Só o aviso de antes da ação deve barrar em caso de erro.** No aviso de fim, o mesmo código 2 quer dizer "continue trabalhando". Com o Guará fora do ar, o agente poderia ficar em volta e gastar à toa.
+9. **Só o aviso de antes da ação deve barrar em caso de erro.** No aviso de fim, o mesmo código 2 quer dizer "continue trabalhando". Na segunda rodada, isso obrigou o Codex a responder uma vez a mais. Com o Guará fora do ar por mais tempo, ele poderia ficar em volta e gastar à toa.
 10. **O contador de tentativas é por tarefa.** Na prova ele era por sessão e não zerava em um pedido novo.
+11. **Conferir a tela com os olhos.** Texto certo no motor não garante tela certa na janela. Toda mudança de tamanho precisa chegar ao motor e ao agente.

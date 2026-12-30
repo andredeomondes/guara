@@ -1,6 +1,6 @@
 # 0007: terminal original em cada tarefa, supervisionado por hooks
 
-**Situação:** aceita. Provada no Windows em 30/12/2026
+**Situação:** aceita. Supervisão provada no Windows em 30/12/2026
 **Data:** 29/12/2026
 
 ## Problema
@@ -26,4 +26,4 @@ O que decide a aprovação não depende do agente: o próprio Guará roda os tes
 - O Codex só roda hooks novos depois que a pessoa confia neles. Isso vira um passo do primeiro uso.
 - Hook não é cofre: um comando disfarçado pode escapar. O limite real vem das permissões e do sandbox de cada programa.
 - Se um deles mudar os hooks, a supervisão quebra até a correção. O diagnóstico compara com a versão testada.
-- O resultado da prova está em [2026-12-30-prova-do-terminal.md](../historico/2026-12-30-prova-do-terminal.md). Faltam Mac e Linux.
+- O resultado da prova está em [2026-12-30-prova-do-terminal.md](../historico/2026-12-30-prova-do-terminal.md). Faltam o desenho da tela, Mac e Linux.
